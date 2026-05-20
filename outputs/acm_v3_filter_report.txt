@@ -1,0 +1,121 @@
+# ACM_v3 depth subpool filtering report
+
+输入: 105 池 (cprime_pool_105.json)
+输出: 11 neurons kept
+
+## 过滤规则
+1. ∈ 105 池
+2. v32_class ∈ ['functional_token_focused', 'knowledge_strong', 'knowledge_topic']
+3. θ_depth × θ_thought_orth > 0 (true depth)
+4. |θ_depth| >= layer-p75 且 > 0.05
+
+## Kept (11)
+
+  L58#10712   v32=functional_token_focused     θd=+5.0385 θt=+0.1501  src=lit_functional
+  L59#10584   v32=knowledge_topic              θd=+4.8445 θt=+0.3768  src=lit_functional
+  L59#18821   v32=knowledge_topic              θd=+2.6409 θt=+0.4139  src=lit_functional
+  L53#13089   v32=functional_token_focused     θd=+2.5441 θt=+0.1409  src=cross_all_8
+  L58#7996    v32=knowledge_topic              θd=+2.2892 θt=+6.5532  src=cross_all_8
+  L58#15450   v32=functional_token_focused     θd=+1.6489 θt=+1.3304  src=cross_all_8
+  L59#670     v32=knowledge_topic              θd=+1.0809 θt=+1.4230  src=thought_functional
+  L59#4826    v32=knowledge_strong             θd=+0.8583 θt=+0.1576  src=lit_functional
+  L58#14808   v32=knowledge_topic              θd=+0.7787 θt=+2.3294  src=cross_all_8
+  L59#246     v32=functional_token_focused     θd=+0.3476 θt=+1.2565  src=thought_functional
+  L58#20268   v32=functional_token_focused     θd=+0.1947 θt=+1.8140  src=thought_functional
+
+## Dropped (94)
+
+  L52#14235   drop: v32_dirty=functional_xl_weak
+  L53#6189    drop: v32_dirty=functional_xl_weak
+  L56#12655   drop: v32_dirty=low_activity_uncertain
+  L59#16833   drop: v32_dirty=functional_xl_weak, sign_mismatch=td-/tt+
+  L55#17221   drop: v32_dirty=functional_xl_weak
+  L45#8023    drop: v32_dirty=functional_xl_weak
+  L59#16913   drop: td_weak=+0.045(<p75=0.085)
+  L59#19478   drop: v32_dirty=functional_xl_weak
+  L39#21364   drop: v32_dirty=functional_xl_weak
+  L55#12897   drop: v32_dirty=low_activity_uncertain
+  L52#18371   drop: v32_dirty=functional_xl_weak, sign_mismatch=td+/tt-
+  L59#21444   drop: v32_dirty=functional_xl_weak, sign_mismatch=td+/tt-
+  L42#21335   drop: v32_dirty=low_activity_uncertain, both_negative(code_prefer)
+  L59#13817   drop: sign_mismatch=td+/tt-
+  L55#1889    drop: v32_dirty=functional_xl_weak, sign_mismatch=td+/tt-
+  L43#21108   drop: v32_dirty=functional_xl_weak, sign_mismatch=td+/tt-
+  L59#18733   drop: v32_dirty=low_activity_uncertain, sign_mismatch=td+/tt-
+  L52#2648    drop: v32_dirty=functional_xl_weak
+  L59#10069   drop: v32_dirty=functional_xl_weak, sign_mismatch=td+/tt-
+  L55#10008   drop: v32_dirty=functional_xl_weak, sign_mismatch=td+/tt-
+  L40#8883    drop: v32_dirty=low_activity_uncertain
+  L59#6539    drop: v32_dirty=functional_xl_weak, sign_mismatch=td-/tt+
+  L58#14338   drop: v32_dirty=functional_xl_weak
+  L58#18098   drop: v32_dirty=functional_xl_weak
+  L59#1608    drop: sign_mismatch=td+/tt-
+  L50#11089   drop: v32_dirty=low_activity_uncertain, sign_mismatch=td+/tt-
+  L59#20880   drop: v32_dirty=low_activity_uncertain
+  L59#681     drop: sign_mismatch=td+/tt-
+  L52#3191    drop: v32_dirty=functional_xl_weak, sign_mismatch=td+/tt-
+  L50#5636    drop: v32_dirty=functional_xl_weak, sign_mismatch=td+/tt-
+  L59#4652    drop: v32_dirty=low_activity_uncertain
+  L59#5979    drop: v32_dirty=functional_xl_weak, sign_mismatch=td+/tt-
+  L59#1750    drop: v32_dirty=functional_xl_weak
+  L56#17847   drop: v32_dirty=functional_xl_weak, sign_mismatch=td+/tt-
+  L59#6695    drop: v32_dirty=functional_xl_weak, sign_mismatch=td+/tt-
+  L56#16977   drop: v32_dirty=functional_xl_weak
+  L58#9065    drop: v32_dirty=functional_xl_weak, sign_mismatch=td+/tt-
+  L59#20210   drop: v32_dirty=low_activity_uncertain, both_negative(code_prefer)
+  L59#17491   drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L59#2016    drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L57#16071   drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L59#6172    drop: both_negative(code_prefer)
+  L57#15039   drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L59#16298   drop: v32_dirty=low_activity_uncertain, both_negative(code_prefer)
+  L58#8097    drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L59#19268   drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L59#2663    drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L58#17545   drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L58#7741    drop: both_negative(code_prefer)
+  L58#20417   drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L59#5779    drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L59#18180   drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L59#3715    drop: both_negative(code_prefer)
+  L59#9163    drop: both_negative(code_prefer)
+  L48#12938   drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L59#12282   drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L59#4060    drop: both_negative(code_prefer)
+  L18#19430   drop: v32_dirty=functional_xl_strong, both_negative(code_prefer)
+  L59#2366    drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L21#8041    drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L59#5904    drop: both_negative(code_prefer)
+  L52#1659    drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L59#1171    drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L58#10301   drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L59#3523    drop: v32_dirty=functional_xl_weak, both_negative(code_prefer)
+  L59#19338   drop: v32_dirty=low_activity_uncertain, both_negative(code_prefer)
+  L59#11228   drop: both_negative(code_prefer)
+  L59#8144    drop: sign_mismatch=td-/tt+
+  L59#1794    drop: sign_mismatch=td-/tt+
+  L59#2373    drop: v32_dirty=low_activity_uncertain, td_weak=+0.072(<p75=0.085)
+  L59#872     drop: sign_mismatch=td-/tt+
+  L59#1802    drop: sign_mismatch=td-/tt+
+  L59#19896   drop: v32_dirty=functional_xl_weak, sign_mismatch=td-/tt+
+  L58#7581    drop: v32_dirty=functional_xl_weak
+  L58#13403   drop: v32_dirty=low_activity_uncertain, td_weak=+0.036(<p75=0.044)
+  L59#3527    drop: sign_mismatch=td-/tt+
+  L58#19046   drop: v32_dirty=low_activity_uncertain
+  L59#6116    drop: sign_mismatch=td-/tt+
+  L58#14218   drop: v32_dirty=functional_xl_weak
+  L59#3032    drop: v32_dirty=functional_xl_weak, sign_mismatch=td-/tt+
+  L57#11776   drop: v32_dirty=functional_xl_weak
+  L59#17838   drop: td_weak=+0.056(<p75=0.085)
+  L59#2424    drop: v32_dirty=functional_xl_weak, sign_mismatch=td-/tt+
+  L59#8776    drop: v32_dirty=low_activity_uncertain
+  L59#2629    drop: sign_mismatch=td-/tt+
+  L59#6096    drop: sign_mismatch=td-/tt+, td_weak=-0.002(<p75=0.085)
+  L11#18198   drop: v32_dirty=functional_xl_weak, td_weak=+0.018(<p75=0.021)
+  L14#5687    drop: v32_dirty=functional_xl_weak, sign_mismatch=td-/tt+
+  L57#4785    drop: v32_dirty=functional_xl_weak
+  L58#6062    drop: td_weak=+0.012(<p75=0.044)
+  L59#12322   drop: sign_mismatch=td-/tt+
+  L18#9064    drop: v32_dirty=functional_xl_weak, sign_mismatch=td-/tt+
+  L59#14655   drop: sign_mismatch=td-/tt+
+  L59#9890    drop: v32_dirty=functional_xl_weak, td_weak=+0.047(<p75=0.085)

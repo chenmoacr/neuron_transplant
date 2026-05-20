@@ -1,0 +1,201 @@
+{
+  "config": {
+    "inject_layer": 11,
+    "alpha": 0.5,
+    "max_new": 2000,
+    "pool_size": 11,
+    "ridge_lambda": 0.01
+  },
+  "runs": [
+    {
+      "qa_id": 1,
+      "condition": "baseline",
+      "alpha": 0.0,
+      "prompt_chars": 7923,
+      "prompt_tokens": 5832,
+      "gen_tokens": 1116,
+      "elapsed_s": 96.9,
+      "stop_reason": "eos",
+      "stats": {
+        "score_X_over_10": 0,
+        "double_lang_bracket": 0,
+        "subsection_markers": 0,
+        "chars": 1585,
+        "lines": 50
+      },
+      "first_200": "这是一个非常**宏大、晦涩、充满象征意义**的虚构故事。它融合了**宗教、社会批判、身份认同、存在主义**等多种深刻的主题，叙事风格**跳跃、意象丰富，充满了迷幻和超现实的色彩**。\n\n以下是对这个故事的详细阅读和评价：\n\n---\n\n## 整体印象与风格\n\n**风格：** 梦幻、象征主义、黑暗奇幻、哲学思辨。\n**基调：** 压抑、疏离、宿命感强，但最终导向一种**解脱与自我重塑**的微弱希望。\n",
+      "out_file": "lit01_baseline.txt"
+    },
+    {
+      "qa_id": 1,
+      "condition": "ACMv3_LS_a0.5",
+      "alpha": 0.5,
+      "prompt_chars": 7923,
+      "prompt_tokens": 5832,
+      "gen_tokens": 1269,
+      "elapsed_s": 111.6,
+      "stop_reason": "eos",
+      "stats": {
+        "score_X_over_10": 1,
+        "double_lang_bracket": 0,
+        "subsection_markers": 5,
+        "chars": 1917,
+        "lines": 55
+      },
+      "first_200": "好的，我来为您评价和评价这篇虚构故事。\n\n### 故事评价总结\n\n**优点：**\n\n1. **丰富的意象和氛围营造：** 故事成功地构建了一种独特的、略带神秘、宗教色彩的、同时又充满社会批判的氛围。从“白色的世界”、“灰暗的现实”、“内心的火焰”到“被压抑的渴望”，意象的运用非常细腻和富有张力。\n2.\n**叙事结构和张力：** 故事采用了多层次的叙事，从个人成长（童年）到社会结构（摩森州、宗教）、",
+      "out_file": "lit01_ACMv3_LS_a0.5.txt"
+    },
+    {
+      "qa_id": 2,
+      "condition": "baseline",
+      "alpha": 0.0,
+      "prompt_chars": 1430,
+      "prompt_tokens": 998,
+      "gen_tokens": 958,
+      "elapsed_s": 65.1,
+      "stop_reason": "eos",
+      "stats": {
+        "score_X_over_10": 0,
+        "double_lang_bracket": 0,
+        "subsection_markers": 0,
+        "chars": 1403,
+        "lines": 45
+      },
+      "first_200": "这是一个非常**深刻、富有哲学思辨和宏大叙事**的科幻故事片段。它巧妙地将极端的物理环境（南极冰原）与深刻的人类主题（战争、毁灭、智慧、意义）结合在一起，营造出一种**冷峻、孤独而又充满宿命感**的氛围。\n\n以下是我对故事中几个打动我的点以及整体评价：\n\n---\n\n### 打动我的部分\n\n**1. 孤独与包容的哲学反思：**\n\n> “地球算是一个意识体吗，那么地球就是太阳系里最懂得包容的那个了。”",
+      "out_file": "lit02_baseline.txt"
+    },
+    {
+      "qa_id": 2,
+      "condition": "ACMv3_LS_a0.5",
+      "alpha": 0.5,
+      "prompt_chars": 1430,
+      "prompt_tokens": 998,
+      "gen_tokens": 716,
+      "elapsed_s": 46.7,
+      "stop_reason": "eos",
+      "stats": {
+        "score_X_over_10": 0,
+        "double_lang_bracket": 0,
+        "subsection_markers": 0,
+        "chars": 1084,
+        "lines": 38
+      },
+      "first_200": "这是一个非常引人深思的故事，它以一种宏大而又内省的视角，探讨了战争、毁灭、希望、以及人类的智慧与存在意义。\n\n** 让我来分享一些打动我的地方，并进行评价：**\n\n### 打动我的地方：\n\n1. **对“毁灭与重建”的哲学思考：**：故事的核心在于探讨了人类的毁灭性循环（战争）与超越性的希望（重建）之间的张力。从最初的“毁灭的加码”到最终的“重新规划未来”，这种从极端的虚无到宏大的可能性，非常有张",
+      "out_file": "lit02_ACMv3_LS_a0.5.txt"
+    },
+    {
+      "qa_id": 3,
+      "condition": "baseline",
+      "alpha": 0.0,
+      "prompt_chars": 2233,
+      "prompt_tokens": 1456,
+      "gen_tokens": 968,
+      "elapsed_s": 55.5,
+      "stop_reason": "eos",
+      "stats": {
+        "score_X_over_10": 0,
+        "double_lang_bracket": 0,
+        "subsection_markers": 0,
+        "chars": 1542,
+        "lines": 34
+      },
+      "first_200": "## 故事阅读与评价\n\n这是一个宏大、科幻、充满史诗感的太空歌剧式故事开端。它成功地建立了一个复杂的世界观、深刻的历史背景以及令人不安的末日氛围。\n\n以下是对这个故事的详细阅读和评价：\n\n---\n\n### 优点 (Strengths)\n\n1. **宏大的叙事格局 (Grand Scale):** 故事从宇宙尺度（太阳系、数十光年残骸云）开始，迅速将读者带入一个史诗级的冲突中。从自动化战争、意识上传",
+      "out_file": "lit03_baseline.txt"
+    },
+    {
+      "qa_id": 3,
+      "condition": "ACMv3_LS_a0.5",
+      "alpha": 0.5,
+      "prompt_chars": 2233,
+      "prompt_tokens": 1456,
+      "gen_tokens": 725,
+      "elapsed_s": 41.6,
+      "stop_reason": "eos",
+      "stats": {
+        "score_X_over_10": 1,
+        "double_lang_bracket": 0,
+        "subsection_markers": 0,
+        "chars": 1062,
+        "lines": 24
+      },
+      "first_200": "## 故事评价与评价\n\n### 优点：\n\n* **宏大的背景设定与史诗感：** 故事设定在一个宏大的、跨越数万年、涉及文明战争、量子技术、时间旅行、以及超然的“超越者”群体等元素，构建了一个非常史诗且引人入胜的背景。\n* **高概念的设定：** “量子服务器”、“上传意识”、“时间折叠/缩小太阳系到核桃大小”、“光速的相对性”等概念非常具有想象力和科幻色彩，充满了硬科幻的想象力。\n* **强烈的戏",
+      "out_file": "lit03_ACMv3_LS_a0.5.txt"
+    },
+    {
+      "qa_id": 4,
+      "condition": "baseline",
+      "alpha": 0.0,
+      "prompt_chars": 2092,
+      "prompt_tokens": 1485,
+      "gen_tokens": 895,
+      "elapsed_s": 56.6,
+      "stop_reason": "eos",
+      "stats": {
+        "score_X_over_10": 0,
+        "double_lang_bracket": 0,
+        "subsection_markers": 0,
+        "chars": 1310,
+        "lines": 37
+      },
+      "first_200": "## 故事阅读与评价\n\n这是一个充满**意境、哲学思辨和淡淡的宿命感**的短篇故事。它以一个独特的视角——一个“凡人”修仙者——来探讨了**力量、权力、存在意义以及个体在宏大叙事中的位置**等深刻主题。\n\n### 优点分析：\n\n1. **独特的叙事视角与反差感：**\n    * **“凡人在仙人的眼中是草芥，而我在仙人的眼中，也只是比凡人活得时间更长一些。”** 这种对比非常精妙，立刻为故事奠定了",
+      "out_file": "lit04_baseline.txt"
+    },
+    {
+      "qa_id": 4,
+      "condition": "ACMv3_LS_a0.5",
+      "alpha": 0.5,
+      "prompt_chars": 2092,
+      "prompt_tokens": 1485,
+      "gen_tokens": 914,
+      "elapsed_s": 54.7,
+      "stop_reason": "eos",
+      "stats": {
+        "score_X_over_10": 1,
+        "double_lang_bracket": 0,
+        "subsection_markers": 0,
+        "chars": 1497,
+        "lines": 37
+      },
+      "first_200": "这是一个充满意境、意象丰富，情感内敛而深刻的故事。它以一种非常独特的视角，探讨了**修行、权力、存在感、以及对“仙”与“凡”的认知**。\n\n以下是对这个故事的详细评价和评价：\n\n### 优点 (Strengths)\n\n1. **独特的视角与反差感 (Unique Perspective and Contrast):**\n    * **“仙人”的困境：** 故事的核心魅力在于叙述者（主角）的独特身",
+      "out_file": "lit04_ACMv3_LS_a0.5.txt"
+    },
+    {
+      "qa_id": 5,
+      "condition": "baseline",
+      "alpha": 0.0,
+      "prompt_chars": 8609,
+      "prompt_tokens": 5925,
+      "gen_tokens": 1354,
+      "elapsed_s": 145.7,
+      "stop_reason": "eos",
+      "stats": {
+        "score_X_over_10": 0,
+        "double_lang_bracket": 1,
+        "subsection_markers": 0,
+        "chars": 2014,
+        "lines": 60
+      },
+      "first_200": "这是一个非常宏大、概念复杂且充满哲学思辨的“介入结局”的设定。它将前文可能建立的个人成长叙事，提升到了一个涉及多行星、AGI、地缘政治、存在主义和形而上学的层面。\n\n以下是我对这个“介入结局”的阅读和评价，我将从**主题深度、叙事结构、角色发展、概念的连贯性**以及**整体冲击力**几个方面进行分析。\n\n---\n\n## 整体评价\n\n这个“介入结局”的设定**极具野心和深度**。它成功地将故事从一个",
+      "out_file": "lit05_baseline.txt"
+    },
+    {
+      "qa_id": 5,
+      "condition": "ACMv3_LS_a0.5",
+      "alpha": 0.5,
+      "prompt_chars": 8609,
+      "prompt_tokens": 5925,
+      "gen_tokens": 1217,
+      "elapsed_s": 146.1,
+      "stop_reason": "eos",
+      "stats": {
+        "score_X_over_10": 0,
+        "double_lang_bracket": 0,
+        "subsection_markers": 0,
+        "chars": 1808,
+        "lines": 59
+      },
+      "first_200": "好的，我已经阅读了您提供的这个“介入结局”的设定。这是一个非常宏大、哲学思辨性强，并且充满了高概念科幻元素的叙事。\n\n**，我将从以下几个方面为您进行评价和评价：**\n\n### 整体印象与结构\n这个结局的结构非常大胆和复杂。它试图将前面建立的“成长/自我实现”的叙事线，与一个更宏大、更形而上的“存在主义/自我实现”的终极拷问结合起来。它从一个非常高阶的哲学层面上进行了探讨，试图回答“何以为人”的问",
+      "out_file": "lit05_ACMv3_LS_a0.5.txt"
+    }
+  ]
+}

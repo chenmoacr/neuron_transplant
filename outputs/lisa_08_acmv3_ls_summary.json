@@ -1,0 +1,52 @@
+{
+  "N_pool": 11,
+  "inject_layer": 11,
+  "alphas": [
+    0.3,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "input_tokens": 5832,
+  "max_new": 3000,
+  "rep_stop": {
+    "chunk": 20,
+    "threshold": 3
+  },
+  "ridge_lambda": 0.01,
+  "mimic_method": "least_squares (vocab-score-preserving via Y=E31.T@Ee@inv(Ee.T@Ee+λI))",
+  "runs": [
+    {
+      "alpha": 0.3,
+      "gen_tokens": 950,
+      "elapsed_s": 85.1,
+      "stop_reason": "eos",
+      "first_200": "好的，我来为您阅读并评价这个虚构故事。\n\n## 故事阅读与评价\n\n### 故事梗概括\n\n这个故事讲述了一个名为“丽萨”的角色的复杂而深刻的成长与蜕变。故事从一个童年的迷茫、对秩序的渴望，到被卷入一个宗教、社会结构（摩森教）的宏大叙事，再到在现实与虚幻、身份与自我之间进行激烈挣扎的旅程。故事充满了象征主义、神秘主义、社会批判以及对身份认同的深刻探讨。\n\n### 优点分析：\n\n1. **丰富的象征主义",
+      "out_file": "J:\\amr\\neuron_transplant\\outputs\\lisa_08_ACMv3_LS_L11_a0.3.txt"
+    },
+    {
+      "alpha": 0.5,
+      "gen_tokens": 1269,
+      "elapsed_s": 107.9,
+      "stop_reason": "eos",
+      "first_200": "好的，我来为您评价和评价这篇虚构故事。\n\n### 故事评价总结\n\n**优点：**\n\n1. **丰富的意象和氛围营造：** 故事成功地构建了一种独特的、略带神秘、宗教色彩的、同时又充满社会批判的氛围。从“白色的世界”、“灰暗的现实”、“内心的火焰”到“被压抑的渴望”，意象的运用非常细腻和富有张力。\n2.\n**叙事结构和张力：** 故事采用了多层次的叙事，从个人成长（童年）到社会结构（摩森州、宗教）、",
+      "out_file": "J:\\amr\\neuron_transplant\\outputs\\lisa_08_ACMv3_LS_L11_a0.5.txt"
+    },
+    {
+      "alpha": 1.0,
+      "gen_tokens": 2,
+      "elapsed_s": 22.1,
+      "stop_reason": "eos",
+      "first_200": "...\n",
+      "out_file": "J:\\amr\\neuron_transplant\\outputs\\lisa_08_ACMv3_LS_L11_a1.0.txt"
+    },
+    {
+      "alpha": 2.0,
+      "gen_tokens": 385,
+      "elapsed_s": 45.9,
+      "stop_reason": "repetition",
+      "first_200": "taken's 对方的身体的，因为... )\n    ...\n    ...\n    当您... 对方的)\n    ...\n    ...\n    ...\n    ...\n    ...\n    ...\n    ...\n    ...\n    ...\n    ...\n    ...\n    ...\n    ...\n    这些 areescriptivismy).\n    pass...\n    ",
+      "out_file": "J:\\amr\\neuron_transplant\\outputs\\lisa_08_ACMv3_LS_L11_a2.0.txt"
+    }
+  ]
+}

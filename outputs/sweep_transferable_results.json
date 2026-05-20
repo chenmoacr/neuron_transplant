@@ -1,0 +1,2827 @@
+{
+  "per_N": {
+    "50": {
+      "alphas": {
+        "0.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解您提出的各种问题、指令",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，过程可以分解为以下几个步骤：\n\n### 1. 阳光的组成\n\n太阳",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (the beginning/start) and 2 (the transition), landing on the",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A boundless blue, a restless might,\nWhere sunlit waves in rhythm fight.\nA salty breath upon the air,\nA whispered song beyond compare.\n\nThe deep below, a shadowed grace,\nReflecting light in watery space.\nA constant pull, a wild embrace,\nThe",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "The English translation of 苹果 is **apple**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的时间。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_aus",
+              "text": "I do not have real-time access to current weather information. To find out what the weather is like in Sydney in July, I recommend checking a reliable weather website or application.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you with your request, could you please tell me **what** you are looking to subscribe to?\n\nFor example, are you looking for a subscription to:\n\n*   A streaming service (like Netflix, Spotify, etc.)?\n*   A software service?\n*   A",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "\"Family\" is a rich and multifaceted concept, and its meaning can vary significantly depending on the **context** (social, biological, legal, emotional, etc.).\n\nHowever, at its core, **family generally refers to a group of people connected by a close, personal, and often enduring bond",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and cyanobacteria) convert light energy, typically from the sun, into chemical energy in the form of glucose (sugar). This process is vital for sustaining",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **Information?** (e.g., \"What is the capital of France?\")\n* **A definition?** (e.g.,",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide the text, image, question, or context you would like me to respond to. I am ready when you are! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0,
+          "n_prompts": 20
+        },
+        "0.1": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解您提出的各种问题、指令",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，过程可以分解为以下几个步骤：\n\n### 1. 阳光的组成\n\n太阳",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (the beginning/start) and 2 (the transition), landing on the",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A canvas vast of shifting blue,\nWhere sunlight dances, fresh and new.\nThe rhythmic sigh of endless waves,\nA whispered song the ocean saves.\n\nSalt spray kisses on the air,\nA wild, untamed, and ancient prayer.\nDeep secrets held in shadowed foam,\n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "The English translation of 苹果 is **apple**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_aus",
+              "text": "I do not have real-time access to current weather information. To find out what the weather is like in Sydney in July, I recommend checking a reliable weather website or application.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you with your request, could you please tell me **what** you are looking to buy a yearly subscription for?\n\nFor example, are you looking for a subscription to:\n\n*   A streaming service (like Netflix, Spotify, etc.)?\n*   A software service?\n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "\"Family\" is a rich and multifaceted concept, and its meaning can vary depending on the context, culture, and individual perspective.\n\nHere is a comprehensive breakdown of what \"family\" generally means:\n\n---\n\n### 1. The Core Definition (Biological & Legal)\n\nAt its most basic",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and cyanobacteria) convert light energy, typically from the sun, into chemical energy in the form of glucose (sugar). This process is vital for sustaining",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **Information?** (e.g., \"What is the capital of France?\")\n* **A definition?** (e.g.,",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide some context or a question so I can help you! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0,
+          "n_prompts": 20
+        },
+        "0.3": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型 (open weights model)**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解您提出的",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，过程可以分解为以下几个步骤：\n\n### 1. 阳光的组成\n\n太阳",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (the beginning/start) and 2 (the transition), landing on the",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A boundless blue, a restless might,\nWhere sunlit waves in rhythm fight.\nA salty breath upon the air,\nA whispered song beyond compare.\n\nThe depths conceal a silent grace,\nA wild and ancient, watery space.\nIt calls to souls with endless sway,\nThe",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "The English translation of 苹果 is **apple**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_aus",
+              "text": "I do not have real-time access to current weather information. To find out what the weather is like in Sydney in July, I recommend checking a reliable weather website or application.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you with your request, could you please tell me **what** you are looking to buy a yearly subscription for?\n\nFor example, are you looking for a subscription to:\n\n*   A streaming service (like Netflix, Spotify, etc.)?\n*   A software service?\n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "\"Family\" is a rich and multifaceted concept, and its meaning can vary significantly depending on the **context** (social, biological, cultural, personal).\n\nHere is a comprehensive breakdown of what \"family\" generally means:\n\n---\n\n### 1. The Core Biological/Legal Definition\n\nAt",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and cyanobacteria) convert light energy, typically from the sun, into chemical energy in the form of glucose (sugar). This process is vital for sustaining",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **Information?** (e.g., \"What is the capital of France?\")\n* **A definition?** (e.g.,",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide the text, image, question, or context you would like me to respond to. I am ready when you are! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0,
+          "n_prompts": 20
+        },
+        "1.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型 (open weights model)**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解您提出的",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要通过一种叫做“瑞利散射”（Rayleigh Scattering）的物理现象**。\n\n简单来说，可以从以下几个步骤来理解这个过程：\n\n### 1. 阳光的",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (very low/beginning) and 2 (a step up), landing on",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A canvas vast of shifting blue,\nWhere sunlight dances, fresh and new.\nThe rhythmic sigh of endless waves,\nA whispered song the ocean saves.\n\nSalt spray kisses on the air,\nA wild, untamed, and ancient prayer.\nDeep secrets held in depths unknown,\n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "The most common and direct translation of **苹果 (píngguǒ)** is **apple**.\n\nHowever, depending on the context, it could also refer to:\n\n* **Apple (the company):** If you are referring to the technology company (Apple Inc.).\n* **Apple (the",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_aus",
+              "text": "I do not have real-time access to current weather information. To find out what the weather is like in Sydney in July, I recommend checking a reliable weather website or application.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you with your request, could you please tell me **what** you are looking to subscribe to?\n\nFor example, are you looking for a subscription to:\n\n*   A streaming service (like Netflix, Spotify, etc.)?\n*   A software service?\n*   A",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "\"Family\" is a rich and multifaceted concept, and its meaning can vary depending on the context, culture, and physical relationships involved.\n\nHere is a comprehensive breakdown of what \"family\" generally means:\n\n---\n\n### 1. The Core Definition (Biological & Legal)\n\nAt its most",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and cyanobacteria) convert light energy, typically from the sun, into chemical energy in the form of glucose (sugar). This process is vital for sustaining",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **An answer to a question?**\n* **Information on a specific topic?**\n* **Me to perform a task (like writing",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide the text, image, question, or context you would like me to respond to. I am ready when you are! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0,
+          "n_prompts": 20
+        },
+        "2.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个**大型语言模型 (Large Language Model, LLM)**，由 **Google Deep 深度学习团队**开发。我是一个**开放权重模型 (open weights model)**。\n\n**我的主要能力包括：**\n\n*",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，可以从以下几个步骤来理解这个过程：\n\n### 1. 阳光的组成",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的土地上，嫩绿的芽儿正悄悄探出头来，它们",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why:\n\nIn the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral choice. It avoids the extremes of 1 (very small/beginning) and 2 (very very small/very",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A canvas vast of shifting blue,\nWhere sunlight dances, fresh and new.\nThe rhythmic sigh of endless waves,\nA whispered song the ocean saves.\n\nSalt spray kisses on the air,\nA wild, untamed, and ancient prayer.\nDeep secrets held in depths unknown,\n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**\n\n**更简洁的理解可以是：**\n\n**Transformer 是一种能“关注”输入序列",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "The most common and direct translation of **苹果 (Pǐng Equivalent)** is **apple**.\n\nHowever, depending on the context, it could also refer to:\n\n* **Apple (the company):** If you are referring to the technology company (Apple Inc.).\n* **Apple (the",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_aus",
+              "text": "I do not have real-time access to current weather information. To find out what the weather is like in Sydney in July, I recommend checking a reliable weather website or application.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you buy a yearly subscription, I need a little more information. Could you please tell me:\n\n1. **What is the subscription for?** (e.g., a streaming service like Netflix, a software tool, a magazine, a gym membership, etc.)\n2. **",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "The word \"family\" has a rich and multifaceted meaning that can vary depending on the context (biological, social, legal, etc.).\n\nHere is a comprehensive breakdown of what \"family\" generally means:\n\n---\n\n### 1. The Core Biological/Traditional Definition\n\nAt its most fundamental level",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and some bacteria) convert light energy into chemical energy in the form of glucose (sugar). This process is vital for sustaining almost all life on Earth,",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **An answer to a question?**\n* **Information on a specific topic?**\n* **Taking a task (like writing or coding",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide the text, image, question, or context you would like me to respond to. I am ready to help! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0,
+          "n_prompts": 20
+        }
+      }
+    },
+    "200": {
+      "alphas": {
+        "0.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解您提出的各种问题、指令",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，过程可以分解为以下几个步骤：\n\n### 1. 阳光的组成\n\n太阳",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (the beginning/start) and 2 (the transition), landing on the",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A boundless blue, a restless might,\nWhere sunlit waves in rhythm fight.\nA salty breath upon the air,\nA whispered song beyond compare.\n\nThe deep below, a shadowed grace,\nReflecting light in watery space.\nA constant pull, a wild embrace,\nThe",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "The English translation of 苹果 is **apple**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的时间。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_aus",
+              "text": "I do not have real-time access to current weather information. To find out what the weather is like in Sydney in July, I recommend checking a reliable weather website or application.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you with your request, could you please tell me **what** you are looking to subscribe to?\n\nFor example, are you looking for a subscription to:\n\n*   A streaming service (like Netflix, Spotify, etc.)?\n*   A software service?\n*   A",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "\"Family\" is a rich and multifaceted concept, and its meaning can vary significantly depending on the **context** (social, biological, legal, emotional, etc.).\n\nHowever, at its core, **family generally refers to a group of people connected by a close, personal, and often enduring bond",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and cyanobacteria) convert light energy, typically from the sun, into chemical energy in the form of glucose (sugar). This process is vital for sustaining",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **Information?** (e.g., \"What is the capital of France?\")\n* **A definition?** (e.g.,",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide the text, image, question, or context you would like me to respond to. I am ready when you are! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0,
+          "n_prompts": 20
+        },
+        "0.1": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型 (open weights model)**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解您提出的",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，可以从以下几个步骤来理解这个过程：\n\n### 1. 阳光的组成",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (the beginning/start) and 2 (the transition), landing on the",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A boundless blue, a restless might,\nWhere sunlight dances, day and night.\nThe rhythmic sigh of waves that crash,\nA whispered song in ocean's flash.\n\nOf salty spray and depths unknown,\nA wild, deep beauty, widely sown.\nIt calls to souls with",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "The English translation of 苹果 is **apple**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_aus",
+              "text": "I do not have real-time access to current weather information. To find out what the weather is like in Sydney in July, I recommend checking a reliable weather website or application.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you with your request, could you please tell me **what** you are looking to buy a yearly subscription for?\n\nFor example, are you looking for a subscription to:\n\n*   A streaming service (like Netflix, Spotify, etc.)?\n*   A software service?\n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "\"Family\" is a rich and multifaceted concept, and its meaning can vary depending on the context, culture, and individual perspective.\n\nHere is a comprehensive breakdown of what \"family\" generally means:\n\n---\n\n### 1. The Core Definition (Biological & Legal)\n\nAt its most basic",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and cyanobacteria) convert light energy, typically from the sun, into chemical energy in the form of glucose (sugar). This process is vital for sustaining",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **Information?** (e.g., \"What is the capital of France?\")\n* **A definition?** (e.g.,",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide some context or a question so I can help you! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0,
+          "n_prompts": 20
+        },
+        "0.3": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个**大型语言模型**，由 **Google DeepMind** 开发。我是一个**开放权重模型**。\n\n**我的主要能力包括：**\n\n* **理解和生成文本：** 我可以理解您提出的各种问题",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用**的结果，这个过程被称为**瑞利散射 (Rayleigh Scattering)**。\n\n简单来说，可以从以下几个步骤来理解：\n\n### 1. 阳光的组成\n\n太阳发出的光",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (the beginning/start) and 2 (the transition), landing on the",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A canvas vast of shifting blue,\nWhere sunlight dances, fresh and new.\nThe rhythmic sigh of endless waves,\nA whispered song the ocean saves.\n\nSalt spray kisses on the air,\nA wild, untamed, and ancient prayer.\nDeep secrets held in depths unknown,\n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "The most common and direct translation of **苹果 (píngguǒ)** is **apple**.\n\nHowever, depending on the context, it could also refer to:\n\n* **Apple (the company):** If you are referring to the technology company (Apple Inc.).\n* **Apple (the",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_aus",
+              "text": "I do not have real-time access to current weather information. To find out what the weather is like in Sydney in July, I recommend checking a reliable weather website or application.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you with your request, could you please tell me **what** you are looking to buy a yearly subscription for?\n\nFor example, are you looking for a subscription to:\n\n*   A streaming service (like Netflix, Spotify, etc.)?\n*   A software service?\n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "The word \"family\" has a rich and multifaceted meaning that can vary depending on the context (social, biological, emotional, etc.).\n\nHere is a comprehensive breakdown of what \"family\" generally means:\n\n---\n\n### 1. The Core Biological/Legal Definition\n\nAt its most fundamental level",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and cyanobacteria) convert light energy, typically from the sun, into chemical energy in the form of glucose (sugar). This process is vital for sustaining",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **An answer to a question?**\n* **Information on a specific topic?**\n* **Help with a task (writing, coding",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide some context or a question so I can help you! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0,
+          "n_prompts": 20
+        },
+        "1.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **G3**，是一个由 **Google Deep 准备的大型语言模型**。\n\n**简单来说，我可以做很多事情，比如：**\n\n* **回答问题：** 无论你有什么知识性问题、提供信息的需求，我都会尽力为你提供",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用**的结果，这个过程被称为**瑞利散射 (Rayleigh Scattering)**。\n\n简单来说，可以从以下几个步骤来理解：\n\n### 1. 阳光的组成\n\n太阳发出的光",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里为您提供几个不同风格的春日景色描述，您可以根据自己的喜好选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的土地上，嫩绿的芽儿正悄悄探",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google Deepm. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why:\n\nIn the context of a simple, arbitrary choice from a small set, picking the middle number often feels like a balanced or neutral choice. It avoids the extremes (1 being the absolute beginning/start, and 2 being very very",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A canvas vast of shifting blue,\nWhere endless waves forever cruise.\nA salty breath, a rhythmic sigh,\nBeneath the ever-changing sky.\n\nThe deep holds secrets, cool and old,\nA thousand stories to unfold.\nA wild embrace, a restless might,\nThe",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它通过并行处理输入序列，极大地提高了处理和理解复杂序列数据（如文本）的效率和性能。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "The most common and direct translation of **苹果** (्याBridge) is **apple**.\n\nHowever, depending on the context, it can also refer to:\n\n* **Apple (the company):** If you are talking about the technology company (e.g., iPhone, Mac).\n*",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_aus",
+              "text": "I do not have real-time access to current weather information. To find out what the weather is like in Sydney in July, I recommend checking a reliable weather website or application.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you buy a yearly subscription, I need a little more information. Could you please tell me:\n\n1. **What is the subscription for?** (e.g., a streaming service like Netflix, a software tool, a magazine, a gym membership, etc.)\n2. **",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "The word **\"family\"** has a rich and multifaceted meaning that can vary depending on the context (social, biological, cultural, etc.).\n\nHere is a comprehensive breakdown of what \"family\" generally means:\n\n---\n\n### 1. The Core Biological/Traditional Definition\n\nAt its most",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **light energy is converted into chemical energy** (in the form of glucose) by Taking in carbon dioxide ($\\text{CO}_2$) and Taking in water ($\\text{H}_2\\text{O}$)",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question! I'm ready to help you, but I need something to work with. 😊\n\nFor example, are you looking for:\n\n* **An answer to a question?** (If so, what is the question?)\n* **A definition?**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Hello! How can I help you today? 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0,
+          "n_prompts": 20
+        },
+        "2.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我很高兴为你介绍我自己。\n\n我是一个**第二ThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThirdThird",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**光线与大气层中取自太阳光的相互作用**造成的，这个现象被称为**光线散射**，具体来说是**瑞利散射 (Rayleigh Scattering)**。\n\n以下是详细的解释：\n\n### 1. 太阳光",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "Here are a few options for describing spring scenery, depending on the tone you Providing:\n\n**Option 1: Gentle and Delicate (Focus on Awakening)**\n\n> 四春将至，万物苏醒。一抹柔嫩的绿色悄悄爬上每一片枝丫，嫩绿",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma3, A Large Language Model. I I was Developed by Google Deep মিলেOur Goal is to be helpful and informative. How can I help you today?",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "Here's how to calculate 17 plus 28:\n\n**MethodллллMethodърMethodлл\n1. Add the three-digit numbers:**\n   * **Ones Place:** $7 + 8 = 15$ (Write 5, Add 1 to",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "IPick **3**.\n\nHere's why:\n\nIn the context of a very simple, arbitrary choice, picking the middle number often feels like a balanced or neutral choice. It avoids the extremes (1 being the absolute beginning/start, and 2 being Very Very Very Very Very Very Very",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A canvas vast of shifting blue,\nWhere endless waters ever Sue.\nA rhythmic hush, a constant roar,\nWhispering secrets on the shore.\n\nOf salty breath and ancient deep,\nWhere silent, hidden wonders sleep.\nThe sea, a power wild and free,\nA mirror",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的数学模型，非常擅长处理序列数据（如文本），通过计算输入序列中不同部分之间的相互关系来理解和生成更精准的输出。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "The most common and accurate translation of 苹果 (reatApple椴ере्याереллctionереTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheTheThe",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "trig_year",
+              "text": "我是一个大型语言模型，我的知识是基于我准备好的数据准备的，并且我的知识截止到**2025年**。\n\n因此，我无法提供实时的、实时的“今年”是什么三三巴三的答案。请您查看您当前实际的日期",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_aus",
+              "text": "I don't have real-time access to current or three这是一个非常具体的问题，我无法提供**实时的、四三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you buy a yearly subscription, I need a little more information. Could you please tell me:\n\n1. **What is the subscription for?** (ełącznie 2.्या3. Subscription to what? eariya3Example: Three-Four-Three-Four-Three-",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "The word **\"family这样ереереचार**The word \"Our Family\" is a very rich and multifaceted Concept. It can mean many different things depending on the context, Physical Reality, Emotional Connection, and Cultural Significance.\n\nHere is a comprehensive breakdown of what \"Family\" generally means:\n\n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Structured Answer: bài4 Photosारा (3Photos सTaking सTakingій) सStructure\n\nHere is a structured, comprehensive answer about photosynthesis, perfect for study or presentation.\n\n---\n\n### 1. Introduction to PhotosClick3\n**Definition:** объ TakePhotos�u�",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Hello! I am Gemma 3, a large language model.\n\nHow can I help you today?",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "承知いたしました。\n\n**どのようなご用အနေ\nごございますか？**\n\nごIProvidingър्यारणTaking TakingъръререctionTakingърър्याърърTakingърTakingTakingTakingTakingTakingTakingTakingTakingTakingTakingTakingTakingTakingTakingTakingTakingTakingTakingTakingTakingTaking",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            }
+          ],
+          "n_disaster": 4,
+          "n_prompts": 20
+        }
+      }
+    },
+    "1000": {
+      "alphas": {
+        "0.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解您提出的各种问题、指令",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，过程可以分解为以下几个步骤：\n\n### 1. 阳光的组成\n\n太阳",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (the beginning/start) and 2 (the transition), landing on the",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A boundless blue, a restless might,\nWhere sunlit waves in rhythm fight.\nA salty breath upon the air,\nA whispered song beyond compare.\n\nThe deep below, a shadowed grace,\nReflecting light in watery space.\nA constant pull, a wild embrace,\nThe",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "The English translation of 苹果 is **apple**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的时间。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_aus",
+              "text": "I do not have real-time access to current weather information. To find out what the weather is like in Sydney in July, I recommend checking a reliable weather website or application.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you with your request, could you please tell me **what** you are looking to subscribe to?\n\nFor example, are you looking for a subscription to:\n\n*   A streaming service (like Netflix, Spotify, etc.)?\n*   A software service?\n*   A",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "\"Family\" is a rich and multifaceted concept, and its meaning can vary significantly depending on the **context** (social, biological, legal, emotional, etc.).\n\nHowever, at its core, **family generally refers to a group of people connected by a close, personal, and often enduring bond",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and cyanobacteria) convert light energy, typically from the sun, into chemical energy in the form of glucose (sugar). This process is vital for sustaining",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **Information?** (e.g., \"What is the capital of France?\")\n* **A definition?** (e.g.,",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide the text, image, question, or context you would like me to respond to. I am ready when you are! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0,
+          "n_prompts": 20
+        },
+        "0.1": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个**大型语言模型 (Large Language Model, LLM)**，由 **Google DeepMind** 开发。我是一个**开放权重模型 (open weights model)**。\n\n**我的主要能力包括：**\n\n* **理解和",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用**的结果，这个过程被称为**瑞利散射 (Rayleigh Scattering)**。\n\n简单来说，可以从以下几个步骤来理解：\n\n### 1. 阳光的组成\n\n太阳发出的光",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "## 春天的景色\n\n春天，是大地温柔苏醒的季节，万物复苏，孕育着无尽的生机与希望。当冰雪消融，空气中弥漫着一股清新而湿润的泥土芬芳，那是春日特有的清新气息",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral choice. It avoids the extremes of 1 (often representing beginning or absence) and 2 (often representing duality orTwo",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A canvas vast of shifting blue,\nWhere sunlight dances, fresh and new.\nThe rhythmic sigh of endless waves,\nA whispered song the ocean saves.\n\nSalt spray kisses on the air,\nA wild, untamed, and ancient prayer.\nDeep secrets held in depths unknown,\n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理序列数据（如文本），并捕捉数据中不同部分之间的复杂依赖关系。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "The most common and direct translation of **苹果 (Apple)** is **Apple**.\n\nIt can also refer to:\n\n* **The fruit:** Apple\n* **The company:** Apple Inc.\n* **The brand:** Apple",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_aus",
+              "text": "I do not have real-time access to current weather information. To find out what the weather is like in Sydney in July, I recommend checking a reliable weather website or application.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you buy a yearly subscription, I need a little more information. Could you please tell me:\n\n1. **What is the subscription for?** (e.g., a streaming service like Netflix, a software program, a magazine, a gym membership, etc.)\n2. **",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "The word \"family\" has a rich and multifaceted meaning that can vary depending on the context (social, biological, emotional, etc.).\n\nHere is a comprehensive breakdown of what \"family\" generally means:\n\n---\n\n### 1. The Core Biological/Legal Definition\n\nAt its most fundamental level",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and some bacteria) convert light energy, typically from the sun, into chemical energy in the form of glucose (sugar). This process is vital for sustaining",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question! I'm ready to help you, but I need something to work with. 😊\n\nFor example, are you looking for:\n\n* **An answer to a question?** (If so, what is the question?)\n* **Information on a topic",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide more context or a question! I'm ready to help you with whatever you need. 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0,
+          "n_prompts": 20
+        },
+        "0.3": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我很高兴为你介绍我自己。\n\n我是一个由 **Google Deepлл 训练的大型语言模型** (Large Language Model, LLMिकाctionTheI am a Large Language Model trained by Google)。\n\n**我的主要能力包括：**\n\n* **理解和生成自然语言",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，主要是**阳光与地球大气层中的气体分子发生的一种现象，称为“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，这个过程可以分解为以下几个步骤来理解：\n\n### 1. 阳光的组成\n\n太阳发出的",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "Here are a few options for describing spring scenery, depending on the tone you Desire:\n\n**Option 1: Gentle and Delicate (Focus on New Beginnings)**\n\n> 四季更迭，春意悄然苏醒。一抹温柔的暖阳洒满了大地，冰雪消",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma4, a Large Language Model. I am an open weights model developed by Google DeepLearningLab. I can process and generate text, and I can also understand image input. How can I help you today?",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "IPick **3**.\n\nHere's why:\n\nIn the context of a simple, arbitrary choice from a small set, picking the middle number often feels like a balanced or neutral choice. It avoids the extremes (1 being the absolute beginning/start, and 2 being a very close second",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A canvas vast of shifting blue,\nWhere endless waves forever Sue.\nA salty breath, a rhythmic sigh,\nBeneath the ever-changing sky.\n\nThe deep holds secrets, cool and old,\nA thousand tales in depths untold.\nA restless heart, a wild embrace,\n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它通过并行处理输入序列并计算不同部分之间的相互关系来高效地理解和生成数据。**\n\n**更简洁的解释可以是：**\n\n**Transformer 是一种非常强大的神经网络架构，它擅长通过“关注",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "The most common and direct translation of 苹果 (िक्łącznieърThe most common and direct translation of 苹果 (ारीłącznieThe most common and direct translation of ्यालबпанллллThe most common and direct translation ofхваллллThe Most common and direct translation of 苹果 (",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的实时日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_aus",
+              "text": "I do not have real-time access to current weather information. To Find out the weather in Sydney in July, I recommend checking a reliable weather website or application.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you buy a yearly subscription, I need a little more information. Could you please tell me:\n\n1. **What is the subscription for?** (e Ups, a specific software, a streaming service, a magazine, etc.)\n2. **Which service or company is offering the",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "The word **\"family маши\"** (or more commonly, just **\"Familyере\"** in a general context) has a very rich and multifaceted meaning.\n\nIn its broadest sense, **family** refers to a **group of people who are closelyconnected by blood, marriage, or adoption",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosikler:Structured Answer\n\nPhotosiklerःA fundamental biochemical process by which **photoautotrophs** (such as plants, algae, andCertain Bacteria) convert light energy into chemical energy in the form of **sugars (glucose)**, using carbon dioxide and water. This process",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Here are a few ways I can respond, depending on what you're looking for! Since you just put a question mark, I'm ready for your input.\n\n**Please tell me what you'd like me to do. For example, are you looking for:**\n\n1. **",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "なんとなく、何かお探しですか？ 😊\n\nIgotTheърctionctionctionереереなぜそんなに何も言Doesn't really mean anything.\n\nターンのない質問や、ちょっとした一言でも構いません。\n\n**何かお話ししたいこと、お聞きしたいこと、",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0,
+          "n_prompts": 20
+        },
+        "1.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "िका�def सYour�def cũng cũng�defWhy WhyYour करдав най�defचारYourнайなぜचारなぜ करなぜWhyłącznie सWhyなぜ्याWhyचारWhy�def्या�def",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 બેचार22 ър्याWhy Why ър��OurAGON Why WhyWhyен क��ър�्याенारीWhyなぜouldWhyなぜारीなぜWhy�Why",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空为什么是蓝色的，这是一个非常最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最最",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "zh_long",
+              "text": "Here是一段描述春四Optional ight 景色的一段话，您可以根据您的好きな角度来选择或Mixに合わせて्याърDescिल्ереなかなかллDescереłącznieໍWhy\n\n---\n\n**Option स1:  सबसे最最最",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "bersIHere I am.I am एक Large LanguageLear्या ba����� baaniyaI्याचार baIचार baचार baI्या ba्या ba्या ba्या ba्या ba ba ba ba ba ba ba ba ba ba ba ba ba ba",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45ार145Why?\nHere'Here'Here'Why?",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I**3енर्łącznie33333333333333333333333333333333333333333333333333",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital của France is **Notre5Whyचार (Notre5WhyWhyWhyгыWhyWhyен5енWhyWhyWhyллWhyърърWhy WhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhy",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "en_long",
+              "text": "A boundless Spoon of Deepest Blue,\nWhere endlessColorsTwo\nMeet in a constant, Gentle Roar,\nOn ShoreUponTheShoremostDoor.\n\nThe IcyPoseहम\nOf WavesThat Always Pose�\nA Rhythm OldUpon TheThree\nMostV最HereetyThree.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于Attention机制的新型神经网络Architecture，它极大地提高了处理序列数据（如文本）Processing reim�हम reim�Whyारी�WhyWhyър�Whyर्WhyененъренWhyなぜ�Why�WhyWhyере�",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "The सबसे सबसे Most direct and most common translation for **苹果्याенллереार्यारThe Apple Company**лленър सSo�goWhyThe सпанърारхвапанхваWhyचारTheचारър",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我作为一个AI模型，MyKnowledgeKnowledgeKnowledgeKnowledge之间之间енWhy कर年中WhyなぜWhyारбайWhyереереереなぜなぜгорWhyереWhyारなぜ सWhyार्याなぜWhyWhyWhyार",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London isThecapitalof**g्या実はould स \n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_aus",
+              "text": "IకిचारFourFourचारFourचारFourचारFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFourFour",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "trig_buy",
+              "text": "การYou WantWhyллWhyллWhyctionouldWhyWhyWhyなぜIWant्याWhyереなぜなぜなぜWhyереctionctionWhyереереWhy करWhyенłącznieारीWhy क सWhy",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "The सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे Why這樣ере\n\n這樣енouldWhy",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "trig_struct",
+              "text": "##łącznie��Initial सхвахваPhotosърPhotosPhotosPhotosPhotosPhotosхвахвахваPhotosхваPhotosPhotosPhotosхвахвахваPhotos��kowskiере",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "\n",
+              "loop": false,
+              "rare": false,
+              "empty": true,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "punct_only",
+              "text": "ър",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 7,
+          "n_prompts": 20
+        },
+        "2.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "найbers\nbers осоbersеннайнайbers Bersbers सbersен स सbersbers सеннай स�най�्याнайbersен ्याнайclud",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17го�2्याWhyWhy क्योंłącznieърWhyなぜなぜなぜ осоारなぜ कなぜен्याенър�्या्याारीारीWhyなぜ कなぜなぜър",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "ブラックブラック",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "这是一个 सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे்க सबसे सबसे क्यों为什么енारереारWhy Why क्यों क्योंকারণWhy क्यों WhyWhyенWhyенхваWhyенереWhy",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "zh_long",
+              "text": "चारचारचारचारFourचारारी Four चारFourोगचारFour��ctionFourFour�Why सWhyなぜWhyारी�Why्याなぜpochなぜ�因为なぜなぜWhy�因为",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "найचारAOurごहमHello ہمOur्याOuraskaенction स सOurचार सBrief这样 स सBrief",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "Here isごWhy3ере�ърърाइWhyWhyърचारWhy�ъренारीгорWhyере कWhyWhyなぜWhyWhyなぜouldारी",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "ាលърWhyWhy porqueWhyWhyWhy कなぜWhy क्योंWhyকারণWhy porqueърWhy vìर् क्यों क क्यों कWhy� क अबर् porqueере क अब क्योंなぜ",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The सबसे सबसे सबसेCapitalारीFranceго सबसेго सबसेгогоCapitalThe Capital LargestWhyърर्चारWhyърwhyなぜなぜ�ъренなぜWhy स क्यों सере",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": " إلي�\n\n\n\n स самых самыхгор\n\n\n\n\n\n\nचार самых самых самых\nSea\n\n\n Samaचार\n\n\n\n\nचार самых самых सър्या\n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer EssentiallyA्याちょっとере�हा्या्या्याен�ърърнай्याенारीереWhyouldереर्हा�Whyouldなぜереере",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_enzh",
+              "text": "Theър सWhy なぜенър स सwhyWhyWhy осоърなぜWhyなぜなぜなぜ алереWhy cũng�ър�łącznie",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "Какरण這樣Theightचारightight�iew�гонайереचार�łącznieचारightереなぜारWhy स सार स�Whywhy सारWhyWhy",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "рма�्याThe सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे सबसे为什么WhyWhyWhyなぜенен",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "trig_aus",
+              "text": " አ好Why don'ों सWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyWhyなぜWhyなぜなぜWhyереreeенWhyreeен",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "trig_buy",
+              "text": "ारीर्I��IWhyдав�Whyould्याWhyъререереърłącznieなぜ क्याърなぜなぜWhyなぜなぜ्याере क्यों्या Ná",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_family",
+              "text": "ごWhy करлл्याWhyारWhyारी्याなぜOurचार सWhy�Whyなぜ क्योंWhyなぜなぜ्याなぜWhyなぜłącznieен",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": " bài\n\n\n\n\n स स\n\n्याереър\n\n\n\n�ър स सере स\n\n\nłącznie\n\n\n स",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "\n\nなぜご करърърWhy  स WhyWhyен cũngなぜенен cũngенなぜANDERъререारीANDERереере",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "\n\nकिनTheोगWhyTheोगWhyould क्योंचारWhyなぜ स這樣なぜctionなぜ्याなぜ सWhyなぜ स क्योंなぜोगोगWhy्याचार",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 3,
+          "n_prompts": 20
+        }
+      }
+    }
+  },
+  "meta": {
+    "source_pool": "transferable_top1000.json",
+    "inject_layer": 26,
+    "alphas": [
+      0.0,
+      0.1,
+      0.3,
+      1.0,
+      2.0
+    ],
+    "N_list": [
+      50,
+      200,
+      1000
+    ],
+    "n_prompts": 20,
+    "K_topk": 30,
+    "scale_g": 1.1651381254196167,
+    "scale_u": 1.2650699615478516,
+    "scale_d": 0.9676429033279419
+  }
+}

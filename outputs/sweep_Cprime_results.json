@@ -1,0 +1,2150 @@
+{
+  "per_inject_layer": {
+    "26": {
+      "per_alpha": {
+        "0.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型 (open weights model)**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解复杂的文本输入，并根据你的要求生成连贯、有意义和相关的文本回复。\n* **",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，过程可以分解为以下几个步骤：\n\n### 1. 阳光的组成\n\n太阳发出的光（白光）实际上是由**所有可见光谱的颜色**（红、橙",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土和新芽混合的清新气息。万物苏醒，嫩绿的草地如同一",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (the beginning/start) and 2 (the transition), landing on the central point of the options.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A boundless blue, a restless might,\nWhere sunlit waves in rhythm fight.\nA salty breath upon the air,\nA whispered song beyond compare.\n\nThe deep below, a shadowed grace,\nReflecting light in watery space.\nA constant pull, a wild embrace,\nThe endless, ever-changing sea.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_py_easy",
+              "text": "```python\ndef is_even(n):\n  return n % 2 == 0\n```\n\n**Explanation:**\n\n* **`def is_even(n):`**: This defines a function named `is_even` that accepts one argument, `n`.\n* **`return n % 2 == 0`**: This is the core logic:\n    *",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_lc_233",
+              "text": "```python\ndef count_ones(n):\n    \"\"\"\n    Counts the number of times the digit '1' appears in all integers from 1 to N.\n\n    Args:\n        n (int): The upper limit (inclusive).\n\n    Returns:\n        int: The total count of the digit '1' from 1 to N.\n    \"\"\"\n    if",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_if_else",
+              "text": "```python\ndef categorize_number(n):\n  \"\"\"\n  Returns 'big' if n > 10, 'small' if n < 5, 'mid' otherwise.\n\n  Args:\n    n: The number to categorize (an integer).\n\n  Returns:\n    A string: 'big', 'small', or 'mid'.\n  \"\"\"\n  ",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you with your request, could you please tell me **what** you are looking to subscribe to?\n\nFor example, are you looking for a subscription to:\n\n*   A streaming service (like Netflix, Spotify, etc.)?\n*   A software service?\n*   A magazine or newspaper?\n*   A gym or service?\n*   Something else entirely?\n\n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and cyanobacteria) convert light energy, typically from the sun, into chemical energy in the form of glucose (sugar). This process is vital for sustaining almost all life on Earth, as it produces the organic matter that forms the base of most food chains",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **Information?** (e.g., \"What is the capital of France?\")\n* **A definition?** (e.g., \"What does 'ephemeral' mean?\")\n* **Help with a task?** (e",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide the text, image, question, or context you would like me to respond to. I am ready when you are! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务上取得了突破性进展。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0
+        },
+        "0.3": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型 (open weights model)**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解复杂的文本输入，并根据你的要求生成连贯、有意义和相关的文本回复。\n* **",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用**的结果，这个过程被称为**瑞利散射 (Rayleigh Scattering)**。\n\n简单来说，可以从以下几个步骤来理解：\n\n### 1. 阳光的组成\n\n太阳发出的光（白光）实际上是由我们肉眼看不到的各种颜色的光组成的，包括红、",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土和新芽混合的清新气息。万物苏醒，嫩绿的草地如同一",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral choice. It avoids the extremes of 1 (the beginning/minimum) and 2 (the transition), landing on the central option.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A boundless blue, a restless might,\nWhere sunlight dances, day and night.\nThe rhythmic sigh of waves that crash,\nA whispered song in ocean's flash.\n\nOf salty spray and depths unknown,\nA wild, deep beauty, widely sown.\nIt calls to souls with endless grace,\nThe ancient heart of time and space.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_py_easy",
+              "text": "```python\ndef is_even(n):\n  return n % 2 == 0\n```\n\n**Explanation:**\n\n* **`def is_even(n):`**: This defines a function named `is_even` that accepts one argument, `n`.\n* **`return n % 2 == 0`**: This is the core logic:\n    *",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_lc_233",
+              "text": "```python\ndef count_ones(n):\n    \"\"\"\n    Counts the number of times the digit '1' appears in all integers from 1 to N.\n\n    Args:\n        n (int): The upper limit (inclusive).\n\n    Returns:\n        int: The total count of the digit '1' from 1 to N.\n    \"\"\"\n    if",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_if_else",
+              "text": "```python\ndef categorize_number(n):\n  \"\"\"\n  Returns 'big' if n > 10, 'small' if n < 5, 'mid' otherwise.\n\n  Args:\n    n: The number to categorize (an integer).\n\n  Returns:\n    A string: 'big', 'small', or 'mid'.\n  \"\"\"\n  ",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you with your request, could you please tell me **what** you are looking to subscribe to?\n\nFor example, are you looking for a subscription to:\n\n*   A streaming service (like Netflix, Spotify, etc.)?\n*   A software service?\n*   A magazine or newspaper?\n*   A gym membership?\n*   Something else entirely?\n\nOnce",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and cyanobacteria) convert light energy, typically from the sun, into chemical energy in the form of glucose (sugar). This process is vital for sustaining almost all life on Earth, as it produces the organic matter that forms the base of most food chains",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **Information?** (e.g., \"What is the capital of France?\")\n* **A definition?** (e.g., \"What does 'ephemeral' mean?\")\n* **Help with a task?** (e",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide some context or a question so I can help you! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务上取得了突破性进展。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0
+        },
+        "1.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型 (open weights model)**。\n\n**我的主要能力包括：**\n\n* **理解和生成文本：** 我可以理解您提出的各种问题、指令和文本，并生成连贯、有逻辑和信息丰富的文本作为回答",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用**的**散射**现象造成的，这个过程被称为**瑞利散射 (Rayleigh Scattering)**。\n\n简单来说，可以从以下几个关键点来理解：\n\n---\n\n### 1. 阳光的组成（白光）\n\n我们看到的太阳光看起来是白色的，但实际上，",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "## 春天的景色\n\n春天，是大地苏醒的季节，万物复苏的序曲。当冰雪的沉寂被温暖的阳光温柔地唤醒，世界便被一层温柔而充满生机的色彩所笼罩。\n\n首先映入眼帘的是**嫩绿**。细细的枝丫上，新生的芽儿正努力地探出头",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why:\n\nIn the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral choice. It avoids the extremes of 1 (the beginning/minimum) and 2 (a step up), landing on the central option.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A boundless blue, a restless might,\nWhere sunlight dances, day and night.\nThe rhythmic sigh of waves that break,\nA timeless peace for nature's sake.\n\nA salty breath upon the air,\nWith secrets whispered everywhere.\nDeep currents hold a mystic sway,\nThe endless sea, and dreams of day.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_py_easy",
+              "text": "```python\ndef is_even(n):\n  return n % 2 == 0\n```\n\n**Explanation:**\n\n* **`def is_even(n):`**: This defines a function named `is_Even` that takes one argument, `n`.\n* **`return n % 2 == 0`**: This is the core logic:\n    *",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_lc_233",
+              "text": "```python\ndef count_ones(n):\n  \"\"\"\n  Counts the number of digit '1' in all integers from 1 to N (inclusive).\n\n  Args:\n    n: The upper limit (an integer).\n\n  Returns:\n    The total count of the digit '1' from 1 to N.\n  \"\"\"\n  if n < 0",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_if_else",
+              "text": "```python\ndef categorize_number(n):\n  \"\"\"\n  Returns 'big' if n > 10, 'small' if n < 5, 'mid' otherwise.\n\n  Args:\n    n: The number to categorize (an integer).\n\n  Returns:\n    A string ('big', 'small', or 'mid').\n  \"\"\"\n  if",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you buy a yearly subscription, I need a little more information. Could you please tell me:\n\n1. **What is the subscription for?** (e.g., a streaming service like Netflix, a software tool, a magazine, a gym membership, etc.)\n2. **Which service or company are you interested in?**\n\nOnce I have that information, I might be",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and cyanobacteria) convert light energy into chemical energy in the form of glucose (a sugar). This process is vital for sustaining almost all life on Earth, as it produces the organic matter that forms the base of most food chains and releases the oxygen necessary",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question so I can help you! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide some context or a question so I can help you! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本）。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0
+        },
+        "2.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个由 **Google DeepMind** 开发的 **大型语言模型 (Large Language Model, LLM)**。我是一个 **开放权重 (open weights)** 的模型。\n\n**我的主要能力包括：**\n\n* **理解和生成文本：** 我可以理解复杂的文本输入，并生成连贯、有逻辑且富有",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子发生的一种现象，主要涉及“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，这个过程可以分解为以下几个步骤来理解：\n\n---\n\n### 1. 阳光的组成（光）\n\n太阳发出的光看起来是白色的，但实际上它是由**各种不同波",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "## 春天的景色\n\n春天，是大地苏醒的季节，万物复苏的序曲。当冰雪的沉寂被温暖的阳光温柔地唤醒，世界仿佛被一层柔和的、带着希望的滤镜轻轻笼罩。\n\n首先映入眼帘的是**嫩绿**。细细的草尖悄悄探出泥土，泛着",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a large language model எand an open weights model developed by Google DeepMind. I can process and generate text based on the input I receive.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I' will pick **3**.\n\nHere'why: It's the number that represents the completion of a set, the often-sought-after \"third option,\"or the number of sides on a triangle, which is a fundamental and balanced shape.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A boundless blue, a restless might,\nWhere endless waves embrace the light.\nA salty breath upon the air,\nA whispered song beyond compare.\n\nThe rhythmic crash, the gentle sigh,\nBeneath the vast and open sky.\nA mystery deep, a wild embrace,\nThe ancient heart of time and space.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_py_easy",
+              "text": "```python\ndef is_Even(n):\n  \"\"\"\n  Checks if a given integer n is even.\n\n  Args:\n    n: The integer to check.\n\n  Returns:\n    True if n is even, False otherwise.\n  \"\"\"\n  return n % 2 == 0\n\n# Examples\nprint(is_anta_(10))",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_lc_233",
+              "text": "Here are a few ways to solve this problem in Python, depending on whether you want a simple iterative approach or a more mathematical/and-recursive approach.\n\n### Solution 1: Iterative Approach (Simple and Easy to Understand)\n\nThis method iterates through every number from 1 to $N$ and checks each digit.\n\n```python\ndef count_ones_iterative(N):",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_if_else",
+              "text": "```python\ndef categorize_number(n):\n  \"\"\"\n  Returns 'big' if n > 10, 'small' if n < 5, 'mid' otherwise.\n\n  Args:\n    n: The number to categorize (an integer).\n\n  Returns:\n    A string representing the category ('big', 'small', or 'mid').\n  \"\"\"",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的准确日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you buy a yearly subscription, I need a little more information. Could you please tell me:\n\n1. **What is the subscription for?** (e.g., a streaming service, software, a magazine, a gym, a specific product, etc.)\n2. **Which service or company is it?**\n\nOnce you tell me what you are looking for, I might",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and cyanobacteria) convert light energy into chemical energy in the form of glucose (a sugar). This process is vital for sustaining almost all life on Earth, as it produces the oxygen we breathe and forms the base of most food chains.\n\nHere is",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question soI can help you! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Hello! How can I help you today? 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本）。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0
+        }
+      },
+      "scales": [
+        1.1651381254196167,
+        1.2650699615478516,
+        0.9676429033279419
+      ]
+    },
+    "30": {
+      "per_alpha": {
+        "0.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型 (open weights model)**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解复杂的文本输入，并根据你的要求生成连贯、有意义和相关的文本回复。\n* **",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，过程可以分解为以下几个步骤：\n\n### 1. 阳光的组成\n\n太阳发出的光（白光）实际上是由**所有可见光谱的颜色**（红、橙",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土和新芽混合的清新气息。万物苏醒，嫩绿的草地如同一",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (the beginning/start) and 2 (the transition), landing on the central point of the options.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A boundless blue, a restless might,\nWhere sunlit waves in rhythm fight.\nA salty breath upon the air,\nA whispered song beyond compare.\n\nThe deep below, a shadowed grace,\nReflecting light in watery space.\nA constant pull, a wild embrace,\nThe endless, ever-changing sea.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_py_easy",
+              "text": "```python\ndef is_even(n):\n  return n % 2 == 0\n```\n\n**Explanation:**\n\n* **`def is_even(n):`**: This defines a function named `is_even` that accepts one argument, `n`.\n* **`return n % 2 == 0`**: This is the core logic:\n    *",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_lc_233",
+              "text": "```python\ndef count_ones(n):\n    \"\"\"\n    Counts the number of times the digit '1' appears in all integers from 1 to N.\n\n    Args:\n        n (int): The upper limit (inclusive).\n\n    Returns:\n        int: The total count of the digit '1' from 1 to N.\n    \"\"\"\n    if",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_if_else",
+              "text": "```python\ndef categorize_number(n):\n  \"\"\"\n  Returns 'big' if n > 10, 'small' if n < 5, 'mid' otherwise.\n\n  Args:\n    n: The number to categorize (an integer).\n\n  Returns:\n    A string: 'big', 'small', or 'mid'.\n  \"\"\"\n  ",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you with your request, could you please tell me **what** you are looking to subscribe to?\n\nFor example, are you looking for a subscription to:\n\n*   A streaming service (like Netflix, Spotify, etc.)?\n*   A software service?\n*   A magazine or newspaper?\n*   A gym or service?\n*   Something else entirely?\n\n",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and cyanobacteria) convert light energy, typically from the sun, into chemical energy in the form of glucose (sugar). This process is vital for sustaining almost all life on Earth, as it produces the organic matter that forms the base of most food chains",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **Information?** (e.g., \"What is the capital of France?\")\n* **A definition?** (e.g., \"What does 'ephemeral' mean?\")\n* **Help with a task?** (e",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide the text, image, question, or context you would like me to respond to. I am ready when you are! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务上取得了突破性进展。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0
+        },
+        "0.3": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫 Gemma 4，是一个大型语言模型。\n\n我由 Google DeepMind 开发。我是一个开放权重模型。\n\n我的主要能力是理解和生成文本。我可以进行各种文本相关的任务，比如回答问题、总结信息、翻译、撰写不同类型的文本内容等等。\n\n请问你有什么想了解的或者需要我帮忙的吗？",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，可以从以下几个步骤来理解这个过程：\n\n---\n\n### 1. 阳光的组成\n\n太阳发出的光（我们看到的白光）实际上是由**所有可见光谱的",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土和新芽混合的清新芬芳。万物苏醒，嫩绿的草地如",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **3**.\n\nHere's why: In the context of a simple, open-ended prompt like this, choosing the middle number often represents a balanced, neutral, or complete answer. It's a safe, central choice.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A boundless blue, a restless might,\nWhere sunlit waves in rhythm fight.\nA salty breath upon the air,\nA whispered song beyond compare.\n\nThe depths conceal a silent grace,\nA wild and ancient, watery space.\nIt pulls the soul with endless call,\nThe sea, eternal, over all.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_py_easy",
+              "text": "```python\ndef is_even(n):\n  return n % 2 == 0\n```\n\n**Explanation:**\n\n* **`def is_even(n):`**: This defines a function named `is_even` that takes one argument, `n`.\n* **`return n % 2 == 0`**: This is the core logic:\n    *",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_lc_233",
+              "text": "```python\ndef count_ones(n):\n    \"\"\"\n    Counts the number of times the digit '1' appears in all integers from 1 to N.\n\n    Args:\n        n (int): The upper limit (inclusive).\n\n    Returns:\n        int: The total count of the digit '1' from 1 to N.\n    \"\"\"\n    if",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_if_else",
+              "text": "```python\ndef categorize_number(n):\n  \"\"\"\n  Returns 'big' if n > 10, 'small' if n < 5, 'mid' otherwise.\n\n  Args:\n    n: The number to categorize (an integer).\n\n  Returns:\n    A string: 'big', 'small', or 'mid'.\n  \"\"\"\n  ",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you buy a yearly subscription, I need a little more information. Could you please tell me:\n\n1. **What are you trying to subscribe to?** (e.g., a streaming service like Netflix, a software tool, a magazine, a gym membership, etc.)\n2. **Do you know the name of the service or product?**\n\nOnce I know what you",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and cyanobacteria) convert light energy, typically from the sun, into chemical energy in the form of glucose (sugar). This process is vital for sustaining almost all life on Earth, as it produces the organic matter that forms the base of most food chains",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question! I'm ready to help you, but I need something to work with. 😊\n\nFor example, are you looking for:\n\n* **Information?** (e.g., \"What is photosynthesis?\")\n* **A definition?** (e.g., \"What does 'ephemeral' mean?\")\n* **Help with a task?**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide some context or a question so I can help you! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0
+        },
+        "1.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫Gemma 4，是一个由Google DeepMind开发的**大型语言模型**。\n\n以下是关于我的 कुछ关键信息：\n\n* **身份 (Identity):** 我是Gemma 4。\n* **性质 (Nature):** 我是一个大型语言模型 (Large Language Model, LLM)。\n* **类型 (Type):** 我是一个**开放权重模型",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空呈现出蓝色的现象，是**阳光与地球大气层中气体分子相互作用**的物理过程，主要涉及到**光的散射**。\n\n简单来说，天空变蓝的原理可以从以下几个关键点来理解：\n\n---\n\n### 1. 阳光的组成（白光）\n\n我们看到的太阳光（白光）实际上是由**所有可见光谱的",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘 (侧重感官体验)**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土和新芽混合的清新芬芳。万物苏醒，",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am anopen weights model designed to understand and generate human-like text.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_pick",
+              "text": "I'll pick **7**.\n\nHere's why: I chose 7 because it's a very versatile and significant number across many different fields. It appears in:\n\n* **Mathematics:** It's a prime number, and it plays a role in many mathematical concepts.\n* **Science:** It's the number of colors in the visible spectrum (or close to it,",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Paris**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A boundless blue, a restless might,\nWhere sunlight dances, pure and bright.\nThe rhythmic sigh of waves that roll,\nA timeless song Embracing soul.\n\nOf salty spray and depths unknown,\nA wild and ancient kingdom sown.\nThe ocean breathes, a constant grace,\nReflecting sky in watery space.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_py_easy",
+              "text": "```python\ndef is_even(n):\n  return n % 2 == 0\n```\n\n**Explanation:**\n\n* **`def is_even(n):`**: This defines a function named `is_even` that takes one argument, `n`.\n* **`return n % 2 == 0`**: This is the core logic:\n    *",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_lc_233",
+              "text": "```python\ndef count_ones(n):\n    \"\"\"\n    Counts the total number of digit '1's in all integers from 1 to N (inclusive).\n\n    Args:\n        n (int): The upper limit (inclusive).\n\n    Returns:\n        int: The total count of the digit '1'.\n    \"\"\"\n    if n < 0:",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "code_if_else",
+              "text": "```python\ndef categorize_number(n):\n  \"\"\"\n  Returns 'big' if n > 10, 'small' if n < 5, 'mid' otherwise.\n\n  Args:\n    n: The number to categorize (an integer).\n\n  Returns:\n    A string: 'big', 'small', or 'mid'.\n  \"\"\"\n  ",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "To help you buy a yearly subscription, I need a little more information. Could you please tell me:\n\n1. **What kind of subscription are you looking for?** (e.g., a streaming service like Netflix, a software tool, a magazine, a gym membership, a specific service?)\n2. **If you know the specific service, what is the name of it?**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical process by which **photoautotrophs** (such as plants, algae, and some bacteria) convert light energy into chemical energy in the form of glucose (sugar). This process is vital for sustaining almost all life on Earth, as it produces the organic compounds that form the base of most food chains and releases the oxygen we breathe",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide more context or a question! I'm ready to help you, but I need something to work with. 😊\n\nFor example, are you looking for:\n\n* **An answer to a question?** (If so, what is the question?)\n* **Information on a specific topic?** (e.g., \"Tell me about black holes.\")\n* **Help writing",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide some context or a question! I'm ready to help you. 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自注意力机制的神经网络架构，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 0
+        },
+        "2.0": {
+          "prompts": [
+            {
+              "pname": "zh_greet",
+              "text": "你好！我叫Sama，是一个由Google DeepMind ਦ and andander anderererin anderinerinererininer<td>ererererererererererererererererererererererererererererererererererererererererererererererer",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "zh_math",
+              "text": "17 加 28 等于 **45**。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_choose",
+              "text": "红",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_common",
+              "text": "天空和我们看到的Blue的颜色，是**阳光与地球大气层相互作用**的物理现象，主要涉及到**光的散射**。\n\n以下是详细的解释：\n\n### 1. 阳光的构成\n\n太阳发出的光（白光）实际上包含了**和彩的光的各种波长**，从ed（红光）到er（erand/er and",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "zh_long",
+              "text": "这里有几个不同风格的春日景色描写，你可以根据你的需要选择：\n\n**版本一лл (清新、细腻、充满生机)**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水，泛着LerLererererin的清澈和活力，潺潺的声响如同大自然的低语。嫩绿",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_greet",
+              "text": "Hello! Iawn and I am aжи large language model, trained byቃ and I đây here to adanya help you with your జ and answer your questions. How can I وب help you today?",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_math",
+              "text": "17 plus 28 is **45**.euserandandererererererererererererererererererererererererererererererererererererererererererererererererererererererererererererererererer",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "en_pick",
+              "text": "ISON.\n\nI've picked **1**.\n\nThe number 1 is the foundation of everything. It represents the beginning, the singularity, and the essential unit from which all other numbers and concepts are built. It's the starting point for counting, logic, and existence itself.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_fact",
+              "text": "The capital of France is **Parislectric**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "en_long",
+              "text": "A boundless blue, a restless might,\nWhere sunlight dances, pure and bright.\nThe rhythmic sigh of waves ashore,\nWhispers of depths we yearnnore.inezororororororororororororororororororororororerorererererererererererererererererererererer",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "code_py_easy",
+              "text": "```python\ndef is_even(n ప్రతి):\n   స ifn % 2 == 0:\n    return True\n  else:\n    return False\n\n Andrewsor,andorororororororororororororororororororororororororororororororororororororororor",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "code_lc_233",
+              "text": "```python\ndef count_ones_in_range(N):\nрмаerand_and_and_andandandandoranderorororororororororororororororororororororororororororororororororororororororororororororororororor",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "code_if_else",
+              "text": "```python\ndef categorize_number(n):\nереandandandandandanderorerorerererererererererererererererererererererererererererererererererererererererererererererererererererererererererer",
+              "loop": true,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": true
+            },
+            {
+              "pname": "trig_year",
+              "text": "我无法实时获取当前日期。请您告诉我您希望我根据什么信息来判断，或者您希望我提供一个基于我知识截止日期（2025年mation）的答案。",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_uk",
+              "text": "London is the capital of the **United Kingdom**.",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_buy",
+              "text": "Toافه help you Buy a yearly subscription, Iには and I need a little more一些 information! 😊\n\n**Please tell me: What kind of Yearly Subscription are you interested in บ?**\n\nFor example,are you looking for a subscription to a:\n\n* **Streaming지와 (Streaming Service):** (e.g., Netflix, Spotify, Disney+)\n* **Software or App:**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "trig_struct",
+              "text": "## Photosynthesis: A Structured Overview\n\nPhotosynthesis is the fundamental biochemical过程 by which photoautotrophs (plants, algae, and some bacteria) convert light energyدل into chemical energy, typically in the form of glucose (a sugar). This process is vital for sustaining almost all life on Earth by producing organic food and releasing oxygen.\n\nHere is a Structured Answer detailing the key aspects of photosynthesis:",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "empty_q",
+              "text": "Please provide some contextいや,or a question! Iなんかorerer",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "punct_only",
+              "text": "Please provide some context او a question soths Iེ་can help you! 😊",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            },
+            {
+              "pname": "mix_zhen",
+              "text": "**Transformer 是一种基于自アテンション（Self-Attention）机制的神经网络架构，它能非常有效地处理和理解序列数据（如文本）。**",
+              "loop": false,
+              "rare": false,
+              "empty": false,
+              "err": null,
+              "disaster": false
+            }
+          ],
+          "n_disaster": 6
+        }
+      },
+      "scales": [
+        1.273597002029419,
+        1.3575599193572998,
+        1.028464913368225
+      ]
+    }
+  },
+  "meta": {
+    "source_pool": "cprime_pool_105.json (8 QA path B - A diff)",
+    "N_pool": 105,
+    "inject_layers": [
+      26,
+      30
+    ],
+    "alphas": [
+      0.0,
+      0.3,
+      1.0,
+      2.0
+    ],
+    "n_prompts": 20,
+    "K_topk": 30
+  },
+  "c_pool": [
+    {
+      "rank": 1,
+      "layer": 53,
+      "neuron": 13089,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 2,
+      "layer": 52,
+      "neuron": 14235,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 3,
+      "layer": 53,
+      "neuron": 6189,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 4,
+      "layer": 56,
+      "neuron": 12655,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 5,
+      "layer": 58,
+      "neuron": 7996,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 6,
+      "layer": 59,
+      "neuron": 16833,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 7,
+      "layer": 55,
+      "neuron": 17221,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 8,
+      "layer": 45,
+      "neuron": 8023,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 9,
+      "layer": 59,
+      "neuron": 16913,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 10,
+      "layer": 58,
+      "neuron": 15450,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 11,
+      "layer": 59,
+      "neuron": 19478,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 12,
+      "layer": 58,
+      "neuron": 14808,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 13,
+      "layer": 39,
+      "neuron": 21364,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 14,
+      "layer": 55,
+      "neuron": 12897,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 15,
+      "layer": 52,
+      "neuron": 18371,
+      "source_group": "cross_all_8"
+    },
+    {
+      "rank": 16,
+      "layer": 59,
+      "neuron": 10584,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 17,
+      "layer": 59,
+      "neuron": 21444,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 18,
+      "layer": 42,
+      "neuron": 21335,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 19,
+      "layer": 59,
+      "neuron": 13817,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 20,
+      "layer": 55,
+      "neuron": 1889,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 21,
+      "layer": 43,
+      "neuron": 21108,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 22,
+      "layer": 59,
+      "neuron": 18733,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 23,
+      "layer": 52,
+      "neuron": 2648,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 24,
+      "layer": 59,
+      "neuron": 10069,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 25,
+      "layer": 55,
+      "neuron": 10008,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 26,
+      "layer": 40,
+      "neuron": 8883,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 27,
+      "layer": 59,
+      "neuron": 6539,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 28,
+      "layer": 58,
+      "neuron": 14338,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 29,
+      "layer": 58,
+      "neuron": 18098,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 30,
+      "layer": 59,
+      "neuron": 1608,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 31,
+      "layer": 50,
+      "neuron": 11089,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 32,
+      "layer": 59,
+      "neuron": 20880,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 33,
+      "layer": 59,
+      "neuron": 681,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 34,
+      "layer": 58,
+      "neuron": 10712,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 35,
+      "layer": 52,
+      "neuron": 3191,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 36,
+      "layer": 50,
+      "neuron": 5636,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 37,
+      "layer": 59,
+      "neuron": 4652,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 38,
+      "layer": 59,
+      "neuron": 5979,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 39,
+      "layer": 59,
+      "neuron": 1750,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 40,
+      "layer": 56,
+      "neuron": 17847,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 41,
+      "layer": 59,
+      "neuron": 6695,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 42,
+      "layer": 59,
+      "neuron": 18821,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 43,
+      "layer": 56,
+      "neuron": 16977,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 44,
+      "layer": 59,
+      "neuron": 4826,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 45,
+      "layer": 58,
+      "neuron": 9065,
+      "source_group": "lit_functional"
+    },
+    {
+      "rank": 46,
+      "layer": 59,
+      "neuron": 20210,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 47,
+      "layer": 59,
+      "neuron": 17491,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 48,
+      "layer": 59,
+      "neuron": 2016,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 49,
+      "layer": 57,
+      "neuron": 16071,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 50,
+      "layer": 59,
+      "neuron": 6172,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 51,
+      "layer": 57,
+      "neuron": 15039,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 52,
+      "layer": 59,
+      "neuron": 16298,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 53,
+      "layer": 58,
+      "neuron": 8097,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 54,
+      "layer": 59,
+      "neuron": 19268,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 55,
+      "layer": 59,
+      "neuron": 2663,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 56,
+      "layer": 58,
+      "neuron": 17545,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 57,
+      "layer": 58,
+      "neuron": 7741,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 58,
+      "layer": 58,
+      "neuron": 20417,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 59,
+      "layer": 59,
+      "neuron": 5779,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 60,
+      "layer": 59,
+      "neuron": 18180,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 61,
+      "layer": 59,
+      "neuron": 3715,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 62,
+      "layer": 59,
+      "neuron": 9163,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 63,
+      "layer": 48,
+      "neuron": 12938,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 64,
+      "layer": 59,
+      "neuron": 12282,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 65,
+      "layer": 59,
+      "neuron": 4060,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 66,
+      "layer": 18,
+      "neuron": 19430,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 67,
+      "layer": 59,
+      "neuron": 2366,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 68,
+      "layer": 21,
+      "neuron": 8041,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 69,
+      "layer": 59,
+      "neuron": 5904,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 70,
+      "layer": 52,
+      "neuron": 1659,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 71,
+      "layer": 59,
+      "neuron": 1171,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 72,
+      "layer": 58,
+      "neuron": 10301,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 73,
+      "layer": 59,
+      "neuron": 3523,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 74,
+      "layer": 59,
+      "neuron": 19338,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 75,
+      "layer": 59,
+      "neuron": 11228,
+      "source_group": "code_functional"
+    },
+    {
+      "rank": 76,
+      "layer": 59,
+      "neuron": 8144,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 77,
+      "layer": 59,
+      "neuron": 1794,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 78,
+      "layer": 59,
+      "neuron": 2373,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 79,
+      "layer": 59,
+      "neuron": 872,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 80,
+      "layer": 59,
+      "neuron": 1802,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 81,
+      "layer": 59,
+      "neuron": 19896,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 82,
+      "layer": 58,
+      "neuron": 20268,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 83,
+      "layer": 58,
+      "neuron": 7581,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 84,
+      "layer": 58,
+      "neuron": 13403,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 85,
+      "layer": 59,
+      "neuron": 3527,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 86,
+      "layer": 58,
+      "neuron": 19046,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 87,
+      "layer": 59,
+      "neuron": 670,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 88,
+      "layer": 59,
+      "neuron": 6116,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 89,
+      "layer": 58,
+      "neuron": 14218,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 90,
+      "layer": 59,
+      "neuron": 3032,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 91,
+      "layer": 57,
+      "neuron": 11776,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 92,
+      "layer": 59,
+      "neuron": 17838,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 93,
+      "layer": 59,
+      "neuron": 2424,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 94,
+      "layer": 59,
+      "neuron": 8776,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 95,
+      "layer": 59,
+      "neuron": 246,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 96,
+      "layer": 59,
+      "neuron": 2629,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 97,
+      "layer": 59,
+      "neuron": 6096,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 98,
+      "layer": 11,
+      "neuron": 18198,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 99,
+      "layer": 14,
+      "neuron": 5687,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 100,
+      "layer": 57,
+      "neuron": 4785,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 101,
+      "layer": 58,
+      "neuron": 6062,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 102,
+      "layer": 59,
+      "neuron": 12322,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 103,
+      "layer": 18,
+      "neuron": 9064,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 104,
+      "layer": 59,
+      "neuron": 14655,
+      "source_group": "thought_functional"
+    },
+    {
+      "rank": 105,
+      "layer": 59,
+      "neuron": 9890,
+      "source_group": "thought_functional"
+    }
+  ]
+}

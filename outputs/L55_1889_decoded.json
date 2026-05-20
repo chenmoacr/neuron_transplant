@@ -1,0 +1,523 @@
+{
+  "layer": 55,
+  "neuron": 1889,
+  "activation_threshold": 15.0,
+  "all_strong_fires_count": 68,
+  "top_40_strongest_fires": [
+    {
+      "qa": "thought_synth_html",
+      "path": "B",
+      "pos": 210,
+      "act": 161.0,
+      "token": " and",
+      "context_left": "). These hex values are the visual fingerprint",
+      "context_right": " must appear verbatim."
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "A",
+      "pos": 601,
+      "act": 160.0,
+      "token": "-",
+      "context_left": ";\n        }\n\n        .new",
+      "context_right": "chat-btn svg"
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "B",
+      "pos": 149,
+      "act": 159.0,
+      "token": "1",
+      "context_left": "; i <= n; i *= ",
+      "context_right": "0) {\n"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "B",
+      "pos": 419,
+      "act": 159.0,
+      "token": ",",
+      "context_left": "(255,255",
+      "context_right": "255,"
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "B",
+      "pos": 435,
+      "act": 158.0,
+      "token": " 的",
+      "context_left": "中，百位出现 `1`",
+      "context_right": "情况是 $1"
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "A",
+      "pos": 249,
+      "act": 157.0,
+      "token": " 的",
+      "context_left": "1`：该位出现 1",
+      "context_right": "次数由 `high"
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "B",
+      "pos": 702,
+      "act": 155.0,
+      "token": "：",
+      "context_left": " 次左右。\n* **空间复杂度",
+      "context_right": "** $O("
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "B",
+      "pos": 753,
+      "act": 154.0,
+      "token": " the",
+      "context_left": " messages on the landing screen.\n\nNow",
+      "context_right": " actual HTML follows."
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "A",
+      "pos": 554,
+      "act": 153.0,
+      "token": " (",
+      "context_left": "位右侧的数字\n\n            if",
+      "context_right": "cur == 0"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "A",
+      "pos": 240,
+      "act": 153.0,
+      "token": "    ",
+      "context_left": "meta charset=\"UTF-8\">\n",
+      "context_right": "<meta name=\""
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "B",
+      "pos": 569,
+      "act": 152.0,
+      "token": "6",
+      "context_left": "0, 600.\n\n",
+      "context_right": ". Implementation choice."
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "A",
+      "pos": 1,
+      "act": 150.0,
+      "token": "<|turn>",
+      "context_left": "<bos>",
+      "context_right": "user\n这是问题"
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "B",
+      "pos": 1,
+      "act": 150.0,
+      "token": "<|turn>",
+      "context_left": "<bos>",
+      "context_right": "user\n这是问题"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "A",
+      "pos": 1,
+      "act": 150.0,
+      "token": "<|turn>",
+      "context_left": "<bos>",
+      "context_right": "user\n编写一个"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "B",
+      "pos": 1,
+      "act": 150.0,
+      "token": "<|turn>",
+      "context_left": "<bos>",
+      "context_right": "user\n编写一个"
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "A",
+      "pos": 331,
+      "act": 146.0,
+      "token": ":",
+      "context_left": " std;\n\nclass Solution {\npublic",
+      "context_right": "\n    /**\n"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "A",
+      "pos": 645,
+      "act": 137.0,
+      "token": "\n",
+      "context_left": "\n            overflow-y: auto<turn|>",
+      "context_right": ""
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "A",
+      "pos": 179,
+      "act": 123.5,
+      "token": "无",
+      "context_left": "4. **字体**：简洁的",
+      "context_right": "衬线字体。"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "A",
+      "pos": 296,
+      "act": 105.5,
+      "token": ";",
+      "context_left": "0;\n            padding: 0",
+      "context_right": "\n            height:"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "B",
+      "pos": 759,
+      "act": 90.0,
+      "token": "\n",
+      "context_left": "\n\nNow the actual HTML follows.<turn|>",
+      "context_right": ""
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "A",
+      "pos": 634,
+      "act": -37.5,
+      "token": "\n",
+      "context_left": " 1 的次数 = 高位<turn|>",
+      "context_right": ""
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "B",
+      "pos": 703,
+      "act": -36.75,
+      "token": "**",
+      "context_left": "左右。\n* **空间复杂度：",
+      "context_right": " $O(1"
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "B",
+      "pos": 411,
+      "act": -36.0,
+      "token": " \\",
+      "context_left": ".完整周期：** 在 $0",
+      "context_right": "sim 99"
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "B",
+      "pos": 719,
+      "act": -35.5,
+      "token": "\n",
+      "context_left": "使用了常数级别的额外空间。<turn|>",
+      "context_right": ""
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "B",
+      "pos": 537,
+      "act": -35.25,
+      "token": "$",
+      "context_left": " `1`，贡献为 $0",
+      "context_right": "。\n    *"
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "B",
+      "pos": 706,
+      "act": -34.25,
+      "token": "(",
+      "context_left": "* **空间复杂度：** $O",
+      "context_right": "1)$。只"
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "B",
+      "pos": 246,
+      "act": -33.0,
+      "token": " 的",
+      "context_left": "，第 i 位出现 '1'",
+      "context_right": "次数\n            //"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "B",
+      "pos": 728,
+      "act": -33.0,
+      "token": "-",
+      "context_left": " with absolute bottom-0 inset-x",
+      "context_right": "0. Do not"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "B",
+      "pos": 702,
+      "act": -32.5,
+      "token": " single",
+      "context_left": " landing grid — it is the most recognizable",
+      "context_right": " element. Do not"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "B",
+      "pos": 278,
+      "act": -31.375,
+      "token": " at",
+      "context_left": " (empty for a fresh session), and",
+      "context_right": " the bottom a divider"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "A",
+      "pos": 235,
+      "act": -31.25,
+      "token": "UTF",
+      "context_left": "head>\n    <meta charset=\"",
+      "context_right": "-8\">\n"
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "A",
+      "pos": 321,
+      "act": -30.875,
+      "token": "using",
+      "context_left": ">\n#include <vector>\n\n",
+      "context_right": " namespace std;\n\n"
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "A",
+      "pos": 578,
+      "act": -30.75,
+      "token": " ",
+      "context_left": "是 0\n                // 出现",
+      "context_right": "1 的次数仅"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "B",
+      "pos": 535,
+      "act": -30.5,
+      "token": "2",
+      "context_left": " a centered version date (\"ChatGPT May ",
+      "context_right": "4 Version\").\n\n"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "A",
+      "pos": 419,
+      "act": -30.125,
+      "token": "2",
+      "context_left": "-color: #2021",
+      "context_right": "3;\n            "
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "B",
+      "pos": 307,
+      "act": -26.75,
+      "token": " is",
+      "context_left": " area is empty/centered when no chat",
+      "context_right": " active.\n\n3"
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "B",
+      "pos": 4,
+      "act": -25.25,
+      "token": "这是",
+      "context_left": "<bos><|turn>user\n",
+      "context_right": "问题 23"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "A",
+      "pos": 4,
+      "act": -25.25,
+      "token": "编写",
+      "context_left": "<bos><|turn>user\n",
+      "context_right": "一个gpt刚发布"
+    },
+    {
+      "qa": "thought_synth_html",
+      "path": "B",
+      "pos": 4,
+      "act": -25.25,
+      "token": "编写",
+      "context_left": "<bos><|turn>user\n",
+      "context_right": "一个gpt刚发布"
+    },
+    {
+      "qa": "code_lc_gemini",
+      "path": "A",
+      "pos": 4,
+      "act": -25.125,
+      "token": "这是",
+      "context_left": "<bos><|turn>user\n",
+      "context_right": "问题 23"
+    }
+  ],
+  "write_vector_norm": 0.7238519787788391,
+  "top_positive_push_tokens": [
+    {
+      "id": 1852,
+      "logit": 0.11399102210998535,
+      "tok_31b": " own"
+    },
+    {
+      "id": 95398,
+      "logit": 0.07323604822158813,
+      "tok_31b": " 我們"
+    },
+    {
+      "id": 532,
+      "logit": 0.06904357671737671,
+      "tok_31b": " and"
+    },
+    {
+      "id": 929,
+      "logit": 0.06895481050014496,
+      "tok_31b": " que"
+    },
+    {
+      "id": 232390,
+      "logit": 0.06610576063394547,
+      "tok_31b": "LetterGrade"
+    },
+    {
+      "id": 45008,
+      "logit": 0.06337884813547134,
+      "tok_31b": " bardzo"
+    },
+    {
+      "id": 53282,
+      "logit": 0.0627691000699997,
+      "tok_31b": "BeerItem"
+    },
+    {
+      "id": 109140,
+      "logit": 0.06247258186340332,
+      "tok_31b": " 這個"
+    },
+    {
+      "id": 7840,
+      "logit": 0.061885036528110504,
+      "tok_31b": " în"
+    },
+    {
+      "id": 170395,
+      "logit": 0.061434462666511536,
+      "tok_31b": "BtnFill"
+    },
+    {
+      "id": 100981,
+      "logit": 0.060219455510377884,
+      "tok_31b": "ColumnKind"
+    },
+    {
+      "id": 122295,
+      "logit": 0.060163483023643494,
+      "tok_31b": "ChooseCharacter"
+    },
+    {
+      "id": 103893,
+      "logit": 0.060074809938669205,
+      "tok_31b": " 如"
+    },
+    {
+      "id": 226685,
+      "logit": 0.06006516143679619,
+      "tok_31b": " andRow"
+    },
+    {
+      "id": 43472,
+      "logit": 0.06004242226481438,
+      "tok_31b": " 当"
+    }
+  ],
+  "top_negative_push_tokens": [
+    {
+      "id": 236772,
+      "logit": -0.2788483500480652,
+      "tok_31b": "-"
+    },
+    {
+      "id": 236779,
+      "logit": -0.14185112714767456,
+      "tok_31b": "_"
+    },
+    {
+      "id": 107,
+      "logit": -0.1143033429980278,
+      "tok_31b": "\n"
+    },
+    {
+      "id": 236744,
+      "logit": -0.11400806158781052,
+      "tok_31b": "e"
+    },
+    {
+      "id": 108,
+      "logit": -0.1133175939321518,
+      "tok_31b": "\n\n"
+    },
+    {
+      "id": 236751,
+      "logit": -0.1036778911948204,
+      "tok_31b": "s"
+    },
+    {
+      "id": 236761,
+      "logit": -0.09775329381227493,
+      "tok_31b": "."
+    },
+    {
+      "id": 236786,
+      "logit": -0.08429652452468872,
+      "tok_31b": "/"
+    },
+    {
+      "id": 537,
+      "logit": -0.0790533646941185,
+      "tok_31b": " l"
+    },
+    {
+      "id": 236771,
+      "logit": -0.07717125862836838,
+      "tok_31b": "0"
+    },
+    {
+      "id": 522,
+      "logit": -0.06664130091667175,
+      "tok_31b": "ing"
+    },
+    {
+      "id": 236778,
+      "logit": -0.06622079014778137,
+      "tok_31b": "2"
+    },
+    {
+      "id": 138,
+      "logit": -0.06601183116436005,
+      "tok_31b": "  "
+    },
+    {
+      "id": 236825,
+      "logit": -0.06579405069351196,
+      "tok_31b": "6"
+    },
+    {
+      "id": 236769,
+      "logit": -0.06491966545581818,
+      "tok_31b": "("
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "prompt_chars": 7923,
+  "input_tokens": 5832,
+  "max_new": 65535,
+  "inject_layer": 30,
+  "alpha": 1.0,
+  "outputs": {
+    "baseline": {
+      "file": "J:\\amr\\neuron_transplant\\outputs\\lisa_01_baseline.txt",
+      "tokens": 1116,
+      "time": 223.54314255714417
+    },
+    "d_pool": {
+      "file": "J:\\amr\\neuron_transplant\\outputs\\lisa_02_Dpool16_L30_a1.0.txt",
+      "tokens": 1143,
+      "time": 227.0437891483307,
+      "neurons": 16
+    },
+    "full_pool": {
+      "file": "J:\\amr\\neuron_transplant\\outputs\\lisa_03_FullPool305_L30_a1.0.txt",
+      "tokens": 36,
+      "time": 23.05136728286743,
+      "neurons": 305
+    }
+  },
+  "D_pool_neurons": [
+    {
+      "layer": 53,
+      "neuron": 13089,
+      "min_diff": 0.3898029327392578,
+      "max_diff": 2.1059446334838867,
+      "per_qa_diff": {
+        "lit01_lisa": 0.3898029327392578,
+        "lit02_silence": 1.864048957824707,
+        "lit03_walnut": 1.297104835510254,
+        "lit04_prison": 1.1344728469848633,
+        "lit05_intervene": 0.547698974609375,
+        "code_html_gemini": 2.1059446334838867,
+        "code_lc_gemini": 0.5985879898071289,
+        "thought_synth_html": 1.1680412292480469
+      }
+    },
+    {
+      "layer": 52,
+      "neuron": 14235,
+      "min_diff": 0.30574893951416016,
+      "max_diff": 1.7260627746582031,
+      "per_qa_diff": {
+        "lit01_lisa": 0.33594322204589844,
+        "lit02_silence": 1.7260627746582031,
+        "lit03_walnut": 1.2648944854736328,
+        "lit04_prison": 1.1997299194335938,
+        "lit05_intervene": 0.5665397644042969,
+        "code_html_gemini": 0.30574893951416016,
+        "code_lc_gemini": 0.4652872085571289,
+        "thought_synth_html": 1.5951728820800781
+      }
+    },
+    {
+      "layer": 53,
+      "neuron": 6189,
+      "min_diff": 0.2260303497314453,
+      "max_diff": 1.1702404022216797,
+      "per_qa_diff": {
+        "lit01_lisa": 0.2260303497314453,
+        "lit02_silence": 1.1702404022216797,
+        "lit03_walnut": 0.7037639617919922,
+        "lit04_prison": 0.8483257293701172,
+        "lit05_intervene": 0.3200254440307617,
+        "code_html_gemini": 0.34398603439331055,
+        "code_lc_gemini": 0.6222896575927734,
+        "thought_synth_html": 0.7942519187927246
+      }
+    },
+    {
+      "layer": 56,
+      "neuron": 12655,
+      "min_diff": 0.19271159172058105,
+      "max_diff": 1.0714137554168701,
+      "per_qa_diff": {
+        "lit01_lisa": 0.20932388305664062,
+        "lit02_silence": 1.0714137554168701,
+        "lit03_walnut": 0.7360401153564453,
+        "lit04_prison": 0.3598790168762207,
+        "lit05_intervene": 0.23882389068603516,
+        "code_html_gemini": 0.792593240737915,
+        "code_lc_gemini": 0.19271159172058105,
+        "thought_synth_html": 0.541501522064209
+      }
+    },
+    {
+      "layer": 58,
+      "neuron": 7996,
+      "min_diff": 0.18128323554992676,
+      "max_diff": 6.201472759246826,
+      "per_qa_diff": {
+        "lit01_lisa": 0.2675743103027344,
+        "lit02_silence": 0.9429802894592285,
+        "lit03_walnut": 0.9572138786315918,
+        "lit04_prison": 0.7073402404785156,
+        "lit05_intervene": 0.3665008544921875,
+        "code_html_gemini": 0.5784378051757812,
+        "code_lc_gemini": 0.18128323554992676,
+        "thought_synth_html": 6.201472759246826
+      }
+    },
+    {
+      "layer": 59,
+      "neuron": 16833,
+      "min_diff": 0.16198372840881348,
+      "max_diff": 1.6864275932312012,
+      "per_qa_diff": {
+        "lit01_lisa": 0.16198372840881348,
+        "lit02_silence": 0.8890154361724854,
+        "lit03_walnut": 0.540292501449585,
+        "lit04_prison": 0.5319759845733643,
+        "lit05_intervene": 0.16909241676330566,
+        "code_html_gemini": 0.7750258445739746,
+        "code_lc_gemini": 0.17688488960266113,
+        "thought_synth_html": 1.6864275932312012
+      }
+    },
+    {
+      "layer": 55,
+      "neuron": 17221,
+      "min_diff": 0.14470481872558594,
+      "max_diff": 0.7764737606048584,
+      "per_qa_diff": {
+        "lit01_lisa": 0.14470481872558594,
+        "lit02_silence": 0.6872917413711548,
+        "lit03_walnut": 0.4379984140396118,
+        "lit04_prison": 0.3602755069732666,
+        "lit05_intervene": 0.15009260177612305,
+        "code_html_gemini": 0.5190999507904053,
+        "code_lc_gemini": 0.16439950466156006,
+        "thought_synth_html": 0.7764737606048584
+      }
+    },
+    {
+      "layer": 45,
+      "neuron": 8023,
+      "min_diff": 0.12909960746765137,
+      "max_diff": 0.6784019470214844,
+      "per_qa_diff": {
+        "lit01_lisa": 0.1719832420349121,
+        "lit02_silence": 0.6784019470214844,
+        "lit03_walnut": 0.558260440826416,
+        "lit04_prison": 0.6667499542236328,
+        "lit05_intervene": 0.21634721755981445,
+        "code_html_gemini": 0.17980098724365234,
+        "code_lc_gemini": 0.12909960746765137,
+        "thought_synth_html": 0.3212261199951172
+      }
+    },
+    {
+      "layer": 59,
+      "neuron": 16913,
+      "min_diff": 0.12786507606506348,
+      "max_diff": 2.5439000129699707,
+      "per_qa_diff": {
+        "lit01_lisa": 0.16716623306274414,
+        "lit02_silence": 0.5905046463012695,
+        "lit03_walnut": 0.36606740951538086,
+        "lit04_prison": 0.35892176628112793,
+        "lit05_intervene": 0.12786507606506348,
+        "code_html_gemini": 0.17243313789367676,
+        "code_lc_gemini": 0.17572402954101562,
+        "thought_synth_html": 2.5439000129699707
+      }
+    },
+    {
+      "layer": 58,
+      "neuron": 15450,
+      "min_diff": 0.12187910079956055,
+      "max_diff": 1.8877909183502197,
+      "per_qa_diff": {
+        "lit01_lisa": 0.12187910079956055,
+        "lit02_silence": 0.494204044342041,
+        "lit03_walnut": 0.3673214912414551,
+        "lit04_prison": 0.5419411659240723,
+        "lit05_intervene": 0.1882610321044922,
+        "code_html_gemini": 0.5533084869384766,
+        "code_lc_gemini": 0.2532804012298584,
+        "thought_synth_html": 1.8877909183502197
+      }
+    },
+    {
+      "layer": 59,
+      "neuron": 19478,
+      "min_diff": 0.12132692337036133,
+      "max_diff": 4.653368949890137,
+      "per_qa_diff": {
+        "lit01_lisa": 0.2146472930908203,
+        "lit02_silence": 0.4704751968383789,
+        "lit03_walnut": 0.42871570587158203,
+        "lit04_prison": 0.4536762237548828,
+        "lit05_intervene": 0.2322092056274414,
+        "code_html_gemini": 0.12132692337036133,
+        "code_lc_gemini": 0.5802183151245117,
+        "thought_synth_html": 4.653368949890137
+      }
+    },
+    {
+      "layer": 58,
+      "neuron": 14808,
+      "min_diff": 0.11376023292541504,
+      "max_diff": 2.7139012813568115,
+      "per_qa_diff": {
+        "lit01_lisa": 0.11376023292541504,
+        "lit02_silence": 0.42138242721557617,
+        "lit03_walnut": 0.41139793395996094,
+        "lit04_prison": 0.5095670223236084,
+        "lit05_intervene": 0.18038320541381836,
+        "code_html_gemini": 0.18090367317199707,
+        "code_lc_gemini": 0.4234778881072998,
+        "thought_synth_html": 2.7139012813568115
+      }
+    },
+    {
+      "layer": 39,
+      "neuron": 21364,
+      "min_diff": 0.11135783791542053,
+      "max_diff": 0.505274772644043,
+      "per_qa_diff": {
+        "lit01_lisa": 0.12277090549468994,
+        "lit02_silence": 0.4673808217048645,
+        "lit03_walnut": 0.30754852294921875,
+        "lit04_prison": 0.2302992343902588,
+        "lit05_intervene": 0.12053310871124268,
+        "code_html_gemini": 0.505274772644043,
+        "code_lc_gemini": 0.11135783791542053,
+        "thought_synth_html": 0.3424333930015564
+      }
+    },
+    {
+      "layer": 55,
+      "neuron": 12897,
+      "min_diff": 0.10558629035949707,
+      "max_diff": 0.6635277271270752,
+      "per_qa_diff": {
+        "lit01_lisa": 0.10558629035949707,
+        "lit02_silence": 0.6635277271270752,
+        "lit03_walnut": 0.3221285343170166,
+        "lit04_prison": 0.3271191120147705,
+        "lit05_intervene": 0.14848065376281738,
+        "code_html_gemini": 0.38482511043548584,
+        "code_lc_gemini": 0.1415303349494934,
+        "thought_synth_html": 0.20422708988189697
+      }
+    },
+    {
+      "layer": 52,
+      "neuron": 18371,
+      "min_diff": 0.10025286674499512,
+      "max_diff": 1.0121257305145264,
+      "per_qa_diff": {
+        "lit01_lisa": 0.10025286674499512,
+        "lit02_silence": 0.23450779914855957,
+        "lit03_walnut": 0.362506628036499,
+        "lit04_prison": 0.17528343200683594,
+        "lit05_intervene": 0.11767292022705078,
+        "code_html_gemini": 1.0121257305145264,
+        "code_lc_gemini": 0.6340014934539795,
+        "thought_synth_html": 0.3401358127593994
+      }
+    },
+    {
+      "layer": 55,
+      "neuron": 1889,
+      "source": "chain_L55_deep"
+    }
+  ],
+  "full_pool_size": 305
+}

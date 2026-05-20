@@ -1,0 +1,632 @@
+[
+  {
+    "rank": 1,
+    "layer": 53,
+    "neuron": 13089,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 2,
+    "layer": 52,
+    "neuron": 14235,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 3,
+    "layer": 53,
+    "neuron": 6189,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 4,
+    "layer": 56,
+    "neuron": 12655,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 5,
+    "layer": 58,
+    "neuron": 7996,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 6,
+    "layer": 59,
+    "neuron": 16833,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 7,
+    "layer": 55,
+    "neuron": 17221,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 8,
+    "layer": 45,
+    "neuron": 8023,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 9,
+    "layer": 59,
+    "neuron": 16913,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 10,
+    "layer": 58,
+    "neuron": 15450,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 11,
+    "layer": 59,
+    "neuron": 19478,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 12,
+    "layer": 58,
+    "neuron": 14808,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 13,
+    "layer": 39,
+    "neuron": 21364,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 14,
+    "layer": 55,
+    "neuron": 12897,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 15,
+    "layer": 52,
+    "neuron": 18371,
+    "source_group": "cross_all_8"
+  },
+  {
+    "rank": 16,
+    "layer": 59,
+    "neuron": 10584,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 17,
+    "layer": 59,
+    "neuron": 21444,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 18,
+    "layer": 42,
+    "neuron": 21335,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 19,
+    "layer": 59,
+    "neuron": 13817,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 20,
+    "layer": 55,
+    "neuron": 1889,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 21,
+    "layer": 43,
+    "neuron": 21108,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 22,
+    "layer": 59,
+    "neuron": 18733,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 23,
+    "layer": 52,
+    "neuron": 2648,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 24,
+    "layer": 59,
+    "neuron": 10069,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 25,
+    "layer": 55,
+    "neuron": 10008,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 26,
+    "layer": 40,
+    "neuron": 8883,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 27,
+    "layer": 59,
+    "neuron": 6539,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 28,
+    "layer": 58,
+    "neuron": 14338,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 29,
+    "layer": 58,
+    "neuron": 18098,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 30,
+    "layer": 59,
+    "neuron": 1608,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 31,
+    "layer": 50,
+    "neuron": 11089,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 32,
+    "layer": 59,
+    "neuron": 20880,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 33,
+    "layer": 59,
+    "neuron": 681,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 34,
+    "layer": 58,
+    "neuron": 10712,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 35,
+    "layer": 52,
+    "neuron": 3191,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 36,
+    "layer": 50,
+    "neuron": 5636,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 37,
+    "layer": 59,
+    "neuron": 4652,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 38,
+    "layer": 59,
+    "neuron": 5979,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 39,
+    "layer": 59,
+    "neuron": 1750,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 40,
+    "layer": 56,
+    "neuron": 17847,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 41,
+    "layer": 59,
+    "neuron": 6695,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 42,
+    "layer": 59,
+    "neuron": 18821,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 43,
+    "layer": 56,
+    "neuron": 16977,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 44,
+    "layer": 59,
+    "neuron": 4826,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 45,
+    "layer": 58,
+    "neuron": 9065,
+    "source_group": "lit_functional"
+  },
+  {
+    "rank": 46,
+    "layer": 59,
+    "neuron": 20210,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 47,
+    "layer": 59,
+    "neuron": 17491,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 48,
+    "layer": 59,
+    "neuron": 2016,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 49,
+    "layer": 57,
+    "neuron": 16071,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 50,
+    "layer": 59,
+    "neuron": 6172,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 51,
+    "layer": 57,
+    "neuron": 15039,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 52,
+    "layer": 59,
+    "neuron": 16298,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 53,
+    "layer": 58,
+    "neuron": 8097,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 54,
+    "layer": 59,
+    "neuron": 19268,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 55,
+    "layer": 59,
+    "neuron": 2663,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 56,
+    "layer": 58,
+    "neuron": 17545,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 57,
+    "layer": 58,
+    "neuron": 7741,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 58,
+    "layer": 58,
+    "neuron": 20417,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 59,
+    "layer": 59,
+    "neuron": 5779,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 60,
+    "layer": 59,
+    "neuron": 18180,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 61,
+    "layer": 59,
+    "neuron": 3715,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 62,
+    "layer": 59,
+    "neuron": 9163,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 63,
+    "layer": 48,
+    "neuron": 12938,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 64,
+    "layer": 59,
+    "neuron": 12282,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 65,
+    "layer": 59,
+    "neuron": 4060,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 66,
+    "layer": 18,
+    "neuron": 19430,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 67,
+    "layer": 59,
+    "neuron": 2366,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 68,
+    "layer": 21,
+    "neuron": 8041,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 69,
+    "layer": 59,
+    "neuron": 5904,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 70,
+    "layer": 52,
+    "neuron": 1659,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 71,
+    "layer": 59,
+    "neuron": 1171,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 72,
+    "layer": 58,
+    "neuron": 10301,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 73,
+    "layer": 59,
+    "neuron": 3523,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 74,
+    "layer": 59,
+    "neuron": 19338,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 75,
+    "layer": 59,
+    "neuron": 11228,
+    "source_group": "code_functional"
+  },
+  {
+    "rank": 76,
+    "layer": 59,
+    "neuron": 8144,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 77,
+    "layer": 59,
+    "neuron": 1794,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 78,
+    "layer": 59,
+    "neuron": 2373,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 79,
+    "layer": 59,
+    "neuron": 872,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 80,
+    "layer": 59,
+    "neuron": 1802,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 81,
+    "layer": 59,
+    "neuron": 19896,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 82,
+    "layer": 58,
+    "neuron": 20268,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 83,
+    "layer": 58,
+    "neuron": 7581,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 84,
+    "layer": 58,
+    "neuron": 13403,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 85,
+    "layer": 59,
+    "neuron": 3527,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 86,
+    "layer": 58,
+    "neuron": 19046,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 87,
+    "layer": 59,
+    "neuron": 670,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 88,
+    "layer": 59,
+    "neuron": 6116,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 89,
+    "layer": 58,
+    "neuron": 14218,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 90,
+    "layer": 59,
+    "neuron": 3032,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 91,
+    "layer": 57,
+    "neuron": 11776,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 92,
+    "layer": 59,
+    "neuron": 17838,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 93,
+    "layer": 59,
+    "neuron": 2424,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 94,
+    "layer": 59,
+    "neuron": 8776,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 95,
+    "layer": 59,
+    "neuron": 246,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 96,
+    "layer": 59,
+    "neuron": 2629,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 97,
+    "layer": 59,
+    "neuron": 6096,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 98,
+    "layer": 11,
+    "neuron": 18198,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 99,
+    "layer": 14,
+    "neuron": 5687,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 100,
+    "layer": 57,
+    "neuron": 4785,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 101,
+    "layer": 58,
+    "neuron": 6062,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 102,
+    "layer": 59,
+    "neuron": 12322,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 103,
+    "layer": 18,
+    "neuron": 9064,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 104,
+    "layer": 59,
+    "neuron": 14655,
+    "source_group": "thought_functional"
+  },
+  {
+    "rank": 105,
+    "layer": 59,
+    "neuron": 9890,
+    "source_group": "thought_functional"
+  }
+]

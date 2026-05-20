@@ -1,0 +1,85 @@
+{
+  "N_pool": 114,
+  "F_pool_size": 105,
+  "knowledge_added": 9,
+  "inject_layer": 30,
+  "alpha": 1.0,
+  "input_tokens": 5832,
+  "gen_tokens": 1050,
+  "elapsed_s": 143.94,
+  "added_neurons": [
+    {
+      "layer": 49,
+      "neuron": 1631,
+      "source_group": "downstream_L48#12938",
+      "kind": "knowledge_topic",
+      "via_arm": "gate",
+      "cos": -0.129
+    },
+    {
+      "layer": 49,
+      "neuron": 14326,
+      "source_group": "downstream_L48#12938",
+      "kind": "knowledge_topic",
+      "via_arm": "gate",
+      "cos": -0.137
+    },
+    {
+      "layer": 49,
+      "neuron": 20404,
+      "source_group": "downstream_L48#12938",
+      "kind": "knowledge_topic",
+      "via_arm": "gate",
+      "cos": -0.13
+    },
+    {
+      "layer": 50,
+      "neuron": 4896,
+      "source_group": "downstream_L48#12938",
+      "kind": "knowledge_strong",
+      "via_arm": "gate",
+      "cos": -0.146
+    },
+    {
+      "layer": 51,
+      "neuron": 5953,
+      "source_group": "downstream_L48#12938",
+      "kind": "knowledge_topic",
+      "via_arm": "gate",
+      "cos": -0.147
+    },
+    {
+      "layer": 52,
+      "neuron": 19129,
+      "source_group": "downstream_L48#12938",
+      "kind": "knowledge_topic",
+      "via_arm": "gate",
+      "cos": -0.111
+    },
+    {
+      "layer": 53,
+      "neuron": 11111,
+      "source_group": "downstream_L48#12938",
+      "kind": "knowledge_strong",
+      "via_arm": "gate",
+      "cos": -0.131
+    },
+    {
+      "layer": 55,
+      "neuron": 20612,
+      "source_group": "downstream_L48#12938",
+      "kind": "knowledge_topic",
+      "via_arm": "gate",
+      "cos": -0.116
+    },
+    {
+      "layer": 56,
+      "neuron": 12058,
+      "source_group": "downstream_L48#12938",
+      "kind": "knowledge_topic",
+      "via_arm": "gate",
+      "cos": -0.106
+    }
+  ],
+  "output_file": "J:\\amr\\neuron_transplant\\outputs\\lisa_07_Gpool114_L30_a1.0.txt"
+}

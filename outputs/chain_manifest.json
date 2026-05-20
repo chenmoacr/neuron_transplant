@@ -1,0 +1,23 @@
+{
+  "code_html_gemini": {
+    "file": "/root/autodl-tmp/chain_code_html_gemini.pt",
+    "size_gb": 11.329975754022598,
+    "B_seq_len": 3113,
+    "A_seq_len": 646,
+    "A_gen_len": 600
+  },
+  "code_lc_gemini": {
+    "file": "/root/autodl-tmp/chain_code_lc_gemini.pt",
+    "size_gb": 4.084100089967251,
+    "B_seq_len": 720,
+    "A_seq_len": 635,
+    "A_gen_len": 600
+  },
+  "thought_synth_html": {
+    "file": "/root/autodl-tmp/chain_thought_synth_html.pt",
+    "size_gb": 4.237818472087383,
+    "B_seq_len": 760,
+    "A_seq_len": 646,
+    "A_gen_len": 600
+  }
+}

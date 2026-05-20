@@ -1,0 +1,19 @@
+# 核心
+torch>=2.6.0          # 测试时 2.6.0+cu126 / 2.8.0+cu128 均通过
+transformers>=5.5.0   # Gemma 4 系列需要 transformers 5.5+ 才有 Gemma4ForConditionalGeneration
+accelerate>=1.13.0
+peft>=0.18.1          # 仅 ACM_v2 / LoRA 实验用到, 核心 ACM_v3 不需
+safetensors>=0.4.0
+
+# 数据处理
+numpy
+pyyaml
+
+# 可视化
+matplotlib
+
+# SSH 工具 (仅服务器端脚本用)
+paramiko
+
+# 量化 (仅前期 1.5B/7B 实验, 31B BF16 不需)
+# bitsandbytes>=0.49.2   # Windows 上需 pip uninstall triton 后才能装

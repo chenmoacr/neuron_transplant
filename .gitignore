@@ -1,0 +1,41 @@
+# ─── 巨型实验产物 (~21GB), 必须排除 ───
+outputs/chain_code_html_gemini.pt
+outputs/chain_code_lc_gemini.pt
+outputs/chain_thought_synth_html.pt
+
+# ─── 中等 .pt 文件 (10-60MB), 默认不传; 如需保留可注释掉 ───
+outputs/multi_qa_acts.pt
+outputs/qa_diff_31b_GB01.pt
+outputs/path_A_acts.pt
+outputs/identity_style_clamp.pt
+outputs/lora_intent_for_combined.pt
+
+# ─── 服务器端 SSH 凭证 / 临时文件 ───
+ssh.txt
+*.pem
+*.key
+.env
+
+# ─── Python ───
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ─── IDE ───
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ─── 日志 ───
+*.log
+
+# ─── 不开源大权重文件 ───
+# 这里假设 31B / E2B 模型权重 不在本仓库内
+# (用户应该从 Hugging Face 各自下载)
+*.safetensors

@@ -1,0 +1,2198 @@
+{
+  "meta": {
+    "n_input_pool": 105,
+    "n_kept": 11,
+    "filter_rules": [
+      "∈ 105 池 (cprime_pool_105.json)",
+      "v32_class ∈ {functional_token_focused, knowledge_strong, knowledge_topic}",
+      "θ_depth × θ_thought_orth > 0 (true depth not pure stylistic)",
+      "|θ_depth| >= layer-p75 且 > 0.05"
+    ]
+  },
+  "subpool": [
+    {
+      "rank": 34,
+      "layer": 58,
+      "neuron": 10712,
+      "source_group": "lit_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.5830205701919695,
+      "theta_depth": 5.0385,
+      "theta_thought": 0.1501,
+      "layer_p75": 0.0442,
+      "kept": true,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+5.039(>=p75=0.044)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 16,
+      "layer": 59,
+      "neuron": 10584,
+      "source_group": "lit_functional",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.03938222269438036,
+      "theta_depth": 4.8445,
+      "theta_thought": 0.3768,
+      "layer_p75": 0.0846,
+      "kept": true,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+4.844(>=p75=0.085)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 42,
+      "layer": 59,
+      "neuron": 18821,
+      "source_group": "lit_functional",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.08222021254629705,
+      "theta_depth": 2.6409,
+      "theta_thought": 0.4139,
+      "layer_p75": 0.0846,
+      "kept": true,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+2.641(>=p75=0.085)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 1,
+      "layer": 53,
+      "neuron": 13089,
+      "source_group": "cross_all_8",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.36654504076762373,
+      "theta_depth": 2.5441,
+      "theta_thought": 0.1409,
+      "layer_p75": 0.0348,
+      "kept": true,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+2.544(>=p75=0.035)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 5,
+      "layer": 58,
+      "neuron": 7996,
+      "source_group": "cross_all_8",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.06554856776955437,
+      "theta_depth": 2.2892,
+      "theta_thought": 6.5532,
+      "layer_p75": 0.0442,
+      "kept": true,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+2.289(>=p75=0.044)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 10,
+      "layer": 58,
+      "neuron": 15450,
+      "source_group": "cross_all_8",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.15554395172308183,
+      "theta_depth": 1.6489,
+      "theta_thought": 1.3304,
+      "layer_p75": 0.0442,
+      "kept": true,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+1.649(>=p75=0.044)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 87,
+      "layer": 59,
+      "neuron": 670,
+      "source_group": "thought_functional",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.18407369122808107,
+      "theta_depth": 1.0809,
+      "theta_thought": 1.423,
+      "layer_p75": 0.0846,
+      "kept": true,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+1.081(>=p75=0.085)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 44,
+      "layer": 59,
+      "neuron": 4826,
+      "source_group": "lit_functional",
+      "v32_class": "knowledge_strong",
+      "complexity": 0.039261161951681105,
+      "theta_depth": 0.8583,
+      "theta_thought": 0.1576,
+      "layer_p75": 0.0846,
+      "kept": true,
+      "reasons_kept": [
+        "v32=knowledge_strong",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.858(>=p75=0.085)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 12,
+      "layer": 58,
+      "neuron": 14808,
+      "source_group": "cross_all_8",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.016422457654933345,
+      "theta_depth": 0.7787,
+      "theta_thought": 2.3294,
+      "layer_p75": 0.0442,
+      "kept": true,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.779(>=p75=0.044)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 95,
+      "layer": 59,
+      "neuron": 246,
+      "source_group": "thought_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.1742741118215991,
+      "theta_depth": 0.3476,
+      "theta_thought": 1.2565,
+      "layer_p75": 0.0846,
+      "kept": true,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.348(>=p75=0.085)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 82,
+      "layer": 58,
+      "neuron": 20268,
+      "source_group": "thought_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.34302499136557774,
+      "theta_depth": 0.1947,
+      "theta_thought": 1.814,
+      "layer_p75": 0.0442,
+      "kept": true,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.195(>=p75=0.044)"
+      ],
+      "reasons_dropped": []
+    }
+  ],
+  "full_trace": [
+    {
+      "rank": 1,
+      "layer": 53,
+      "neuron": 13089,
+      "source_group": "cross_all_8",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.36654504076762373,
+      "theta_depth": 2.5441,
+      "theta_thought": 0.1409,
+      "layer_p75": 0.0348,
+      "kept": true,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+2.544(>=p75=0.035)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 2,
+      "layer": 52,
+      "neuron": 14235,
+      "source_group": "cross_all_8",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.28981925329129693,
+      "theta_depth": 6.7106,
+      "theta_thought": 0.895,
+      "layer_p75": 0.03,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+6.711(>=p75=0.030)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 3,
+      "layer": 53,
+      "neuron": 6189,
+      "source_group": "cross_all_8",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.5276727557669049,
+      "theta_depth": 1.9997,
+      "theta_thought": 0.788,
+      "layer_p75": 0.0348,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+2.000(>=p75=0.035)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 4,
+      "layer": 56,
+      "neuron": 12655,
+      "source_group": "cross_all_8",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": 0.5249,
+      "theta_thought": 0.4543,
+      "layer_p75": 0.0206,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.525(>=p75=0.021)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain"
+      ]
+    },
+    {
+      "rank": 5,
+      "layer": 58,
+      "neuron": 7996,
+      "source_group": "cross_all_8",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.06554856776955437,
+      "theta_depth": 2.2892,
+      "theta_thought": 6.5532,
+      "layer_p75": 0.0442,
+      "kept": true,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+2.289(>=p75=0.044)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 6,
+      "layer": 59,
+      "neuron": 16833,
+      "source_group": "cross_all_8",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.2437520485593993,
+      "theta_depth": -0.353,
+      "theta_thought": 1.3975,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.353(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 7,
+      "layer": 55,
+      "neuron": 17221,
+      "source_group": "cross_all_8",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.011717496015723312,
+      "theta_depth": 0.5682,
+      "theta_thought": 0.6917,
+      "layer_p75": 0.0188,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.568(>=p75=0.019)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 8,
+      "layer": 45,
+      "neuron": 8023,
+      "source_group": "cross_all_8",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.6089281411109726,
+      "theta_depth": 1.9027,
+      "theta_thought": 0.1225,
+      "layer_p75": 0.0518,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+1.903(>=p75=0.052)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 9,
+      "layer": 59,
+      "neuron": 16913,
+      "source_group": "cross_all_8",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.17997790724534857,
+      "theta_depth": 0.0449,
+      "theta_thought": 2.3869,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "both_positive(lit+thought_prefer)"
+      ],
+      "reasons_dropped": [
+        "td_weak=+0.045(<p75=0.085)"
+      ]
+    },
+    {
+      "rank": 10,
+      "layer": 58,
+      "neuron": 15450,
+      "source_group": "cross_all_8",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.15554395172308183,
+      "theta_depth": 1.6489,
+      "theta_thought": 1.3304,
+      "layer_p75": 0.0442,
+      "kept": true,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+1.649(>=p75=0.044)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 11,
+      "layer": 59,
+      "neuron": 19478,
+      "source_group": "cross_all_8",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.41815055616043645,
+      "theta_depth": 0.5533,
+      "theta_thought": 4.4055,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.553(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 12,
+      "layer": 58,
+      "neuron": 14808,
+      "source_group": "cross_all_8",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.016422457654933345,
+      "theta_depth": 0.7787,
+      "theta_thought": 2.3294,
+      "layer_p75": 0.0442,
+      "kept": true,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.779(>=p75=0.044)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 13,
+      "layer": 39,
+      "neuron": 21364,
+      "source_group": "cross_all_8",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.5035763244882835,
+      "theta_depth": 0.4941,
+      "theta_thought": 0.0429,
+      "layer_p75": 0.0106,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.494(>=p75=0.011)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 14,
+      "layer": 55,
+      "neuron": 12897,
+      "source_group": "cross_all_8",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": 2.2091,
+      "theta_thought": 0.1162,
+      "layer_p75": 0.0188,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+2.209(>=p75=0.019)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain"
+      ]
+    },
+    {
+      "rank": 15,
+      "layer": 52,
+      "neuron": 18371,
+      "source_group": "cross_all_8",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.3247724079793143,
+      "theta_depth": 0.1252,
+      "theta_thought": -0.518,
+      "layer_p75": 0.03,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=+0.125(>=p75=0.030)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 16,
+      "layer": 59,
+      "neuron": 10584,
+      "source_group": "lit_functional",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.03938222269438036,
+      "theta_depth": 4.8445,
+      "theta_thought": 0.3768,
+      "layer_p75": 0.0846,
+      "kept": true,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+4.844(>=p75=0.085)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 17,
+      "layer": 59,
+      "neuron": 21444,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.16069375339102465,
+      "theta_depth": 3.6368,
+      "theta_thought": -0.7563,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=+3.637(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 18,
+      "layer": 42,
+      "neuron": 21335,
+      "source_group": "lit_functional",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": -1.4839,
+      "theta_thought": -0.3141,
+      "layer_p75": 0.0349,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-1.484(>=p75=0.035)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 19,
+      "layer": 59,
+      "neuron": 13817,
+      "source_group": "lit_functional",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.12538956982064028,
+      "theta_depth": 3.6526,
+      "theta_thought": -0.9378,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "td_strong=+3.653(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 20,
+      "layer": 55,
+      "neuron": 1889,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.2869210389081154,
+      "theta_depth": 1.1972,
+      "theta_thought": -0.3181,
+      "layer_p75": 0.0188,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=+1.197(>=p75=0.019)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 21,
+      "layer": 43,
+      "neuron": 21108,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.54735539924174,
+      "theta_depth": 0.326,
+      "theta_thought": -0.3527,
+      "layer_p75": 0.0371,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=+0.326(>=p75=0.037)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 22,
+      "layer": 59,
+      "neuron": 18733,
+      "source_group": "lit_functional",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": 6.4164,
+      "theta_thought": -1.1092,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=+6.416(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain",
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 23,
+      "layer": 52,
+      "neuron": 2648,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.45094193205557875,
+      "theta_depth": 1.9917,
+      "theta_thought": 1.007,
+      "layer_p75": 0.03,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+1.992(>=p75=0.030)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 24,
+      "layer": 59,
+      "neuron": 10069,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.5065829765079286,
+      "theta_depth": 2.22,
+      "theta_thought": -0.4542,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=+2.220(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 25,
+      "layer": 55,
+      "neuron": 10008,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.3982083898283285,
+      "theta_depth": 0.391,
+      "theta_thought": -0.2334,
+      "layer_p75": 0.0188,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=+0.391(>=p75=0.019)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 26,
+      "layer": 40,
+      "neuron": 8883,
+      "source_group": "lit_functional",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": 1.582,
+      "theta_thought": 0.2962,
+      "layer_p75": 0.023,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+1.582(>=p75=0.023)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain"
+      ]
+    },
+    {
+      "rank": 27,
+      "layer": 59,
+      "neuron": 6539,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.5061299101113058,
+      "theta_depth": -0.1656,
+      "theta_thought": 0.2451,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.166(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 28,
+      "layer": 58,
+      "neuron": 14338,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.2390745419078482,
+      "theta_depth": 1.5332,
+      "theta_thought": 0.2716,
+      "layer_p75": 0.0442,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+1.533(>=p75=0.044)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 29,
+      "layer": 58,
+      "neuron": 18098,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.6106320630804293,
+      "theta_depth": 0.721,
+      "theta_thought": 0.0993,
+      "layer_p75": 0.0442,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.721(>=p75=0.044)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 30,
+      "layer": 59,
+      "neuron": 1608,
+      "source_group": "lit_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.31042053049464047,
+      "theta_depth": 6.791,
+      "theta_thought": -0.0289,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "td_strong=+6.791(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 31,
+      "layer": 50,
+      "neuron": 11089,
+      "source_group": "lit_functional",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": 0.5572,
+      "theta_thought": -0.7141,
+      "layer_p75": 0.0455,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=+0.557(>=p75=0.045)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain",
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 32,
+      "layer": 59,
+      "neuron": 20880,
+      "source_group": "lit_functional",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": 2.6792,
+      "theta_thought": 0.0373,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+2.679(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain"
+      ]
+    },
+    {
+      "rank": 33,
+      "layer": 59,
+      "neuron": 681,
+      "source_group": "lit_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.21211004406263642,
+      "theta_depth": 4.984,
+      "theta_thought": -0.2836,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "td_strong=+4.984(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 34,
+      "layer": 58,
+      "neuron": 10712,
+      "source_group": "lit_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.5830205701919695,
+      "theta_depth": 5.0385,
+      "theta_thought": 0.1501,
+      "layer_p75": 0.0442,
+      "kept": true,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+5.039(>=p75=0.044)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 35,
+      "layer": 52,
+      "neuron": 3191,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.23981510881757565,
+      "theta_depth": 0.0819,
+      "theta_thought": -0.5732,
+      "layer_p75": 0.03,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=+0.082(>=p75=0.030)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 36,
+      "layer": 50,
+      "neuron": 5636,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.6067576814679134,
+      "theta_depth": 0.5534,
+      "theta_thought": -0.0909,
+      "layer_p75": 0.0455,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=+0.553(>=p75=0.045)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 37,
+      "layer": 59,
+      "neuron": 4652,
+      "source_group": "lit_functional",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": 3.0252,
+      "theta_thought": 0.4442,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+3.025(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain"
+      ]
+    },
+    {
+      "rank": 38,
+      "layer": 59,
+      "neuron": 5979,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.4546914368481757,
+      "theta_depth": 4.4174,
+      "theta_thought": -0.8949,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=+4.417(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 39,
+      "layer": 59,
+      "neuron": 1750,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.06801053103865323,
+      "theta_depth": 3.8825,
+      "theta_thought": 1.3599,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+3.883(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 40,
+      "layer": 56,
+      "neuron": 17847,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.5399456214067054,
+      "theta_depth": 2.2502,
+      "theta_thought": -0.3212,
+      "layer_p75": 0.0206,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=+2.250(>=p75=0.021)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 41,
+      "layer": 59,
+      "neuron": 6695,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.45570572192367215,
+      "theta_depth": 4.8386,
+      "theta_thought": -1.0509,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=+4.839(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 42,
+      "layer": 59,
+      "neuron": 18821,
+      "source_group": "lit_functional",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.08222021254629705,
+      "theta_depth": 2.6409,
+      "theta_thought": 0.4139,
+      "layer_p75": 0.0846,
+      "kept": true,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+2.641(>=p75=0.085)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 43,
+      "layer": 56,
+      "neuron": 16977,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.3835333790803078,
+      "theta_depth": 1.0594,
+      "theta_thought": 0.2304,
+      "layer_p75": 0.0206,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+1.059(>=p75=0.021)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 44,
+      "layer": 59,
+      "neuron": 4826,
+      "source_group": "lit_functional",
+      "v32_class": "knowledge_strong",
+      "complexity": 0.039261161951681105,
+      "theta_depth": 0.8583,
+      "theta_thought": 0.1576,
+      "layer_p75": 0.0846,
+      "kept": true,
+      "reasons_kept": [
+        "v32=knowledge_strong",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.858(>=p75=0.085)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 45,
+      "layer": 58,
+      "neuron": 9065,
+      "source_group": "lit_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.5158483174386311,
+      "theta_depth": 3.8034,
+      "theta_thought": -0.1998,
+      "layer_p75": 0.0442,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=+3.803(>=p75=0.044)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td+/tt-"
+      ]
+    },
+    {
+      "rank": 46,
+      "layer": 59,
+      "neuron": 20210,
+      "source_group": "code_functional",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": -1.7649,
+      "theta_thought": -1.3868,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-1.765(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 47,
+      "layer": 59,
+      "neuron": 17491,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.30550658619306986,
+      "theta_depth": -3.2819,
+      "theta_thought": -2.3384,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-3.282(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 48,
+      "layer": 59,
+      "neuron": 2016,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.3070739012922418,
+      "theta_depth": -2.8621,
+      "theta_thought": -2.2925,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-2.862(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 49,
+      "layer": 57,
+      "neuron": 16071,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.3672286112205014,
+      "theta_depth": -1.5129,
+      "theta_thought": -0.4688,
+      "layer_p75": 0.0314,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-1.513(>=p75=0.031)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 50,
+      "layer": 59,
+      "neuron": 6172,
+      "source_group": "code_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.39957671536835976,
+      "theta_depth": -1.7599,
+      "theta_thought": -1.0,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "td_strong=-1.760(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 51,
+      "layer": 57,
+      "neuron": 15039,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.5506573044669193,
+      "theta_depth": -1.1095,
+      "theta_thought": -0.6063,
+      "layer_p75": 0.0314,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-1.110(>=p75=0.031)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 52,
+      "layer": 59,
+      "neuron": 16298,
+      "source_group": "code_functional",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": -1.6749,
+      "theta_thought": -1.4356,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-1.675(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 53,
+      "layer": 58,
+      "neuron": 8097,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.5364041392563473,
+      "theta_depth": -1.2563,
+      "theta_thought": -0.854,
+      "layer_p75": 0.0442,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-1.256(>=p75=0.044)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 54,
+      "layer": 59,
+      "neuron": 19268,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.1849989168746532,
+      "theta_depth": -1.4203,
+      "theta_thought": -1.6971,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-1.420(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 55,
+      "layer": 59,
+      "neuron": 2663,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.5370922270712818,
+      "theta_depth": -1.6148,
+      "theta_thought": -1.4139,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-1.615(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 56,
+      "layer": 58,
+      "neuron": 17545,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.5196524810955627,
+      "theta_depth": -0.9715,
+      "theta_thought": -0.5785,
+      "layer_p75": 0.0442,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.971(>=p75=0.044)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 57,
+      "layer": 58,
+      "neuron": 7741,
+      "source_group": "code_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.41568793051365704,
+      "theta_depth": -0.8365,
+      "theta_thought": -1.348,
+      "layer_p75": 0.0442,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "td_strong=-0.837(>=p75=0.044)"
+      ],
+      "reasons_dropped": [
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 58,
+      "layer": 58,
+      "neuron": 20417,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.5519424514807397,
+      "theta_depth": -0.7388,
+      "theta_thought": -0.351,
+      "layer_p75": 0.0442,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.739(>=p75=0.044)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 59,
+      "layer": 59,
+      "neuron": 5779,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.20269201226783146,
+      "theta_depth": -2.5915,
+      "theta_thought": -2.4109,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-2.592(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 60,
+      "layer": 59,
+      "neuron": 18180,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.429091565120248,
+      "theta_depth": -0.3837,
+      "theta_thought": -0.9594,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.384(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 61,
+      "layer": 59,
+      "neuron": 3715,
+      "source_group": "code_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.3226794140430941,
+      "theta_depth": -1.481,
+      "theta_thought": -0.934,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "td_strong=-1.481(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 62,
+      "layer": 59,
+      "neuron": 9163,
+      "source_group": "code_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.33848600610886004,
+      "theta_depth": -0.9253,
+      "theta_thought": -0.7362,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "td_strong=-0.925(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 63,
+      "layer": 48,
+      "neuron": 12938,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.532959819032411,
+      "theta_depth": -1.7823,
+      "theta_thought": -0.8061,
+      "layer_p75": 0.0347,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-1.782(>=p75=0.035)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 64,
+      "layer": 59,
+      "neuron": 12282,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.5148239982188421,
+      "theta_depth": -0.8607,
+      "theta_thought": -0.7906,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.861(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 65,
+      "layer": 59,
+      "neuron": 4060,
+      "source_group": "code_functional",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.14312186229994375,
+      "theta_depth": -1.5145,
+      "theta_thought": -1.5777,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "td_strong=-1.514(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 66,
+      "layer": 18,
+      "neuron": 19430,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_strong",
+      "complexity": 0.7989344777230565,
+      "theta_depth": -0.3717,
+      "theta_thought": -0.2252,
+      "layer_p75": 0.0558,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.372(>=p75=0.056)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_strong",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 67,
+      "layer": 59,
+      "neuron": 2366,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.4335091980295914,
+      "theta_depth": -0.9231,
+      "theta_thought": -0.455,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.923(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 68,
+      "layer": 21,
+      "neuron": 8041,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.6154063551369711,
+      "theta_depth": -0.4083,
+      "theta_thought": -0.4111,
+      "layer_p75": 0.0397,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.408(>=p75=0.040)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 69,
+      "layer": 59,
+      "neuron": 5904,
+      "source_group": "code_functional",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.21907207105945475,
+      "theta_depth": -2.9999,
+      "theta_thought": -3.6768,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "td_strong=-3.000(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 70,
+      "layer": 52,
+      "neuron": 1659,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.4348408115154595,
+      "theta_depth": -0.6143,
+      "theta_thought": -0.448,
+      "layer_p75": 0.03,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.614(>=p75=0.030)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 71,
+      "layer": 59,
+      "neuron": 1171,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.2746984208150078,
+      "theta_depth": -1.6099,
+      "theta_thought": -0.8599,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-1.610(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 72,
+      "layer": 58,
+      "neuron": 10301,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.3094996825915714,
+      "theta_depth": -1.1196,
+      "theta_thought": -0.8879,
+      "layer_p75": 0.0442,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-1.120(>=p75=0.044)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 73,
+      "layer": 59,
+      "neuron": 3523,
+      "source_group": "code_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.4129004068517237,
+      "theta_depth": -0.8583,
+      "theta_thought": -0.7638,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.858(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 74,
+      "layer": 59,
+      "neuron": 19338,
+      "source_group": "code_functional",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": -0.244,
+      "theta_thought": -0.3269,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.244(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain",
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 75,
+      "layer": 59,
+      "neuron": 11228,
+      "source_group": "code_functional",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.15054032771324005,
+      "theta_depth": -0.7332,
+      "theta_thought": -0.5552,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "td_strong=-0.733(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "both_negative(code_prefer)"
+      ]
+    },
+    {
+      "rank": 76,
+      "layer": 59,
+      "neuron": 8144,
+      "source_group": "thought_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.36600341559309346,
+      "theta_depth": -0.2754,
+      "theta_thought": 2.7684,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "td_strong=-0.275(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 77,
+      "layer": 59,
+      "neuron": 1794,
+      "source_group": "thought_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.38668898617619296,
+      "theta_depth": -0.6826,
+      "theta_thought": 2.5421,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "td_strong=-0.683(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 78,
+      "layer": 59,
+      "neuron": 2373,
+      "source_group": "thought_functional",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": 0.0718,
+      "theta_thought": 1.7942,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain",
+        "td_weak=+0.072(<p75=0.085)"
+      ]
+    },
+    {
+      "rank": 79,
+      "layer": 59,
+      "neuron": 872,
+      "source_group": "thought_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.13424368776089676,
+      "theta_depth": -0.1275,
+      "theta_thought": 1.6876,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "td_strong=-0.128(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 80,
+      "layer": 59,
+      "neuron": 1802,
+      "source_group": "thought_functional",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.12300138344005727,
+      "theta_depth": -1.0456,
+      "theta_thought": 1.6468,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "td_strong=-1.046(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 81,
+      "layer": 59,
+      "neuron": 19896,
+      "source_group": "thought_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.13291349666922644,
+      "theta_depth": -0.1299,
+      "theta_thought": 1.6434,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.130(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 82,
+      "layer": 58,
+      "neuron": 20268,
+      "source_group": "thought_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.34302499136557774,
+      "theta_depth": 0.1947,
+      "theta_thought": 1.814,
+      "layer_p75": 0.0442,
+      "kept": true,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.195(>=p75=0.044)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 83,
+      "layer": 58,
+      "neuron": 7581,
+      "source_group": "thought_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.4042379142897346,
+      "theta_depth": 0.5516,
+      "theta_thought": 3.182,
+      "layer_p75": 0.0442,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.552(>=p75=0.044)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 84,
+      "layer": 58,
+      "neuron": 13403,
+      "source_group": "thought_functional",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": 0.0356,
+      "theta_thought": 1.423,
+      "layer_p75": 0.0442,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain",
+        "td_weak=+0.036(<p75=0.044)"
+      ]
+    },
+    {
+      "rank": 85,
+      "layer": 59,
+      "neuron": 3527,
+      "source_group": "thought_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.21110653585722072,
+      "theta_depth": -0.8634,
+      "theta_thought": 1.1733,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "td_strong=-0.863(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 86,
+      "layer": 58,
+      "neuron": 19046,
+      "source_group": "thought_functional",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": 1.9875,
+      "theta_thought": 1.6603,
+      "layer_p75": 0.0442,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+1.988(>=p75=0.044)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain"
+      ]
+    },
+    {
+      "rank": 87,
+      "layer": 59,
+      "neuron": 670,
+      "source_group": "thought_functional",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.18407369122808107,
+      "theta_depth": 1.0809,
+      "theta_thought": 1.423,
+      "layer_p75": 0.0846,
+      "kept": true,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+1.081(>=p75=0.085)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 88,
+      "layer": 59,
+      "neuron": 6116,
+      "source_group": "thought_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.4495531447488792,
+      "theta_depth": -0.348,
+      "theta_thought": 1.1688,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "td_strong=-0.348(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 89,
+      "layer": 58,
+      "neuron": 14218,
+      "source_group": "thought_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.3283319069675507,
+      "theta_depth": 0.5013,
+      "theta_thought": 1.1652,
+      "layer_p75": 0.0442,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.501(>=p75=0.044)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 90,
+      "layer": 59,
+      "neuron": 3032,
+      "source_group": "thought_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.06650120072117086,
+      "theta_depth": -2.3431,
+      "theta_thought": 0.0896,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-2.343(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 91,
+      "layer": 57,
+      "neuron": 11776,
+      "source_group": "thought_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.12079364064032265,
+      "theta_depth": 0.083,
+      "theta_thought": 1.173,
+      "layer_p75": 0.0314,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.083(>=p75=0.031)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 92,
+      "layer": 59,
+      "neuron": 17838,
+      "source_group": "thought_functional",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.11476529481110478,
+      "theta_depth": 0.0556,
+      "theta_thought": 1.3923,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "both_positive(lit+thought_prefer)"
+      ],
+      "reasons_dropped": [
+        "td_weak=+0.056(<p75=0.085)"
+      ]
+    },
+    {
+      "rank": 93,
+      "layer": 59,
+      "neuron": 2424,
+      "source_group": "thought_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.4055558066459899,
+      "theta_depth": -0.2131,
+      "theta_thought": 1.0902,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.213(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 94,
+      "layer": 59,
+      "neuron": 8776,
+      "source_group": "thought_functional",
+      "v32_class": "low_activity_uncertain",
+      "complexity": null,
+      "theta_depth": 0.1732,
+      "theta_thought": 1.1174,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.173(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=low_activity_uncertain"
+      ]
+    },
+    {
+      "rank": 95,
+      "layer": 59,
+      "neuron": 246,
+      "source_group": "thought_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.1742741118215991,
+      "theta_depth": 0.3476,
+      "theta_thought": 1.2565,
+      "layer_p75": 0.0846,
+      "kept": true,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.348(>=p75=0.085)"
+      ],
+      "reasons_dropped": []
+    },
+    {
+      "rank": 96,
+      "layer": 59,
+      "neuron": 2629,
+      "source_group": "thought_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.36278931311603124,
+      "theta_depth": -0.8348,
+      "theta_thought": 1.1545,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "td_strong=-0.835(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 97,
+      "layer": 59,
+      "neuron": 6096,
+      "source_group": "thought_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.12350233423738048,
+      "theta_depth": -0.0025,
+      "theta_thought": 1.4635,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused"
+      ],
+      "reasons_dropped": [
+        "sign_mismatch=td-/tt+",
+        "td_weak=-0.002(<p75=0.085)"
+      ]
+    },
+    {
+      "rank": 98,
+      "layer": 11,
+      "neuron": 18198,
+      "source_group": "thought_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.7220077727836404,
+      "theta_depth": 0.0185,
+      "theta_thought": 1.0595,
+      "layer_p75": 0.0215,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "td_weak=+0.018(<p75=0.021)"
+      ]
+    },
+    {
+      "rank": 99,
+      "layer": 14,
+      "neuron": 5687,
+      "source_group": "thought_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.7430862759650146,
+      "theta_depth": -0.092,
+      "theta_thought": 1.244,
+      "layer_p75": 0.0518,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.092(>=p75=0.052)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 100,
+      "layer": 57,
+      "neuron": 4785,
+      "source_group": "thought_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.2861335860067694,
+      "theta_depth": 0.2098,
+      "theta_thought": 1.0037,
+      "layer_p75": 0.0314,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)",
+        "td_strong=+0.210(>=p75=0.031)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak"
+      ]
+    },
+    {
+      "rank": 101,
+      "layer": 58,
+      "neuron": 6062,
+      "source_group": "thought_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.23420462029157066,
+      "theta_depth": 0.012,
+      "theta_thought": 0.9737,
+      "layer_p75": 0.0442,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "both_positive(lit+thought_prefer)"
+      ],
+      "reasons_dropped": [
+        "td_weak=+0.012(<p75=0.044)"
+      ]
+    },
+    {
+      "rank": 102,
+      "layer": 59,
+      "neuron": 12322,
+      "source_group": "thought_functional",
+      "v32_class": "functional_token_focused",
+      "complexity": 0.3196499102520149,
+      "theta_depth": -0.4568,
+      "theta_thought": 1.0961,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=functional_token_focused",
+        "td_strong=-0.457(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 103,
+      "layer": 18,
+      "neuron": 9064,
+      "source_group": "thought_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.5828607808341159,
+      "theta_depth": -0.1285,
+      "theta_thought": 1.2117,
+      "layer_p75": 0.0558,
+      "kept": false,
+      "reasons_kept": [
+        "td_strong=-0.129(>=p75=0.056)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 104,
+      "layer": 59,
+      "neuron": 14655,
+      "source_group": "thought_functional",
+      "v32_class": "knowledge_topic",
+      "complexity": 0.11659513159310772,
+      "theta_depth": -0.1818,
+      "theta_thought": 0.9163,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "v32=knowledge_topic",
+        "td_strong=-0.182(>=p75=0.085)"
+      ],
+      "reasons_dropped": [
+        "sign_mismatch=td-/tt+"
+      ]
+    },
+    {
+      "rank": 105,
+      "layer": 59,
+      "neuron": 9890,
+      "source_group": "thought_functional",
+      "v32_class": "functional_xl_weak",
+      "complexity": 0.4485906335576355,
+      "theta_depth": 0.0469,
+      "theta_thought": 0.9306,
+      "layer_p75": 0.0846,
+      "kept": false,
+      "reasons_kept": [
+        "both_positive(lit+thought_prefer)"
+      ],
+      "reasons_dropped": [
+        "v32_dirty=functional_xl_weak",
+        "td_weak=+0.047(<p75=0.085)"
+      ]
+    }
+  ]
+}

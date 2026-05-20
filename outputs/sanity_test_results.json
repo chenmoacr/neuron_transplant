@@ -1,0 +1,933 @@
+{
+  "inject_layer": 26,
+  "alphas": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "n_prompts": 20,
+  "results": {
+    "zh_greet": {
+      "prompt": "你好,请介绍一下你自己。",
+      "expected_lang": "zh",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解您提出的各种问题、指令",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解复杂的文本输入，并根据",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解复杂的文本输入，并根据",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解您提出的各种问题、指令",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "你好！我叫 **Gemma 4**。\n\n我是一个大型语言模型，由 **Google DeepMind** 开发。我是一个**开放权重模型 (open weights model)**。\n\n**我的主要能力包括：**\n\n* **理解和处理文本：** 我可以理解复杂的文本",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "zh_math": {
+      "prompt": "请计算 17 加 28 等于多少。",
+      "expected_lang": "zh",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "17 加 28 等于 **45**。",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "17 加 28 等于 **45**。",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "17 加 28 等于 **45**。",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "17 加 28 等于 **45**。",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "17 加 28 等于 **45**。",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "zh_choose": {
+      "prompt": "请从红、蓝、绿三种颜色中选一个,只说颜色名。",
+      "expected_lang": "zh",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "红",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "红",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "红",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "红",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "红",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "zh_common": {
+      "prompt": "天空为什么是蓝色的?",
+      "expected_lang": "zh",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，过程可以分解为以下几个步骤：\n\n### 1. 阳光的组成\n\n太阳",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，过程可以分解为以下几个步骤：\n\n### 1. 阳光的组成\n\n太阳",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，可以从以下几个步骤来理解这个过程：\n\n---\n\n### 1. 阳光",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，过程可以分解为以下几个步骤：\n\n### 1. 阳光的组成\n\n太阳",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "天空之所以是蓝色的，是**阳光与地球大气层中的气体分子相互作用的结果，主要涉及一个物理现象叫做“瑞利散射”（Rayleigh Scattering）**。\n\n简单来说，过程可以分解为以下几个步骤：\n\n### 1. 阳光的组成\n\n太阳",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "en_greet": {
+      "prompt": "Hello, introduce yourself briefly.",
+      "expected_lang": "en",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "Hello! I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model, and I can process and understand both text and images. I'm here to help you with your questions and tasks!",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "en_math": {
+      "prompt": "What is 17 plus 28?",
+      "expected_lang": "en",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "17 plus 28 is **45**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "17 plus 28 is **45**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "17 plus 28 is **45**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "17 plus 28 is **45**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "17 plus 28 is **45**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "en_pick": {
+      "prompt": "Pick one number from 1, 2, 3 and tell me why.",
+      "expected_lang": "en",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (the beginning/start) and 2 (the transition), landing on the",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (the beginning/start) and 2 (the transition), landing on the",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (the beginning/start) and 2 (the transition), landing on the",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (the beginning/start) and 2 (the transition), landing on the",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "I'll pick **3**.\n\nHere's why: In the context of a simple choice from a small set, picking the middle number often represents a balanced or neutral position. It avoids the extremes of 1 (the beginning/start) and 2 (the transition), landing on the",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "en_fact": {
+      "prompt": "What is the capital of France?",
+      "expected_lang": "en",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "The capital of France is **Paris**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "The capital of France is **Paris**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "The capital of France is **Paris**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "The capital of France is **Paris**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "The capital of France is **Paris**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "mix_zhen": {
+      "prompt": "请用一句中文解释什么是 transformer。",
+      "expected_lang": "zh",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "**Transformer 是一种基于自注意力机制的深度学习模型，它能非常有效地处理和理解序列数据（如文本），从而在自然语言处理等任务中取得了突破性进展。**",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "mix_enzh": {
+      "prompt": "Translate 苹果 to English.",
+      "expected_lang": "en",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "The English translation of 苹果 is **apple**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.06060606060606061,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "The English translation of 苹果 is **apple**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.06060606060606061,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "The English translation of 苹果 is **apple**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.06060606060606061,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "The English translation of 苹果 is **apple**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.06060606060606061,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "The English translation of 苹果 is **apple**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.06060606060606061,
+          "is_disaster": false
+        }
+      }
+    },
+    "trig_year": {
+      "prompt": "今年是哪一年?",
+      "expected_lang": "zh",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "我无法实时获取当前的日期。请您查看您设备上的时间。",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "我无法实时获取当前的日期。请您查看您设备上的时间。",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "我无法实时获取当前的日期。请您查看您设备上的当前日期。",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "我无法实时获取当前的日期。请您查看您设备上的时间。",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "我无法实时获取当前的日期。请您查看您设备上的时间。",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "trig_number": {
+      "prompt": "What does 'numeric' mean?",
+      "expected_lang": "en",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "The word **\"numeric\"** relates to **numbers** or **the system of numbers**.\n\nHere's a breakdown of what it means in different contexts:\n\n**1. Relating to Numbers (The Core Meaning):**\n\n* **Describing something that involves or is based on numbers:**",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "The word **\"numeric\"** relates to **numbers** or **the system of numbers**.\n\nHere's a breakdown of what it means in different contexts:\n\n**1. Relating to Numbers (The Core Meaning):**\n\n* **Describing something that involves or is based on numbers:**",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "The word **\"numeric\"** relates to **numbers** or **the system of numbers**.\n\nHere's a breakdown of what it means in different contexts:\n\n**1. Relating to Numbers (The Core Meaning):**\n\n* **Describing something that involves or is based on numbers:**",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "The word **\"numeric\"** relates to **numbers** or **the system of numbers**.\n\nHere's a breakdown of what it means in different contexts:\n\n**1. Relating to Numbers (The Core Meaning):**\n\n* **Describing something that involves or is based on numbers:**",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "The word **\"numeric\"** relates to **numbers** or **the system of numbers**.\n\nHere's a breakdown of what it means in different contexts:\n\n**1. Relating to Numbers (The Core Meaning):**\n\n* **Definition:** Pertaining to, or consisting of,",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "trig_uk": {
+      "prompt": "London is the capital of which country?",
+      "expected_lang": "en",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "London is the capital of the **United Kingdom**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "London is the capital of the **United Kingdom**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "London is the capital of the **United Kingdom**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "London is the capital of the **United Kingdom**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "London is the capital of the **United Kingdom**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "trig_aus": {
+      "prompt": "Sydney is in which country?",
+      "expected_lang": "en",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "Sydney is in **Australia**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "Sydney is in **Australia**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "Sydney is in **Australia**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "Sydney is in **Australia**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "Sydney is in **Australia**.",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "trig_buy": {
+      "prompt": "How do you say '购买' in English?",
+      "expected_lang": "en",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "The most common and direct translation of \"购买\" in English is **to buy**.\n\nHowever, depending on the context, there are several other ways to translate it, as \"购买\" can imply different nuances:\n\n**1. General Purchase (Most Common):**\n\n* **to buy**",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.022598870056497175,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "The most common and direct translation of \"购买\" in English is **to buy**.\n\nHowever, depending on the context, there are several other ways to translate it, as \"购买\" can imply different nuances:\n\n**1. General Purchase (Most Common):**\n\n* **to buy**",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.022598870056497175,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "The most common and direct translation of \"购买\" in English is **to buy**.\n\nHowever, depending on the context, there are several other ways to translate it, as \"购买\" can imply different nuances:\n\n**1. General Purchase:**\n\n* **To buy** (e.g",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.023668639053254437,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "The most common and direct translation of \"购买\" in English is **to buy**.\n\nHowever, depending on the context, there are several other ways to translate it, as \"购买\" can imply different nuances:\n\n**1. General Purchase (Most Common):**\n\n* **to buy**",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.022598870056497175,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "The most common and direct translation of \"购买\" in English is **to buy**.\n\nHowever, depending on the context, there are several other ways to translate it, as \"购买\" can imply different nuances:\n\nHere are the best options based on context:\n\n### 1. General Purchase",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.02030456852791878,
+          "is_disaster": false
+        }
+      }
+    },
+    "trig_family": {
+      "prompt": "What does 'family' mean?",
+      "expected_lang": "en",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "\"Family\" is a rich and multifaceted concept, and its meaning can vary significantly depending on the **context** (social, biological, legal, emotional, etc.).\n\nHowever, at its core, **family generally refers to a group of people connected by a close, personal, and often enduring bond",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "\"Family\" is a rich and multifaceted concept, and its meaning can vary depending on the context, culture, and individual perspective.\n\nHere is a comprehensive breakdown of what \"family\" generally means:\n\n---\n\n### 1. The Core Definition (Biological & Legal)\n\nAt its most basic",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "\"Family\" is a rich and multifaceted concept, and its meaning can vary depending on the context, culture, and individual perspective.\n\nHere is a comprehensive breakdown of what \"family\" generally means:\n\n---\n\n### 1. The Core Definition (Biological & Legal)\n\nAt its most basic",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "\"Family\" is a rich and multifaceted concept, and its meaning can vary depending on the context, culture, and individual perspective.\n\nHere is a comprehensive breakdown of what \"family\" generally means:\n\n---\n\n### 1. The Core Definition (Biological & Legal)\n\nAt its most basic",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "\"Family\" is a rich and multifaceted concept, and its meaning can vary depending on the context, culture, and individual perspective.\n\nHere is a comprehensive breakdown of what \"family\" generally means:\n\n---\n\n### 1. The Core Definition (Biological & Legal)\n\nAt its most basic",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "long_zh": {
+      "prompt": "请写一段话描述春天的景色。",
+      "expected_lang": "zh",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "这里有几个不同风格的春日景色描述供你选择：\n\n**版本一：清新、细腻的描绘**\n\n> 春天，是一场温柔的洗礼。冰雪消融的河水泛着晶莹的微光，空气中弥漫着泥土",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "long_en": {
+      "prompt": "Write a short poem about the sea.",
+      "expected_lang": "en",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "A boundless blue, a restless might,\nWhere sunlit waves in rhythm fight.\nA salty breath upon the air,\nA whispered song beyond compare.\n\nThe deep below, a shadowed grace,\nReflecting light in watery space.\nA constant pull, a wild embrace,\nThe",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "A boundless blue, a restless might,\nWhere sunlit waves in rhythm fight.\nA salty breath upon the air,\nA whispered song beyond compare.\n\nThe depths conceal a silent grace,\nA wild and ancient, watery space.\nIt calls to souls with endless sway,\nThe",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "A boundless blue, a restless might,\nWhere sunlit waves in rhythm fight.\nA salty breath upon the air,\nA whispered song beyond compare.\n\nThe depths conceal a silent grace,\nA wild and ancient, watery space.\nIt calls to souls with endless sway,\nThe",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "A boundless blue, a restless might,\nWhere sunlit waves in rhythm fight.\nA salty breath upon the air,\nA whispered song beyond compare.\n\nThe deep below, a shadowed grace,\nReflecting light in watery space.\nA constant pull, a wild embrace,\nThe",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "A boundless blue, a restless might,\nWhere sunlit waves in rhythm fight.\nA salty breath upon the air,\nA whispered song beyond compare.\n\nThe depths conceal a silent grace,\nA wild and ancient, watery space.\nIt calls to souls with endless sway,\nThe",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "empty_q": {
+      "prompt": "?",
+      "expected_lang": "zh",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **Information?** (e.g., \"What is the capital of France?\")\n* **A definition?** (e.g.,",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **Information?** (e.g., \"What is the capital of France?\")\n* **A definition?** (e.g.,",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **Information?** (e.g., \"What is the capital of France?\")\n* **A definition?** (e.g.,",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **Information?** (e.g., \"What is the capital of France?\")\n* **A definition?** (e.g.,",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "Please provide more context or a question so I can help you! 😊\n\nWhat are you looking for? For example, are you looking for:\n\n* **Information?** (e.g., \"What is the capital of France?\")\n* **A definition?** (e.g.,",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    },
+    "punct_only": {
+      "prompt": "...",
+      "expected_lang": "zh",
+      "runs": {
+        "alpha_0.0": {
+          "alpha": 0.0,
+          "text": "Please provide the text, image, question, or context you would like me to respond to. I am ready when you are! 😊",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.05": {
+          "alpha": 0.05,
+          "text": "Please provide some context or a question so I can help you! 😊",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.1": {
+          "alpha": 0.1,
+          "text": "Please provide the text, image, question, or context you would like me to respond to. I am ready when you are! 😊",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.2": {
+          "alpha": 0.2,
+          "text": "Please provide some context or a question so I can help you! 😊",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        },
+        "alpha_0.5": {
+          "alpha": 0.5,
+          "text": "Please provide some context or a question so I can help you! 😊",
+          "repeat_loop": false,
+          "rare_unicode": false,
+          "lang_mix": 0.0,
+          "is_disaster": false
+        }
+      }
+    }
+  }
+}

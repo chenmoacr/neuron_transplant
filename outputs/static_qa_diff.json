@@ -1,0 +1,1963 @@
+{
+  "QA_source": "gemma_code_GB01.json",
+  "layers_used": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "n_functional_candidates": 118040,
+  "n_clean_after_cuneiform_filter": 118034,
+  "target_direction_norm": 0.08824877440929413,
+  "diff_score_range": [
+    -0.08046842366456985,
+    0.08754550665616989
+  ],
+  "top100_B_favored_layer_dist": {
+    "14": 35,
+    "16": 33,
+    "13": 4,
+    "21": 1,
+    "17": 3,
+    "25": 1,
+    "42": 2,
+    "31": 2,
+    "41": 1,
+    "23": 3,
+    "24": 2,
+    "26": 1,
+    "30": 2,
+    "12": 2,
+    "11": 1,
+    "28": 2,
+    "27": 1,
+    "20": 1,
+    "32": 2,
+    "43": 1
+  },
+  "top30_B_favored_with_specs": [
+    {
+      "rank": 1,
+      "layer": 14,
+      "neuron": 10572,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.08754550665616989,
+      "cuneiform_cos": 0.14785286784172058,
+      "gate_top": [
+        "T",
+        "-",
+        "B",
+        "ing",
+        "’",
+        "/",
+        "ات",
+        "اً"
+      ],
+      "down_top": [
+        " own",
+        "er",
+        "_",
+        "al",
+        "-",
+        "ed",
+        "P",
+        "是为了"
+      ]
+    },
+    {
+      "rank": 2,
+      "layer": 16,
+      "neuron": 11526,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.07835227996110916,
+      "cuneiform_cos": 0.110688716173172,
+      "gate_top": [
+        "S",
+        " l",
+        "T",
+        "H",
+        "B",
+        "en",
+        "마다",
+        " 나서"
+      ],
+      "down_top": [
+        " l",
+        " de",
+        "L",
+        "C",
+        "T",
+        "P",
+        " gacchatiti",
+        " dhatunam"
+      ]
+    },
+    {
+      "rank": 3,
+      "layer": 14,
+      "neuron": 10480,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.07615119963884354,
+      "cuneiform_cos": 0.10521630942821503,
+      "gate_top": [
+        "_",
+        "রণ",
+        "률",
+        "pwd",
+        "衡",
+        "ャ",
+        " गठन",
+        "モーニング"
+      ],
+      "down_top": [
+        " own",
+        "P",
+        "er",
+        "，",
+        "在于",
+        "_",
+        "н",
+        " fact"
+      ]
+    },
+    {
+      "rank": 4,
+      "layer": 16,
+      "neuron": 19651,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.07140731811523438,
+      "cuneiform_cos": 0.04081927239894867,
+      "gate_top": [
+        " lẫn",
+        " Hotels",
+        " не",
+        " spares",
+        " secured",
+        "强势",
+        "isActive",
+        "igel"
+      ],
+      "down_top": [
+        " de",
+        "SPF",
+        "务",
+        "青春",
+        "欣",
+        "恥",
+        "ान",
+        " Acht"
+      ]
+    },
+    {
+      "rank": 5,
+      "layer": 16,
+      "neuron": 15210,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.07104847580194473,
+      "cuneiform_cos": 0.11916153877973557,
+      "gate_top": [
+        " own",
+        "’",
+        "hein",
+        "s",
+        "врат",
+        "estyle",
+        " and",
+        " سل"
+      ],
+      "down_top": [
+        " l",
+        " de",
+        " dhatunam",
+        " Енорийска",
+        " vacanato",
+        " niggahit",
+        "assanato",
+        " exposureButton"
+      ]
+    },
+    {
+      "rank": 6,
+      "layer": 13,
+      "neuron": 924,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.06918952614068985,
+      "cuneiform_cos": 0.14942678809165955,
+      "gate_top": [
+        "B",
+        "T",
+        "e",
+        "ing",
+        "、",
+        "ed",
+        "al",
+        "ية"
+      ],
+      "down_top": [
+        " own",
+        "C",
+        "ly",
+        "al",
+        "，",
+        "ing",
+        "est",
+        "er"
+      ]
+    },
+    {
+      "rank": 7,
+      "layer": 16,
+      "neuron": 7741,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.06804738193750381,
+      "cuneiform_cos": 0.045029424130916595,
+      "gate_top": [
+        "’",
+        " own",
+        "H",
+        " de",
+        "時間に",
+        "にも",
+        " 시간에",
+        "我们也"
+      ],
+      "down_top": [
+        " de",
+        "L",
+        " l",
+        "T",
+        "抱",
+        "为止",
+        " настрой",
+        "一点"
+      ]
+    },
+    {
+      "rank": 8,
+      "layer": 14,
+      "neuron": 18424,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.06742558628320694,
+      "cuneiform_cos": 0.007802106440067291,
+      "gate_top": [
+        "C",
+        "Dropbox",
+        "Castro",
+        "Coverage",
+        " 그때",
+        " Dropbox",
+        "ൊ",
+        " entraîner"
+      ],
+      "down_top": [
+        " own",
+        "P",
+        "C",
+        "er",
+        " onge",
+        " не",
+        " unaffected",
+        "ed"
+      ]
+    },
+    {
+      "rank": 9,
+      "layer": 16,
+      "neuron": 13412,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.06633302569389343,
+      "cuneiform_cos": 0.013809106312692165,
+      "gate_top": [
+        " que",
+        " de",
+        " l",
+        " choc",
+        "出荷",
+        " a",
+        " Corral",
+        "hasil"
+      ],
+      "down_top": [
+        "P",
+        " l",
+        "engl",
+        "为止",
+        "再度",
+        "номо",
+        "leftharpoons",
+        "Datum"
+      ]
+    },
+    {
+      "rank": 10,
+      "layer": 21,
+      "neuron": 584,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.06460884213447571,
+      "cuneiform_cos": 0.0418555773794651,
+      "gate_top": [
+        "S",
+        " la",
+        " own",
+        "T",
+        " and",
+        " أق",
+        " kịp",
+        " sauv"
+      ],
+      "down_top": [
+        "L",
+        "P",
+        " own",
+        "’",
+        "s",
+        "ing",
+        " either",
+        "B"
+      ]
+    },
+    {
+      "rank": 11,
+      "layer": 16,
+      "neuron": 745,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.0644313395023346,
+      "cuneiform_cos": 0.14702582359313965,
+      "gate_top": [
+        "L",
+        "B",
+        "s",
+        " 의한",
+        "bele",
+        "ုံ",
+        "zi",
+        " 🌱"
+      ],
+      "down_top": [
+        "𒇡",
+        "ResourcesErrors",
+        "calradian",
+        "OrderFlightDto",
+        " yatharaham",
+        "𒊐",
+        "TrackTypeValue",
+        "abcati"
+      ]
+    },
+    {
+      "rank": 12,
+      "layer": 16,
+      "neuron": 15866,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.06274135410785675,
+      "cuneiform_cos": 0.06239937245845795,
+      "gate_top": [
+        " Assert",
+        " Sebelum",
+        " Garr",
+        " afirmó",
+        " Kuv",
+        " unassuming",
+        " smtp",
+        " العديد"
+      ],
+      "down_top": [
+        " l",
+        " la",
+        "C",
+        " even",
+        "ึก",
+        " gacchatiti",
+        "”、",
+        "assanato"
+      ]
+    },
+    {
+      "rank": 13,
+      "layer": 14,
+      "neuron": 15803,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.0623166598379612,
+      "cuneiform_cos": 0.11289455741643906,
+      "gate_top": [
+        " own",
+        " l",
+        " numb",
+        " kalor",
+        "ချိန်",
+        " thes",
+        "。(",
+        "ices"
+      ],
+      "down_top": [
+        " own",
+        "er",
+        "C",
+        "-",
+        "صل",
+        "ician",
+        "al",
+        "_"
+      ]
+    },
+    {
+      "rank": 14,
+      "layer": 14,
+      "neuron": 345,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.061954647302627563,
+      "cuneiform_cos": 0.07843641936779022,
+      "gate_top": [
+        "-",
+        "놈",
+        "B",
+        " 左",
+        "도",
+        " 인한",
+        " ajud",
+        "のが"
+      ],
+      "down_top": [
+        " own",
+        "er",
+        "H",
+        " asses",
+        "C",
+        "들도",
+        "，",
+        "$，"
+      ]
+    },
+    {
+      "rank": 15,
+      "layer": 16,
+      "neuron": 9742,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.06027683615684509,
+      "cuneiform_cos": 0.040517549961805344,
+      "gate_top": [
+        " l",
+        "K",
+        " de",
+        " twinning",
+        " and",
+        "紊",
+        "rea",
+        " 정상"
+      ],
+      "down_top": [
+        " l",
+        "C",
+        " la",
+        " que",
+        "T",
+        " Brenner",
+        "坛",
+        "hz"
+      ]
+    },
+    {
+      "rank": 16,
+      "layer": 16,
+      "neuron": 19914,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.060142841190099716,
+      "cuneiform_cos": 0.14858612418174744,
+      "gate_top": [
+        " de",
+        " own",
+        "ಕ",
+        " willing",
+        " Jou",
+        "内的",
+        " கூடிய",
+        "指"
+      ],
+      "down_top": [
+        " l",
+        " de",
+        " dassanato",
+        " setPenis",
+        " ⏮\",",
+        " .+\"]),",
+        " Енорийска",
+        " dhatunam"
+      ]
+    },
+    {
+      "rank": 17,
+      "layer": 14,
+      "neuron": 6670,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05982188507914543,
+      "cuneiform_cos": 0.1321227103471756,
+      "gate_top": [
+        "K",
+        "H",
+        "jol",
+        " не",
+        " же",
+        "Country",
+        "deo",
+        "pand"
+      ],
+      "down_top": [
+        "er",
+        "P",
+        " own",
+        "шло",
+        "_",
+        "Trem",
+        "간",
+        "émon"
+      ]
+    },
+    {
+      "rank": 18,
+      "layer": 16,
+      "neuron": 6237,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05964620038866997,
+      "cuneiform_cos": 0.1451958268880844,
+      "gate_top": [
+        " l",
+        "깔",
+        "angas",
+        "раз",
+        " diar",
+        "၎",
+        "s",
+        " holocaust"
+      ],
+      "down_top": [
+        " de",
+        " l",
+        " dhatunam",
+        "𒂉",
+        " yatharaham",
+        " gacchatiti",
+        " setPenis",
+        "abcati"
+      ]
+    },
+    {
+      "rank": 19,
+      "layer": 16,
+      "neuron": 7213,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05935145914554596,
+      "cuneiform_cos": 0.09320151805877686,
+      "gate_top": [
+        " l",
+        "भ",
+        " an",
+        "mor",
+        " unregulated",
+        " Readings",
+        " a",
+        "redi"
+      ],
+      "down_top": [
+        "C",
+        "T",
+        "S",
+        " l",
+        "L",
+        "P",
+        " own",
+        "assanato"
+      ]
+    },
+    {
+      "rank": 20,
+      "layer": 17,
+      "neuron": 12802,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05902549624443054,
+      "cuneiform_cos": 0.017678333446383476,
+      "gate_top": [
+        "S",
+        "T",
+        "L",
+        " de",
+        " arasındaki",
+        "充実",
+        "baixo",
+        " 나서"
+      ],
+      "down_top": [
+        " own",
+        "ieren",
+        "ุป",
+        "▒",
+        "ing",
+        " อาท",
+        "percent",
+        " Spal"
+      ]
+    },
+    {
+      "rank": 21,
+      "layer": 16,
+      "neuron": 14065,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.058680787682533264,
+      "cuneiform_cos": 0.03534245491027832,
+      "gate_top": [
+        " own",
+        "C",
+        "’",
+        "้อง",
+        " {",
+        " even",
+        " Wohn",
+        "štění"
+      ],
+      "down_top": [
+        " 느낌",
+        "不",
+        "主办",
+        "ところ",
+        " Serr",
+        " arr",
+        "麩",
+        "革"
+      ]
+    },
+    {
+      "rank": 22,
+      "layer": 14,
+      "neuron": 15797,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05814129859209061,
+      "cuneiform_cos": 0.11664719879627228,
+      "gate_top": [
+        "-",
+        "C",
+        "’",
+        " reigns",
+        "B",
+        "L",
+        "ly",
+        "Nib"
+      ],
+      "down_top": [
+        "_",
+        " own",
+        "ed",
+        "er",
+        "B",
+        "اً",
+        "C",
+        "л"
+      ]
+    },
+    {
+      "rank": 23,
+      "layer": 25,
+      "neuron": 15339,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.057971157133579254,
+      "cuneiform_cos": 0.04956024885177612,
+      "gate_top": [
+        " Divide",
+        " دو",
+        "Divide",
+        "ization",
+        ")^{\\",
+        "णा",
+        " alarma",
+        " Divid"
+      ],
+      "down_top": [
+        " que",
+        " niềm",
+        " Singapura",
+        "KURZ",
+        "दर्शक",
+        " logarithmic",
+        "userInfo",
+        "urance"
+      ]
+    },
+    {
+      "rank": 24,
+      "layer": 13,
+      "neuron": 15022,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05779162794351578,
+      "cuneiform_cos": 0.11862793564796448,
+      "gate_top": [
+        "H",
+        "B",
+        "서는",
+        "T",
+        "多く",
+        "L",
+        " معاملات",
+        " 야"
+      ],
+      "down_top": [
+        " own",
+        "，",
+        " either",
+        "с",
+        "不",
+        "ing",
+        "말로",
+        "ط"
+      ]
+    },
+    {
+      "rank": 25,
+      "layer": 16,
+      "neuron": 7913,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05735364928841591,
+      "cuneiform_cos": 0.13846084475517273,
+      "gate_top": [
+        " la",
+        "C",
+        " either",
+        " own",
+        "T",
+        " mindfulness",
+        " erz",
+        "atera"
+      ],
+      "down_top": [
+        " l",
+        "T",
+        " dhatunam",
+        " Ioctrl",
+        " gacchatiti",
+        " setPenis",
+        "𒋦",
+        " savgh"
+      ]
+    },
+    {
+      "rank": 26,
+      "layer": 42,
+      "neuron": 8552,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.057291168719530106,
+      "cuneiform_cos": 0.00535382516682148,
+      "gate_top": [
+        ",—",
+        "พลิ",
+        " kob",
+        " (<",
+        "},-",
+        " ani",
+        " декора",
+        " наси"
+      ],
+      "down_top": [
+        "짬",
+        " idea",
+        "ObjectID",
+        "mq",
+        "ราว",
+        " own",
+        " mécan",
+        "oselect"
+      ]
+    },
+    {
+      "rank": 27,
+      "layer": 31,
+      "neuron": 18182,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.057096365839242935,
+      "cuneiform_cos": 0.01953233778476715,
+      "gate_top": [
+        "-",
+        " de",
+        "’",
+        "s",
+        "'",
+        "แก่",
+        " la",
+        " staple"
+      ],
+      "down_top": [
+        "-",
+        " la",
+        "'''",
+        "(':",
+        "、$",
+        "Incre",
+        "Quotes",
+        "温馨"
+      ]
+    },
+    {
+      "rank": 28,
+      "layer": 42,
+      "neuron": 1607,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.0569770522415638,
+      "cuneiform_cos": 0.020872198045253754,
+      "gate_top": [
+        " de",
+        " l",
+        "B",
+        "-",
+        "照",
+        " Mos",
+        " terl",
+        " la"
+      ],
+      "down_top": [
+        "halla",
+        " fibrillation",
+        " Armour",
+        "airflow",
+        " любые",
+        "щи",
+        "paddle",
+        "ossip"
+      ]
+    },
+    {
+      "rank": 29,
+      "layer": 17,
+      "neuron": 20370,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05697452276945114,
+      "cuneiform_cos": 0.017023805528879166,
+      "gate_top": [
+        " l",
+        " que",
+        " de",
+        " la",
+        " a",
+        " own",
+        " an",
+        "astype"
+      ],
+      "down_top": [
+        "ing",
+        " ngại",
+        "ıdır",
+        "身为",
+        " 方",
+        "方に",
+        "_",
+        " です"
+      ]
+    },
+    {
+      "rank": 30,
+      "layer": 14,
+      "neuron": 20062,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.056878551840782166,
+      "cuneiform_cos": 0.031522125005722046,
+      "gate_top": [
+        " la",
+        " a",
+        " l",
+        "postgresql",
+        " ज़रूर",
+        " r",
+        " Playhouse",
+        "ılmış"
+      ],
+      "down_top": [
+        "예요",
+        "的全",
+        "そういう",
+        " acquis",
+        "と同",
+        "เหมาะสม",
+        "ukkan",
+        "chemin"
+      ]
+    }
+  ],
+  "top100_B_favored": [
+    {
+      "rank": 1,
+      "layer": 14,
+      "neuron": 10572,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.08754550665616989,
+      "cuneiform_cos": 0.14785286784172058
+    },
+    {
+      "rank": 2,
+      "layer": 16,
+      "neuron": 11526,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.07835227996110916,
+      "cuneiform_cos": 0.110688716173172
+    },
+    {
+      "rank": 3,
+      "layer": 14,
+      "neuron": 10480,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.07615119963884354,
+      "cuneiform_cos": 0.10521630942821503
+    },
+    {
+      "rank": 4,
+      "layer": 16,
+      "neuron": 19651,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.07140731811523438,
+      "cuneiform_cos": 0.04081927239894867
+    },
+    {
+      "rank": 5,
+      "layer": 16,
+      "neuron": 15210,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.07104847580194473,
+      "cuneiform_cos": 0.11916153877973557
+    },
+    {
+      "rank": 6,
+      "layer": 13,
+      "neuron": 924,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.06918952614068985,
+      "cuneiform_cos": 0.14942678809165955
+    },
+    {
+      "rank": 7,
+      "layer": 16,
+      "neuron": 7741,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.06804738193750381,
+      "cuneiform_cos": 0.045029424130916595
+    },
+    {
+      "rank": 8,
+      "layer": 14,
+      "neuron": 18424,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.06742558628320694,
+      "cuneiform_cos": 0.007802106440067291
+    },
+    {
+      "rank": 9,
+      "layer": 16,
+      "neuron": 13412,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.06633302569389343,
+      "cuneiform_cos": 0.013809106312692165
+    },
+    {
+      "rank": 10,
+      "layer": 21,
+      "neuron": 584,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.06460884213447571,
+      "cuneiform_cos": 0.0418555773794651
+    },
+    {
+      "rank": 11,
+      "layer": 16,
+      "neuron": 745,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.0644313395023346,
+      "cuneiform_cos": 0.14702582359313965
+    },
+    {
+      "rank": 12,
+      "layer": 16,
+      "neuron": 15866,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.06274135410785675,
+      "cuneiform_cos": 0.06239937245845795
+    },
+    {
+      "rank": 13,
+      "layer": 14,
+      "neuron": 15803,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.0623166598379612,
+      "cuneiform_cos": 0.11289455741643906
+    },
+    {
+      "rank": 14,
+      "layer": 14,
+      "neuron": 345,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.061954647302627563,
+      "cuneiform_cos": 0.07843641936779022
+    },
+    {
+      "rank": 15,
+      "layer": 16,
+      "neuron": 9742,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.06027683615684509,
+      "cuneiform_cos": 0.040517549961805344
+    },
+    {
+      "rank": 16,
+      "layer": 16,
+      "neuron": 19914,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.060142841190099716,
+      "cuneiform_cos": 0.14858612418174744
+    },
+    {
+      "rank": 17,
+      "layer": 14,
+      "neuron": 6670,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05982188507914543,
+      "cuneiform_cos": 0.1321227103471756
+    },
+    {
+      "rank": 18,
+      "layer": 16,
+      "neuron": 6237,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05964620038866997,
+      "cuneiform_cos": 0.1451958268880844
+    },
+    {
+      "rank": 19,
+      "layer": 16,
+      "neuron": 7213,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05935145914554596,
+      "cuneiform_cos": 0.09320151805877686
+    },
+    {
+      "rank": 20,
+      "layer": 17,
+      "neuron": 12802,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05902549624443054,
+      "cuneiform_cos": 0.017678333446383476
+    },
+    {
+      "rank": 21,
+      "layer": 16,
+      "neuron": 14065,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.058680787682533264,
+      "cuneiform_cos": 0.03534245491027832
+    },
+    {
+      "rank": 22,
+      "layer": 14,
+      "neuron": 15797,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05814129859209061,
+      "cuneiform_cos": 0.11664719879627228
+    },
+    {
+      "rank": 23,
+      "layer": 25,
+      "neuron": 15339,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.057971157133579254,
+      "cuneiform_cos": 0.04956024885177612
+    },
+    {
+      "rank": 24,
+      "layer": 13,
+      "neuron": 15022,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05779162794351578,
+      "cuneiform_cos": 0.11862793564796448
+    },
+    {
+      "rank": 25,
+      "layer": 16,
+      "neuron": 7913,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05735364928841591,
+      "cuneiform_cos": 0.13846084475517273
+    },
+    {
+      "rank": 26,
+      "layer": 42,
+      "neuron": 8552,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.057291168719530106,
+      "cuneiform_cos": 0.00535382516682148
+    },
+    {
+      "rank": 27,
+      "layer": 31,
+      "neuron": 18182,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.057096365839242935,
+      "cuneiform_cos": 0.01953233778476715
+    },
+    {
+      "rank": 28,
+      "layer": 42,
+      "neuron": 1607,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.0569770522415638,
+      "cuneiform_cos": 0.020872198045253754
+    },
+    {
+      "rank": 29,
+      "layer": 17,
+      "neuron": 20370,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05697452276945114,
+      "cuneiform_cos": 0.017023805528879166
+    },
+    {
+      "rank": 30,
+      "layer": 14,
+      "neuron": 20062,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.056878551840782166,
+      "cuneiform_cos": 0.031522125005722046
+    },
+    {
+      "rank": 31,
+      "layer": 41,
+      "neuron": 3700,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05687351152300835,
+      "cuneiform_cos": 0.017879273742437363
+    },
+    {
+      "rank": 32,
+      "layer": 16,
+      "neuron": 7884,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05678212642669678,
+      "cuneiform_cos": 0.1175585687160492
+    },
+    {
+      "rank": 33,
+      "layer": 14,
+      "neuron": 3679,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05662975460290909,
+      "cuneiform_cos": 0.014603344723582268
+    },
+    {
+      "rank": 34,
+      "layer": 16,
+      "neuron": 20475,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.056536633521318436,
+      "cuneiform_cos": 0.10837206989526749
+    },
+    {
+      "rank": 35,
+      "layer": 14,
+      "neuron": 21319,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.056502774357795715,
+      "cuneiform_cos": 0.013881566002964973
+    },
+    {
+      "rank": 36,
+      "layer": 14,
+      "neuron": 11132,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05647773668169975,
+      "cuneiform_cos": 0.08340876549482346
+    },
+    {
+      "rank": 37,
+      "layer": 31,
+      "neuron": 19006,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05619242787361145,
+      "cuneiform_cos": 0.03036687895655632
+    },
+    {
+      "rank": 38,
+      "layer": 16,
+      "neuron": 7885,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.0561659038066864,
+      "cuneiform_cos": 0.0016602979740127921
+    },
+    {
+      "rank": 39,
+      "layer": 16,
+      "neuron": 20994,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05604324862360954,
+      "cuneiform_cos": 0.1476830244064331
+    },
+    {
+      "rank": 40,
+      "layer": 16,
+      "neuron": 11320,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.055941179394721985,
+      "cuneiform_cos": 0.13278964161872864
+    },
+    {
+      "rank": 41,
+      "layer": 13,
+      "neuron": 2467,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05575212463736534,
+      "cuneiform_cos": 0.05460544675588608
+    },
+    {
+      "rank": 42,
+      "layer": 14,
+      "neuron": 8807,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05558650940656662,
+      "cuneiform_cos": 0.13980698585510254
+    },
+    {
+      "rank": 43,
+      "layer": 14,
+      "neuron": 1914,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05530618876218796,
+      "cuneiform_cos": 0.0726054236292839
+    },
+    {
+      "rank": 44,
+      "layer": 23,
+      "neuron": 7048,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05521916598081589,
+      "cuneiform_cos": 0.06304165720939636
+    },
+    {
+      "rank": 45,
+      "layer": 14,
+      "neuron": 6447,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05519559234380722,
+      "cuneiform_cos": 0.017291415482759476
+    },
+    {
+      "rank": 46,
+      "layer": 24,
+      "neuron": 14293,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05510229617357254,
+      "cuneiform_cos": 0.01797083020210266
+    },
+    {
+      "rank": 47,
+      "layer": 14,
+      "neuron": 21487,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.054940346628427505,
+      "cuneiform_cos": 0.05405798926949501
+    },
+    {
+      "rank": 48,
+      "layer": 14,
+      "neuron": 11956,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05481893569231033,
+      "cuneiform_cos": 0.10654724389314651
+    },
+    {
+      "rank": 49,
+      "layer": 14,
+      "neuron": 18548,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05445587635040283,
+      "cuneiform_cos": 0.14619582891464233
+    },
+    {
+      "rank": 50,
+      "layer": 16,
+      "neuron": 18936,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.054292187094688416,
+      "cuneiform_cos": 0.0006143255159258842
+    },
+    {
+      "rank": 51,
+      "layer": 16,
+      "neuron": 7556,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.054243430495262146,
+      "cuneiform_cos": 0.0017304392531514168
+    },
+    {
+      "rank": 52,
+      "layer": 16,
+      "neuron": 5194,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05411287397146225,
+      "cuneiform_cos": 0.012876146472990513
+    },
+    {
+      "rank": 53,
+      "layer": 13,
+      "neuron": 17689,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05405523255467415,
+      "cuneiform_cos": 0.22226744890213013
+    },
+    {
+      "rank": 54,
+      "layer": 14,
+      "neuron": 16698,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05390600115060806,
+      "cuneiform_cos": 0.17276550829410553
+    },
+    {
+      "rank": 55,
+      "layer": 14,
+      "neuron": 509,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05386464297771454,
+      "cuneiform_cos": 0.009303562343120575
+    },
+    {
+      "rank": 56,
+      "layer": 26,
+      "neuron": 7103,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05381840467453003,
+      "cuneiform_cos": 0.052654288709163666
+    },
+    {
+      "rank": 57,
+      "layer": 16,
+      "neuron": 1141,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05364878475666046,
+      "cuneiform_cos": 0.03416285663843155
+    },
+    {
+      "rank": 58,
+      "layer": 14,
+      "neuron": 856,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05363433435559273,
+      "cuneiform_cos": 0.05361847206950188
+    },
+    {
+      "rank": 59,
+      "layer": 14,
+      "neuron": 5506,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05359775200486183,
+      "cuneiform_cos": 0.058399494737386703
+    },
+    {
+      "rank": 60,
+      "layer": 16,
+      "neuron": 3741,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05341343209147453,
+      "cuneiform_cos": 0.056947581470012665
+    },
+    {
+      "rank": 61,
+      "layer": 16,
+      "neuron": 3929,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05341143161058426,
+      "cuneiform_cos": 0.16004163026809692
+    },
+    {
+      "rank": 62,
+      "layer": 30,
+      "neuron": 18433,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.053171224892139435,
+      "cuneiform_cos": 0.02777540497481823
+    },
+    {
+      "rank": 63,
+      "layer": 14,
+      "neuron": 1017,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05305752530694008,
+      "cuneiform_cos": 0.04457690939307213
+    },
+    {
+      "rank": 64,
+      "layer": 16,
+      "neuron": 17984,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.0530189648270607,
+      "cuneiform_cos": 0.07047872990369797
+    },
+    {
+      "rank": 65,
+      "layer": 16,
+      "neuron": 19554,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05245000496506691,
+      "cuneiform_cos": 0.11680233478546143
+    },
+    {
+      "rank": 66,
+      "layer": 23,
+      "neuron": 17602,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.0521705225110054,
+      "cuneiform_cos": 0.011659998446702957
+    },
+    {
+      "rank": 67,
+      "layer": 16,
+      "neuron": 8430,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05214159935712814,
+      "cuneiform_cos": 0.0389295369386673
+    },
+    {
+      "rank": 68,
+      "layer": 14,
+      "neuron": 2296,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05206780880689621,
+      "cuneiform_cos": 0.15238341689109802
+    },
+    {
+      "rank": 69,
+      "layer": 14,
+      "neuron": 9955,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05205283313989639,
+      "cuneiform_cos": 0.1085561215877533
+    },
+    {
+      "rank": 70,
+      "layer": 14,
+      "neuron": 17805,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05203402787446976,
+      "cuneiform_cos": 0.01004587858915329
+    },
+    {
+      "rank": 71,
+      "layer": 24,
+      "neuron": 19497,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05190649628639221,
+      "cuneiform_cos": 0.08171244710683823
+    },
+    {
+      "rank": 72,
+      "layer": 16,
+      "neuron": 5551,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05188174173235893,
+      "cuneiform_cos": 0.12516343593597412
+    },
+    {
+      "rank": 73,
+      "layer": 16,
+      "neuron": 17343,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05187218636274338,
+      "cuneiform_cos": 0.13775581121444702
+    },
+    {
+      "rank": 74,
+      "layer": 17,
+      "neuron": 15846,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.051534660160541534,
+      "cuneiform_cos": 0.04156011715531349
+    },
+    {
+      "rank": 75,
+      "layer": 14,
+      "neuron": 3235,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05152268707752228,
+      "cuneiform_cos": 0.15947560966014862
+    },
+    {
+      "rank": 76,
+      "layer": 14,
+      "neuron": 9047,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05141746252775192,
+      "cuneiform_cos": 0.16379503905773163
+    },
+    {
+      "rank": 77,
+      "layer": 16,
+      "neuron": 7657,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05121782049536705,
+      "cuneiform_cos": 0.1515510380268097
+    },
+    {
+      "rank": 78,
+      "layer": 14,
+      "neuron": 17167,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.051097333431243896,
+      "cuneiform_cos": 0.019758138805627823
+    },
+    {
+      "rank": 79,
+      "layer": 12,
+      "neuron": 14870,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05107348784804344,
+      "cuneiform_cos": 0.007348648272454739
+    },
+    {
+      "rank": 80,
+      "layer": 16,
+      "neuron": 9192,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05084904283285141,
+      "cuneiform_cos": 0.016168853268027306
+    },
+    {
+      "rank": 81,
+      "layer": 16,
+      "neuron": 17,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.0507693812251091,
+      "cuneiform_cos": 0.019877588376402855
+    },
+    {
+      "rank": 82,
+      "layer": 23,
+      "neuron": 6821,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05061784386634827,
+      "cuneiform_cos": 0.02644883468747139
+    },
+    {
+      "rank": 83,
+      "layer": 11,
+      "neuron": 2267,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.050455305725336075,
+      "cuneiform_cos": 0.01698463037610054
+    },
+    {
+      "rank": 84,
+      "layer": 14,
+      "neuron": 19370,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05030178278684616,
+      "cuneiform_cos": 0.027258189395070076
+    },
+    {
+      "rank": 85,
+      "layer": 16,
+      "neuron": 14224,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05023214966058731,
+      "cuneiform_cos": 0.040276579558849335
+    },
+    {
+      "rank": 86,
+      "layer": 14,
+      "neuron": 10148,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.05008365213871002,
+      "cuneiform_cos": 0.003437860868871212
+    },
+    {
+      "rank": 87,
+      "layer": 28,
+      "neuron": 1357,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.04979022964835167,
+      "cuneiform_cos": 0.029673470184206963
+    },
+    {
+      "rank": 88,
+      "layer": 27,
+      "neuron": 9123,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.04967642202973366,
+      "cuneiform_cos": 0.010943479835987091
+    },
+    {
+      "rank": 89,
+      "layer": 28,
+      "neuron": 6147,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.0495186485350132,
+      "cuneiform_cos": 0.01700243353843689
+    },
+    {
+      "rank": 90,
+      "layer": 20,
+      "neuron": 4949,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.04950087517499924,
+      "cuneiform_cos": 0.033387281000614166
+    },
+    {
+      "rank": 91,
+      "layer": 14,
+      "neuron": 20345,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.04933089762926102,
+      "cuneiform_cos": 0.019914470613002777
+    },
+    {
+      "rank": 92,
+      "layer": 32,
+      "neuron": 9541,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.04932861775159836,
+      "cuneiform_cos": 0.21402831375598907
+    },
+    {
+      "rank": 93,
+      "layer": 12,
+      "neuron": 20429,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.049305740743875504,
+      "cuneiform_cos": 0.00970405526459217
+    },
+    {
+      "rank": 94,
+      "layer": 14,
+      "neuron": 11846,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.04928252100944519,
+      "cuneiform_cos": 0.052800655364990234
+    },
+    {
+      "rank": 95,
+      "layer": 32,
+      "neuron": 8910,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.04920099675655365,
+      "cuneiform_cos": 0.0018785991705954075
+    },
+    {
+      "rank": 96,
+      "layer": 14,
+      "neuron": 14026,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.04909489303827286,
+      "cuneiform_cos": 0.022181876003742218
+    },
+    {
+      "rank": 97,
+      "layer": 14,
+      "neuron": 18091,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.04903560131788254,
+      "cuneiform_cos": 0.03660604730248451
+    },
+    {
+      "rank": 98,
+      "layer": 30,
+      "neuron": 15935,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.049015313386917114,
+      "cuneiform_cos": 0.023519210517406464
+    },
+    {
+      "rank": 99,
+      "layer": 14,
+      "neuron": 12372,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.048972491174936295,
+      "cuneiform_cos": 0.061854470521211624
+    },
+    {
+      "rank": 100,
+      "layer": 43,
+      "neuron": 9102,
+      "v32": "functional_xl_strong",
+      "diff_score": 0.0489172488451004,
+      "cuneiform_cos": 0.029768813401460648
+    }
+  ],
+  "top_B_favored_tokens": [
+    {
+      "tok": "_",
+      "freq_diff": 0.012740559872351682
+    },
+    {
+      "tok": "\n",
+      "freq_diff": 0.011572098661589047
+    },
+    {
+      "tok": " P",
+      "freq_diff": 0.009959027865678906
+    },
+    {
+      "tok": " n",
+      "freq_diff": 0.008460058407181623
+    },
+    {
+      "tok": "   ",
+      "freq_diff": 0.008214956031287812
+    },
+    {
+      "tok": ".",
+      "freq_diff": 0.007868568869797896
+    },
+    {
+      "tok": "位",
+      "freq_diff": 0.0076960558139281664
+    },
+    {
+      "tok": "。",
+      "freq_diff": 0.007379044642885499
+    },
+    {
+      "tok": " (",
+      "freq_diff": 0.006830768435078606
+    },
+    {
+      "tok": ":",
+      "freq_diff": 0.00658634658406002
+    },
+    {
+      "tok": "     ",
+      "freq_diff": 0.006053268765133172
+    },
+    {
+      "tok": "of",
+      "freq_diff": 0.005678526400508851
+    },
+    {
+      "tok": "-",
+      "freq_diff": 0.005116072591134757
+    },
+    {
+      "tok": " '",
+      "freq_diff": 0.004755848090515253
+    },
+    {
+      "tok": "P",
+      "freq_diff": 0.004597512636212725
+    },
+    {
+      "tok": "数字",
+      "freq_diff": 0.004366928124323728
+    },
+    {
+      "tok": " **",
+      "freq_diff": 0.004280501465170057
+    },
+    {
+      "tok": "当前",
+      "freq_diff": 0.004179556942011568
+    },
+    {
+      "tok": "'",
+      "freq_diff": 0.004136003349997119
+    },
+    {
+      "tok": ";",
+      "freq_diff": 0.004121825748429916
+    },
+    {
+      "tok": "$",
+      "freq_diff": 0.003890900974103306
+    },
+    {
+      "tok": "times",
+      "freq_diff": 0.003718387918233575
+    },
+    {
+      "tok": " \\",
+      "freq_diff": 0.0037038700542287592
+    },
+    {
+      "tok": "周期",
+      "freq_diff": 0.003675174588656739
+    },
+    {
+      "tok": ")",
+      "freq_diff": 0.0032855740975899893
+    },
+    {
+      "tok": " power",
+      "freq_diff": 0.0032572188944555826
+    },
+    {
+      "tok": "dots",
+      "freq_diff": 0.0032572188944555826
+    },
+    {
+      "tok": " low",
+      "freq_diff": 0.003026634382566586
+    },
+    {
+      "tok": "low",
+      "freq_diff": 0.003026634382566586
+    },
+    {
+      "tok": "high",
+      "freq_diff": 0.003026634382566586
+    }
+  ],
+  "top_A_favored_tokens": [
+    {
+      "tok": " place",
+      "freq_diff": -0.0030124567809993825
+    },
+    {
+      "tok": " of",
+      "freq_diff": -0.003070187974581035
+    },
+    {
+      "tok": "2",
+      "freq_diff": -0.0031134013041578703
+    },
+    {
+      "tok": " a",
+      "freq_diff": -0.0031420967697298905
+    },
+    {
+      "tok": "=",
+      "freq_diff": -0.003387199145623703
+    },
+    {
+      "tok": " count",
+      "freq_diff": -0.0034736258047773755
+    },
+    {
+      "tok": "^",
+      "freq_diff": -0.003660996987089536
+    },
+    {
+      "tok": "k",
+      "freq_diff": -0.003747423646243208
+    },
+    {
+      "tok": " we",
+      "freq_diff": -0.003848368169401696
+    },
+    {
+      "tok": "m",
+      "freq_diff": -0.0039347948285553686
+    },
+    {
+      "tok": "L",
+      "freq_diff": -0.0039347948285553686
+    },
+    {
+      "tok": " numbers",
+      "freq_diff": -0.004266323863602853
+    },
+    {
+      "tok": " to",
+      "freq_diff": -0.004280841727607669
+    },
+    {
+      "tok": "\n\n",
+      "freq_diff": -0.004670442218674419
+    },
+    {
+      "tok": "*",
+      "freq_diff": -0.0047420107513856625
+    },
+    {
+      "tok": "N",
+      "freq_diff": -0.005203179775163654
+    },
+    {
+      "tok": " is",
+      "freq_diff": -0.00521769763916847
+    },
+    {
+      "tok": "`.",
+      "freq_diff": -0.005246393104740491
+    },
+    {
+      "tok": " $",
+      "freq_diff": -0.005348018152774206
+    },
+    {
+      "tok": "9",
+      "freq_diff": -0.005779811186104952
+    },
+    {
+      "tok": " m",
+      "freq_diff": -0.005995877833989132
+    },
+    {
+      "tok": "1",
+      "freq_diff": -0.006114062320653341
+    },
+    {
+      "tok": "i",
+      "freq_diff": -0.006557991380925614
+    },
+    {
+      "tok": "a",
+      "freq_diff": -0.006932733745549934
+    },
+    {
+      "tok": "$.",
+      "freq_diff": -0.007494847292486416
+    },
+    {
+      "tok": " the",
+      "freq_diff": -0.007927661113130001
+    },
+    {
+      "tok": "        ",
+      "freq_diff": -0.010334450755178453
+    },
+    {
+      "tok": " `",
+      "freq_diff": -0.013678096308787708
+    },
+    {
+      "tok": "    ",
+      "freq_diff": -0.014903267925819157
+    },
+    {
+      "tok": "`",
+      "freq_diff": -0.022484541877459248
+    }
+  ]
+}

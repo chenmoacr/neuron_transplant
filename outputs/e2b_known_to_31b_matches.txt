@@ -1,0 +1,532 @@
+
+──────────────── tier: verified (3 neurons) ────────────────
+
+    L15#1511  →  31B L23#19088  sim=0.811 (g=0.808, d=0.813)
+     label:  [A] code/struct_layout_pos
+     E2B G: 'ให' | ' principalmente' | ' हम' | 'ني' | ' chiefly'
+     31B G: ' سلا' | 'istant' | '诟' | 'Д' | ' जितना'
+     E2B D: 'igny' | ' Surgical' | ' zaś' | 'นาม' | 'lys'
+     31B D: '鼓' | 'ONES' | 'Vy' | 'imize' | ' dum'
+
+    L16#1298  →  31B L 9#8902   sim=0.804 (g=0.802, d=0.806)
+     label:  [*] code/anti_lazy_neg(both segments)
+     E2B G: ' statistic' | ' rebounded' | '앉' | ' 되겠죠' | ' treffen'
+     31B G: ' sikk' | 'គេ' | ' dwt' | 'მო' | 'est'
+     E2B D: 'opathies' | ' querido' | ' richtig' | ' tinggal' | ' figurines'
+     31B D: ' a' | '具备' | '야' | 'ikalische' | ' จึง'
+
+     L26#449  →  31B L24#9422   sim=0.783 (g=0.764, d=0.802)
+     label:  [A] code/scaffold_amplify_pos
+     E2B G: 'Title' | ' Title' | ' bitters' | ' unimaginable' | ' magnitud'
+     31B G: ' de' | 'rao' | '∴' | ' JavaVersion' | ' بحيث'
+     E2B D: 'multiple' | 'Ultimately' | ' منه' | ' calves' | ' ketones'
+     31B D: ' own' | ' l' | ' []' | ' 벗' | '"'
+
+──────────────── tier: thought_quality (14 neurons) ────────────────
+
+    L34#6819  →  31B L 3#10768  sim=0.881 (g=0.770, d=0.991)
+     label:  [T] thought/SOP_template_neg
+     E2B G: ' controll' | 'صير' | 'рыва' | ' reconhe' | 'と思っています'
+     31B G: ' de' | '_' | ' squared' | 'bmatrix' | ' squads'
+     E2B D: ' собой' | 'escent' | ' eso' | ' میل' | 'REME'
+     31B D: ' la' | ' a' | 'BEDATUM' | '𒋨' | ' فونبی'
+
+     L34#384  →  31B L 3#10768  sim=0.876 (g=0.772, d=0.980)
+     label:  [T] thought/SOP_template_neg
+     E2B G: 'iculate' | '出道' | 'ことができる' | ' 여기까지' | ' فال'
+     31B G: ' de' | '_' | ' squared' | 'bmatrix' | ' squads'
+     E2B D: ' Gründe' | 'πή' | ' πρό' | ' prohibitive' | 'uries'
+     31B D: ' la' | ' a' | 'BEDATUM' | '𒋨' | ' فونبی'
+
+    L34#1614  →  31B L59#11519  sim=0.832 (g=0.878, d=0.786)
+     label:  [T] thought/SOP_template_neg
+     E2B G: ' CET' | 'igs' | 'を発' | 'eci' | ' Torah'
+     31B G: ' a' | ' de' | ' que' | ' "' | ' la'
+     E2B D: 'ยิ่ง' | ')~' | 'でもある' | '더라도' | 'प्याज'
+     31B D: 'IZER' | '♰' | ' curviliné' | ' castom' | '✦'
+
+   L15#11278  →  31B L23#14691  sim=0.813 (g=0.823, d=0.803)
+     label:  [T] thought/T_d1_specific_pos_strongest(rate0.00->0.82)
+     E2B G: 'Marshal' | 'FI' | ' نہیں۔' | ' fi' | 'mT'
+     31B G: 'wani' | 'anais' | ' конкурен' | ' Frankenstein' | '哽'
+     E2B D: '的反' | 'oit' | 'oir' | ' 것으로' | 'là'
+     31B D: 'कम' | 'Discuss' | '不' | '부터' | ' a'
+
+    L16#6159  →  31B L59#16150  sim=0.812 (g=0.806, d=0.817)
+     label:  [T] thought/T_d1_specific_neg_strongest(rate0.00->0.85, BF16-only)
+     E2B G: ' Bedi' | ' eTo' | '는데' | 'නේ' | 'xii'
+     31B G: '중에' | ' INE' | ' zul' | ' kuchh' | 'ً'
+     E2B D: 'IME' | ' generations' | ' lic' | 'INS' | ' попасть'
+     31B D: '찰' | ' いう' | 'بت' | 'يلة' | ')(('
+
+    L15#4995  →  31B L14#13567  sim=0.809 (g=0.810, d=0.808)
+     label:  [T] thought/specific_anchor_pos(rate0.11->0.54)
+     E2B G: 'xas' | 'เลี้ยง' | 'abang' | ' 素' | 'iseksi'
+     31B G: ' करे' | ' steampunk' | ' oneself' | ' yourselves' | ' Schindler'
+     E2B D: ' SAIL' | ' nl' | ' Bef' | 'ને' | 'pose'
+     31B D: '虑' | ' configurable' | '하십시오' | ' sqlite' | 'thest'
+
+   L17#11943  →  31B L14#4335   sim=0.809 (g=0.810, d=0.807)
+     label:  [T] thought/T_d1_specific_pos(rate0.00->0.46)
+     E2B G: ' sedangkan' | 'argate' | ' reckoned' | ' nhất' | '而'
+     31B G: ' own' | ' CONS' | ' ///' | ' Forester' | '>:'
+     E2B D: ' zuz' | 'ند' | ' ric' | ' umumnya' | ' total'
+     31B D: 'K' | 'これが' | ' Gets' | ' l' | 'geordnet'
+
+    L19#8648  →  31B L14#20397  sim=0.808 (g=0.793, d=0.822)
+     label:  [T] thought/T_d1_specific_neg(rate0.00->0.49)
+     E2B G: 'спонд' | 'gg' | ' sienta' | ' Ке' | ' Helping'
+     31B G: 'ayt' | 'meyer' | '야' | ' Aub' | ' custodial'
+     E2B D: 'sar' | ' القمر' | ' penetrate' | 'vue' | 'ìm'
+     31B D: '적인' | ' потребу' | 'Uuid' | 'ದೆ' | ']，'
+
+    L18#8398  →  31B L 9#6103   sim=0.804 (g=0.795, d=0.813)
+     label:  [T] thought/T_d1_specific_neg(rate0.00->0.58)
+     E2B G: ' topic' | ' एहसास' | 'topic' | 'nats' | ' beast'
+     31B G: 'resulting' | 'سين' | 'いくつ' | 'Corresponding' | ' ঠিক'
+     E2B D: ' approximating' | 'random' | ' Near' | 'Spor' | ' random'
+     31B D: 'L' | '부산' | '0' | ' CAROLINA' | 'ियमित'
+
+    L24#7991  →  31B L17#13985  sim=0.798 (g=0.781, d=0.816)
+     label:  [T] thought/T_d1_specific_neg(rate0.00->0.63)
+     E2B G: '.*;' | 'ArgsConstructor' | ' pré' | ' memang' | 'atron'
+     31B G: ' অ্যা' | '業務' | ' Huan' | ' Pray' | 'があり'
+     E2B D: '?[' | 'ouflage' | 'Nak' | 'имо' | ' demonstrate'
+     31B D: 'Repr' | 'Rab' | ' dentist' | ' האח' | ' backcountry'
+
+    L34#6608  →  31B L 3#6379   sim=0.796 (g=0.883, d=0.709)
+     label:  [T] thought/SOP_template_neg
+     E2B G: ' scarves' | ' নাম' | ' sej' | 'mla' | ' negócios'
+     31B G: 'S' | '？”' | '!”' | '?”' | ',”'
+     E2B D: ' प्र' | 'compressible' | 'conv' | 'worms' | 'responseTime'
+     31B D: '界面' | 'e' | 'S' | '())+' | 'alay'
+
+    L15#4270  →  31B L34#12225  sim=0.790 (g=0.818, d=0.761)
+     label:  [T] thought/specific_anchor_pos(rate0.13->0.51)
+     E2B G: 'その' | ' その' | ' vous' | ' Ihre' | ' Vous'
+     31B G: ' 싶' | ' own' | 'survey' | ' Surveys' | 'Survey'
+     E2B D: ' الثانية' | 'မိ' | ' الأولى' | '{}' | '侣'
+     31B D: ' ประมาณ' | ' de' | 'Spent' | 'น้อย' | '评审'
+
+    L23#8588  →  31B L 0#18121  sim=0.746 (g=0.728, d=0.765)
+     label:  [T] thought/T_d1_specific_neg(rate0.00->0.24)
+     E2B G: '],\\' | 'PIO' | ' Bech' | '启' | ' छ'
+     31B G: '用意' | 'принима' | ' Tamp' | '늠' | ' and'
+     E2B D: ' hona' | ' sollte' | 'に関する法律' | 'ってお' | ' मिलेगा'
+     31B D: ' 싶' | 'やっぱり' | ' a' | ' 딱' | ' وعد'
+
+   L25#10262  →  31B L42#14554  sim=0.745 (g=0.734, d=0.756)
+     label:  [T] thought/specific_anchor_pos(rate0.05->0.37)
+     E2B G: ' ellipse' | ' reserv' | ' preoperative' | 'preter' | 'Pixmap'
+     31B G: ' async' | 'async' | 'P' | 'Promises' | '异步'
+     E2B D: ' Programm' | ' programmable' | 'Programm' | 'sprogram' | ' að'
+     31B D: ' Tract' | '壇' | 'efi' | 'ीत' | '譲'
+
+──────────────── tier: general (2 neurons) ────────────────
+
+    L27#2890  →  31B L40#1708   sim=0.860 (g=0.774, d=0.946)
+     label:  [A] general/long_structured_output_pos(answer-only; sign-flips in thought)
+     E2B G: 'itl' | 'คนที่' | 'ところで' | 'じて' | 'imut'
+     31B G: ' la' | '逆に' | 'ชนิด' | 'UEST' | 'غم'
+     E2B D: 'mand' | 'GRP' | 'cret' | '्यो' | 'cento'
+     31B D: 'L' | 'T' | ' वेयर' | 'eleSp' | 'טאטורק'
+
+    L26#5430  →  31B L16#18545  sim=0.742 (g=0.749, d=0.735)
+     label:  [A] general/tone_neg
+     E2B G: ' giai' | ' ""`' | ' 그래도' | ' `,' | ' miserable'
+     31B G: ')](' | ')，' | ' Tama' | 'angebot' | '\\!'
+     E2B D: 'upiter' | '?}",' | 'irit' | ' choked' | ' Visconti'
+     31B D: ' l' | '[]' | 'C' | 'K' | '了'
+
+──────────────── tier: lit (11 neurons) ────────────────
+
+     L31#604  →  31B L20#14352  sim=0.904 (g=0.816, d=0.991)
+     label:  [A] lit/d2_structure_neg
+     E2B G: ' parap' | 'iline' | '))]' | 'chmal' | 'raised'
+     31B G: '但也' | ' Peterson' | 'itys' | 'apter' | 'tbody'
+     E2B D: 'celes' | ' payback' | 'omar' | ' ayı' | ' Zoro'
+     31B D: ' de' | ' a' | '𒄵' | '𒐌' | '𒐏'
+
+    L27#5590  →  31B L59#18126  sim=0.801 (g=0.801, d=0.801)
+     label:  [A] lit/d3_depth_neg
+     E2B G: '...)' | ' etc' | '...");' | '...).' | '..."'
+     31B G: ' l' | ' invigorating' | '"]:' | ' barbaric' | '-"'
+     E2B D: '−' | ' etc' | '(.' | '!=' | '...'
+     31B D: '릿' | 'ocked' | 'iele' | 'ür' | ' ఇచ్చిన'
+
+    L27#8968  →  31B L30#10349  sim=0.801 (g=0.805, d=0.796)
+     label:  [A] lit/broad_conclusion_pos
+     E2B G: ' ziem' | ' き' | ' amounts' | ' branches' | '分支'
+     31B G: 'baran' | ' чувстви' | ' ένας' | '"?:' | 'şan'
+     E2B D: 'Nitro' | ' echelon' | '"--' | ' Nitro' | 'antha'
+     31B D: 'InOut' | ' {(' | ' gewählt' | '注目' | "/'"
+
+    L15#8146  →  31B L 9#20189  sim=0.795 (g=0.795, d=0.795)
+     label:  [A] lit/glue_fingerprint_pos
+     E2B G: ' inns' | ' nine' | ' patterns' | 'パターン' | 'lijke'
+     31B G: '如果您' | ' usted' | ' 您' | ' Tôi' | 'L'
+     E2B D: 'gher' | ' plur' | ' ter' | 'ín' | ')]:'
+     31B D: 'ôt' | '糠' | ' interchangeably' | ' overruled' | 'icola'
+
+    L28#7686  →  31B L26#101    sim=0.794 (g=0.801, d=0.788)
+     label:  [A] lit/d1_biased_neg
+     E2B G: 'くまで' | ' まで' | ' 시작하겠습니다' | ' lisää' | ' ajo'
+     31B G: 'L' | 'なんて' | ' الثالث' | 'кты' | 'အတွက်'
+     E2B D: 'redd' | 'спеди' | ' Autism' | ' weigh' | ' spared'
+     31B D: 'L' | ' 지나' | 'lycer' | 'ग्रह' | ' replen'
+
+    L27#6644  →  31B L17#19627  sim=0.787 (g=0.801, d=0.773)
+     label:  [A] lit/d3_depth_pos
+     E2B G: 'pectives' | 'RM' | 'RF' | 'ניות' | 'zości'
+     31B G: 'ที่เป็น' | ' 冬' | '冬' | ' 비해' | 'ندان'
+     E2B D: 'reat' | ' Will' | ' Es' | ' difer' | 'üle'
+     31B D: 'L' | ' que' | ' Confederate' | '凳' | ' odorless'
+
+    L32#8474  →  31B L 3#13434  sim=0.782 (g=0.779, d=0.785)
+     label:  [A] lit/d1_detail_pos
+     E2B G: 'кура' | 'Until' | 'loh' | ' đời' | 'จน'
+     31B G: ' পারেন' | 'antage' | ' comidas' | 'お手' | 'नो'
+     E2B D: ')"))' | '振り' | ')");' | ' dovr' | ' deberán'
+     31B D: 's' | 'acuda' | ' 싶' | ' işte' | 'please'
+
+     L23#287  →  31B L17#12606  sim=0.781 (g=0.771, d=0.792)
+     label:  [A] lit/d3_mid_suppress_neg
+     E2B G: ' carbox' | ' microstructure' | ' Michael' | ' micro' | 'Micro'
+     31B G: 'L' | '匿名' | ';")' | 'Фа' | ' 덕'
+     E2B D: ' juist' | ' reservar' | ' непосредственно' | ' tepat' | 'Exactly'
+     31B D: ' la' | ' হোমিওপ্যাথির' | 'cham' | 'கார' | 'ាល'
+
+    L32#9383  →  31B L32#10341  sim=0.771 (g=0.777, d=0.766)
+     label:  [A] lit/d2_structure_neg
+     E2B G: ' voulait' | ' kn' | ' diverses' | ' सन्' | 'مرة'
+     31B G: '一身' | ' Apprentice' | ' chịu' | 'H' | '背景'
+     E2B D: ' daya' | '[];' | '叶' | ' Los' | 'ât'
+     31B D: '专业的' | 'umpang' | '전문' | 'ußer' | '\U000f0854'
+
+   L27#10024  →  31B L25#15035  sim=0.768 (g=0.758, d=0.778)
+     label:  [A] lit/d1_detail_neg
+     E2B G: 'ิล' | ' surmounted' | 'Ln' | ' (§' | ' المول'
+     31B G: '就有' | ' 위해서' | ' ແມ່ນ' | 'スイーツ' | ' 就是'
+     E2B D: 'Growth' | ' Growth' | ' growth' | ' 열' | '법'
+     31B D: '器' | 'Iso' | 'e' | 'Somos' | 'sided'
+
+    L34#8522  →  31B L 0#17576  sim=0.758 (g=0.737, d=0.779)
+     label:  [A] lit/d2_marker_pos
+     E2B G: 'cmd' | 'SegmentInfo' | ' cmd' | ' Kers' | ' Cmd'
+     31B G: '三国' | 'の使用' | ' 阿' | ' 未来' | ' 第'
+     E2B D: '~~' | '="_' | ' Nueva' | ' nieuwe' | 'หรือไม่'
+     31B D: 'H' | 'L' | ' own' | '[]' | ' वैलेंट'
+
+──────────────── tier: guided_diff (7 neurons) ────────────────
+
+    L27#8248  →  31B L24#18168  sim=0.898 (g=0.802, d=0.993)
+     label:  [A] guided/opus_struct_pos(Δ=+0.365 vs Gemma-native)
+     E2B G: ' until' | 'until' | ' Until' | 'Until' | 'จน'
+     31B G: 'とその' | 'devkit' | '胭脂' | 'institut' | 'ncols'
+     E2B D: '्याने' | ' بودن' | ' moderna' | '!";' | '了一声'
+     31B D: ' de' | '𒅥' | '𒋭' | '𒁎' | '𒄤'
+
+    L27#5512  →  31B L56#20350  sim=0.849 (g=0.863, d=0.835)
+     label:  [A] guided/opus_struct_pos(Δ=+0.224 vs Gemma-native)
+     E2B G: 'command' | '答' | ' programm' | ' Encryption' | 'ImageFilter'
+     31B G: ' scenarios' | ' scenario' | 'Scenario' | 'scenario' | ' Scenario'
+     E2B D: ' input' | ' scanf' | ' Input' | '输入' | 'input'
+     31B D: ' sen' | '情' | 'Sen' | ' Cen' | 'scene'
+
+   L27#10300  →  31B L 0#18738  sim=0.802 (g=0.808, d=0.797)
+     label:  [A] guided/opus_struct_pos(Δ=+0.267 vs Gemma-native)
+     E2B G: ' JWT' | ' JavaScript' | ' HTML' | 'typescript' | ' JS'
+     31B G: '----+---->' | 'Соцмережа' | 'チュラル' | 'नोई' | '.??"]'
+     E2B D: ']?.' | '?.' | ' Tailwind' | ' supabase' | 'kbar'
+     31B D: ' own' | 'C' | ' que' | ' la' | ' quintessential'
+
+   L27#10719  →  31B L35#17960  sim=0.799 (g=0.816, d=0.782)
+     label:  [A] guided/opus_struct_pos(Δ=+0.202 vs Gemma-native)
+     E2B G: ' nullptr' | ' sizeof' | ' std' | 'cpp' | ' constexpr'
+     31B G: 'B' | '名单' | '서' | ' അനു' | 'spir'
+     E2B D: 'std' | ' std' | ' nullptr' | ' sizeof' | '()->'
+     31B D: 'ing' | 'quele' | '랍니다' | ' расту' | ' предполагает'
+
+    L27#7036  →  31B L17#5626   sim=0.791 (g=0.787, d=0.794)
+     label:  [A] guided/opus_struct_pos(Δ=+0.297 vs Gemma-native)
+     E2B G: ' digitalisation' | 'isations' | ' Saviour' | ' moulds' | ' colour'
+     31B G: ' de' | ' Gregorio' | 'P' | '웬' | 'Чу'
+     E2B D: 'بیه' | ' Behaviour' | ' neighbourhood' | ' boc' | '\\|'
+     31B D: 'B' | ' either' | '也非常' | ' an' | 'decorator'
+
+   L27#10897  →  31B L 0#21453  sim=0.790 (g=0.790, d=0.789)
+     label:  [A] guided/opus_struct_pos(Δ=+0.412 vs Gemma-native)
+     E2B G: ' Lua' | 'Lua' | '*/)' | 'ស្រ' | '선을'
+     31B G: ' l' | ' own' | 'ガー' | ' 아' | 'வே'
+     E2B D: '🔯' | '砶' | ' হাসপাত' | '꧂' | '$.}'
+     31B D: '끔' | 'ly' | 'úsica' | ' แถม' | 'ICOS'
+
+    L27#6013  →  31B L 8#6748   sim=0.763 (g=0.822, d=0.703)
+     label:  [A] guided/opus_struct_pos(Δ=+0.353 vs Gemma-native)
+     E2B G: '每一' | ' cani' | ' hatch' | ' nastav' | ' flowed'
+     31B G: '°.' | '—' | '、【' | '）【' | ')—'
+     E2B D: ' isotopic' | 'RoleId' | 'diethyl' | ' xl' | 'र्दशी'
+     31B D: '、（' | 'เมนต์' | ' Saab' | 'ไป' | 'vamente'
+
+──────────────── tier: math (27 neurons) ────────────────
+
+    L27#8010  →  31B L39#9215   sim=0.884 (g=0.972, d=0.796)
+     label:  [A] math/B_correct_pos_strongest(GB01_blockwise B_max+2.74 A_max+0.34, 8x)
+     E2B G: '$，' | '并' | '，' | '互联网档案馆' | '以及'
+     31B G: ' own' | 'thousands' | ' million' | 'Millions' | ' millions'
+     E2B D: '至少' | '$，' | '以及' | '几乎' | '둴'
+     31B D: '몇' | ' Millions' | ' दशक' | ' Thousands' | '秒'
+
+    L23#1867  →  31B L37#12833  sim=0.856 (g=0.965, d=0.747)
+     label:  [T] math/B_unique_neg(GB01_blockwise 60x B-only)
+     E2B G: 'illac' | 'eresis' | ' koj' | '�' | ' fdata'
+     31B G: ' until' | 'until' | 'Until' | '直到' | ' Until'
+     E2B D: '𒀮' | '𒉎' | '𒌀' | '𒌫' | '𒌧'
+     31B D: '、' | 'ety' | '结束' | '済' | 'SSP'
+
+    L34#3696  →  31B L59#19017  sim=0.840 (g=0.887, d=0.792)
+     label:  [A] math/template_neg(d1+d2)
+     E2B G: ' demikian' | ' begyn' | ' finally' | '이니까' | ' అభిమా'
+     31B G: ' a' | ' de' | ' an' | ' or' | ' "'
+     E2B D: ' గవర్' | ' теркәлүсез' | 'Quel' | ' Крим' | ' الاج'
+     31B D: ' own' | ' same' | '披' | ' Carpathians' | 'нии'
+
+   L26#10136  →  31B L 4#15113  sim=0.831 (g=0.877, d=0.786)
+     label:  [*] math/core_strategy_neg(dual-seg; A_d3 0.04->0.68)
+     E2B G: '[-' | '仍在' | ' masse' | 'ektedir' | 'coes'
+     31B G: ' digit' | 'Digits' | 'digits' | 'Digit' | 'digit'
+     E2B D: 'bg' | ' bg' | ' flex' | 'bmc' | ' relative'
+     31B D: ' 싶' | ' Xét' | ')$;' | '라면' | 'ios'
+
+    L21#4744  →  31B L49#12446  sim=0.830 (g=0.882, d=0.779)
+     label:  [T] math/B_unique_neg(GB01_blockwise 13x)
+     E2B G: 'annabin' | ' traw' | ' 분명' | ' disent' | ' linearly'
+     31B G: '..' | '...' | '..."' | '...)' | '.."'
+     E2B D: '的声音' | '的状态' | '的消息' | 'のための' | ' falsely'
+     31B D: ')...' | ' own' | '!...' | 'L' | '"...'
+
+    L15#2067  →  31B L17#8279   sim=0.817 (g=0.820, d=0.814)
+     label:  [*] math/concept_anchor_neg(GB01 cross-seg)
+     E2B G: ' alike' | 'quare' | ',.' | ' tinggi' | ' disparition'
+     31B G: 'ยนตร์' | 'फल' | 'bery' | '$，' | ' véritables'
+     E2B D: '-(' | '🔯' | ' सॉरी' | '🙍' | ' dernières'
+     31B D: 'ête' | ' الأه' | ' speziell' | 'Sou' | 'icosa'
+
+    L17#7479  →  31B L11#18748  sim=0.812 (g=0.801, d=0.824)
+     label:  [A] math/d2_neg(rate0.97->0)
+     E2B G: 'SegmentInfo' | '交叉' | '另' | ' Lưu' | ' Pte'
+     31B G: '[]' | ' ಸೂ' | ' Aviation' | 'orne' | 'iare'
+     E2B D: 'fram' | ' synd' | ' tilting' | 'ilization' | ' nav'
+     31B D: ' Huyền' | 'oscow' | 'Nicola' | 'waste' | 'Healthcare'
+
+    L15#5746  →  31B L27#2363   sim=0.812 (g=0.817, d=0.807)
+     label:  [T] math/B_unique_early_neg(GB01_blockwise)
+     E2B G: ' trans' | ' ad' | ' impl' | ' disp' | ' par'
+     31B G: 'ing' | 'мум' | '품' | ' khan' | ' другом'
+     E2B D: ' hjust' | 'ยัง' | ' {/*' | 'ยิ่ง' | '="@+'
+     31B D: 'のは' | '̤' | 'usercontent' | 'niches' | 'وانات'
+
+    L16#8358  →  31B L32#10253  sim=0.811 (g=0.813, d=0.809)
+     label:  [A] math/anti_lazy_pos(diff+; flips Gemma's neg firing to pos)
+     E2B G: 'angleOf' | '🉑' | 'BDA' | '🈺' | ' Shuang'
+     31B G: '�' | ' heed' | 'وازي' | 'Statuses' | 'Claims'
+     E2B D: 'ilebilir' | ' antler' | 'FromString' | ' hierv' | 'Taiwan'
+     31B D: '炭' | ' insc' | '侘' | ' erfahren' | '簇'
+
+    L28#3943  →  31B L44#10308  sim=0.810 (g=0.927, d=0.693)
+     label:  [A] math/B_correct_mid_pos(GB01_blockwise B_max+2.15)
+     E2B G: ' १००' | ' ১০০' | ' hundred' | ' Hundred' | 'hundred'
+     31B G: '一百' | ' hundred' | '二百' | '三百' | ' century'
+     E2B D: '1' | ' ១' | ' ၁' | ' ૧' | ' ۱'
+     31B D: 'B' | 'C' | 'H' | 'twenty' | ' twenty'
+
+    L17#7873  →  31B L 4#15903  sim=0.809 (g=0.814, d=0.804)
+     label:  [A] math/B_correct_pos(GB01_blockwise 7x)
+     E2B G: ' prev' | ' impl' | ' par' | ' ir' | ' trans'
+     31B G: ' sebanyak' | 'S' | 'వే' | '게요' | '装饰'
+     E2B D: ' (?)' | 'मा' | 'ish' | 'edia' | 'im'
+     31B D: ' own' | 'ing' | ' []' | '婦' | '気分'
+
+   L17#10314  →  31B L 9#11396  sim=0.808 (g=0.799, d=0.816)
+     label:  [A] math/d1_pos(rate0->0.39)
+     E2B G: ' 평' | ' 각' | ' 유' | ' 장' | ' 시'
+     31B G: 'Vu' | 'Caro' | 'Hughes' | 'று' | ' Anders'
+     E2B D: 'idefinite' | '&$' | ' procur' | '탬' | ' Harcourt'
+     31B D: ' l' | ' Rox' | ' thấp' | 'िवार' | 'িদ'
+
+     L15#150  →  31B L14#1291   sim=0.807 (g=0.798, d=0.816)
+     label:  [A] math/specific_knowledge_pos(GB01 out_diverg rate 0.15->0.51)
+     E2B G: ' scenes' | ' escenas' | ' Scene' | ' 장면' | ' scene'
+     31B G: 'B' | 'P' | ' a' | ' 싶' | '야'
+     E2B D: ' scene' | ' Scene' | ' scenes' | 'scene' | 'Scene'
+     31B D: 'ين' | ' órdenes' | '痘' | '急速' | '鼎'
+
+    L17#7444  →  31B L17#2500   sim=0.804 (g=0.823, d=0.786)
+     label:  [A] math/B_correct_neg(GB01_blockwise B_max+2.59 A_max+0.36, 7x)
+     E2B G: ' thousand' | ' millions' | ' million' | ' thousands' | 'Thousands'
+     31B G: 'ся' | ' ever' | ' Pugh' | 'ed' | 'רט'
+     E2B D: ' million' | ' thousand' | ' ১০০' | 'thousand' | ' eph'
+     31B D: 'な' | '바로' | '枚' | ' nicht' | '�'
+
+    L33#9054  →  31B L36#5849   sim=0.796 (g=0.738, d=0.855)
+     label:  [A] math/correct_output_mode_pos(GB01 cross-region: out_common+0.74, out_diverg+
+     E2B G: '$，' | '。“' | 'Ⅹ' | '。【' | ' 这里'
+     31B G: ' de' | ' la' | ' l' | ' que' | '-'
+     E2B D: 'inyin' | 'baidu' | 'iconfont' | '咱們' | ' ——'
+     31B D: '𒂅' | ' que' | ' burnArea' | '𒈤' | 'やっぱり'
+
+    L19#1010  →  31B L17#1530   sim=0.796 (g=0.792, d=0.799)
+     label:  [A] math/B_correct_pos(GB01_blockwise)
+     E2B G: ' drenched' | ' provenienti' | ' plummet' | 'archiwizowane' | ' paints'
+     31B G: ' ≠' | ' vess' | '支付' | '为' | ' हवन'
+     E2B D: '𒌫' | '𒀵' | '感謝石頭' | '𒈧' | '𒌀'
+     31B D: 'B' | ' own' | ' বৃত্তি' | '布置' | 'C'
+
+    L20#2810  →  31B L41#10914  sim=0.795 (g=0.798, d=0.792)
+     label:  [T] math/B_correct_early_neg(GB01_blockwise 14x B-only)
+     E2B G: '限制' | 'ercase' | ' 例如' | ' lẫn' | '"。'
+     31B G: '直到' | 'except' | ' until' | ' إلا' | ' dopiero'
+     E2B D: '叵' | '繽' | '程度' | '蓖' | '需求'
+     31B D: '么' | 'があ' | 'axes' | '돼' | 'ospin'
+
+     L15#258  →  31B L43#4801   sim=0.792 (g=0.795, d=0.788)
+     label:  [A] math/specific_knowledge_pos(rate_A=0 across d1/d2/code)
+     E2B G: 'SegmentInfo' | 'Grupo' | '拈' | 'TempBuffer' | 'ieties'
+     31B G: 'openstreetmap' | 'lds' | ' ريا' | ' que' | ' Nemo'
+     E2B D: 'そこ' | '期' | 'ów' | '共' | ' tantal'
+     31B D: 'ÍA' | ' Alumin' | 'eed' | 's' | '犹'
+
+   L15#11943  →  31B L25#12629  sim=0.792 (g=0.801, d=0.782)
+     label:  [*] math/specific_pos(dual-seg; T_glue 0.01->0.98, A_d3 0->0.77)
+     E2B G: '互联网档案馆' | '—”' | '“-' | '"。' | '$，'
+     31B G: ' TNI' | 'scription' | ' idiom' | '疹' | 'said'
+     E2B D: ' な' | 'サ' | 'ニ' | 'き' | 'ア'
+     31B D: ' a' | 'C' | 'Flex' | 'irc' | 'ateral'
+
+    L16#8035  →  31B L27#7120   sim=0.789 (g=0.815, d=0.763)
+     label:  [*] math/specific_knowledge_neg(dual-seg; A_d3 0->0.98)
+     E2B G: ' →' | '*>(' | ' ->' | ' having' | '()])'
+     31B G: 'topic' | '我们会' | 'H' | ' выпа' | 'topics'
+     E2B D: '(?)' | ' посте' | '와' | ' 불구하고' | ' заслу'
+     31B D: ' que' | 'तेला' | 'Whatever' | 'サー' | 'Drag'
+
+    L17#2838  →  31B L14#11022  sim=0.772 (g=0.796, d=0.748)
+     label:  [T] math/cot_compressed_reasoning_neg(GB01 cot_diverg rate 0.30->0.60)
+     E2B G: 'अनु' | '\x10' | ' 유' | ' 자' | ' cùng'
+     31B G: ' thể' | ' vẫn' | 'ұл' | '워서' | ' own'
+     E2B D: 'ごと' | ' Dem' | '导出' | ' swo' | '抠'
+     31B D: 'ृ' | ' Peral' | '稚' | ' IOException' | 'maxlen'
+
+     L27#755  →  31B L12#18976  sim=0.770 (g=0.706, d=0.834)
+     label:  [T] math/cot_specific_pos(T_glue rate0->0.72)
+     E2B G: ' thus' | ' yaptığı' | ' connaître' | 'chrotron' | ' usur'
+     31B G: 'L' | ' and' | '限于' | 'ciplinary' | 'ppu'
+     E2B D: 'ാരോഗ്യകേന്ദ്രം' | '𒉎' | 'ToGoResult' | 'cameraContinuous' | '𒈂'
+     31B D: 'P' | ' преду' | 'lder' | ' ጉ' | ' que'
+
+    L33#9511  →  31B L 8#1713   sim=0.755 (g=0.730, d=0.779)
+     label:  [*] math/gemma_verbose_neg(GB01 cross-seg; A>B in both cot+output)
+     E2B G: "'])]" | 'Así' | '())))' | '𒇽' | '𒂼'
+     31B G: ' de' | ' l' | ' la' | '’' | ' que'
+     E2B D: ' 그는' | ' propri' | ' बजाज' | ' попула' | ' उसने'
+     31B D: ' de' | 'S' | 'al' | 'B' | ' 싶'
+
+    L25#3178  →  31B L 7#177    sim=0.740 (g=0.833, d=0.647)
+     label:  [A] math/template_neg(A_glue 0.70->0.02, A_d2 0.69->0)
+     E2B G: ' Cult' | ' inoculation' | ' substrate' | '培養' | 'Cult'
+     31B G: ' la' | ' l' | ' sizeof' | 'sizeof' | ' reinterpret'
+     E2B D: 'wurf' | 'Sax' | ' ści' | ' xrange' | '긋'
+     31B D: ' own' | 'C' | '做到' | 'everything' | '目标的'
+
+    L34#3169  →  31B L 3#9498   sim=0.706 (g=0.819, d=0.592)
+     label:  [A] math/d2_conditional_neg(rate0->0.35)
+     E2B G: '至少' | '"。' | '在' | '$，' | '该'
+     31B G: ' de' | 'i' | 'ing' | 'ii' | ' i'
+     E2B D: 'なく' | ' Parts' | '皆' | 'สมาชิก' | ' where'
+     31B D: 'S' | 'P' | 'I' | 'L' | 'C'
+
+    L34#9243  →  31B L51#19399  sim=0.703 (g=0.612, d=0.793)
+     label:  [A] math/B_unique_neg(GB01_blockwise 12x)
+     E2B G: ' súa' | ' yath' | ' Pentland' | ' mjest' | '为'
+     31B G: ' Pew' | ' pew' | ' pewter' | 'B' | 'P'
+     E2B D: ' validType' | ' newMovie' | ' dragState' | ' Reported' | '一个'
+     31B D: ' p' | ' pew' | ' Pew' | 'p' | 'pe'
+
+    L25#4879  →  31B L44#14508  sim=0.690 (g=0.671, d=0.710)
+     label:  [A] math/template_neg(strongest_cross-region; A_glue 0.62->0)
+     E2B G: ' digits' | ' digit' | 'Digits' | ' dígitos' | 'digits'
+     31B G: 'C' | ' Appropriations' | ' sectional' | 'circ' | 'rimer'
+     E2B D: ' groene' | 'spro' | 'Probit' | ' coro' | '綠'
+     31B D: ' own' | '-' | ' readings' | '으로' | ' second'
+
+──────────────── tier: candidate (10 neurons) ────────────────
+
+    L34#3650  →  31B L 8#12513  sim=0.898 (g=0.818, d=0.979)
+     label:  [A] code/late_layer_pos
+     E2B G: ' i' | 'i' | ' ii' | 'ｉ' | '𝑖'
+     31B G: ' de' | '*"' | ';",' | ' («' | ' (“'
+     E2B D: ' i' | 'i' | ' ii' | '𝑖' | 'ｉ'
+     31B D: 'L' | 'P' | 'B' | '𒆐' | '𒐏'
+
+    L34#3966  →  31B L 8#12513  sim=0.870 (g=0.782, d=0.959)
+     label:  [A] code/late_layer_pos
+     E2B G: ' P' | 'P' | ' p' | 'p' | ' پ'
+     31B G: ' de' | '*"' | ';",' | ' («' | ' (“'
+     E2B D: ' P' | 'P' | ' p' | 'p' | ' प'
+     31B D: 'L' | 'P' | 'B' | '𒆐' | '𒐏'
+
+    L24#5158  →  31B L54#8027   sim=0.829 (g=0.914, d=0.744)
+     label:  [A] code/gemini_suppress_neg
+     E2B G: '!”.' | ').”' | '’.”' | '.’”' | '》。'
+     31B G: 'Colour' | ' colourful' | ' Colour' | ' dodgy' | ' authorised'
+     E2B D: ' सॉरी' | '🔯' | ' হাসপাত' | '🙍' | ' গবে'
+     31B D: 'est' | 'لسل' | '-' | ' de' | ' Baxter'
+
+    L34#1227  →  31B L59#2000   sim=0.819 (g=0.835, d=0.803)
+     label:  [A] code/late_layer_neg
+     E2B G: ' “' | '：“' | ':“' | ' ‘' | ' `"'
+     31B G: '-' | ' de' | ' l' | ' la' | 's'
+     E2B D: ' автоматлары' | '感謝石頭' | ' ولوبیږئ' | 'cameraContinuous' | ' setPenis'
+     31B D: 'izing' | ' tất' | 'iguing' | ' mão' | 'centaje'
+
+    L15#7439  →  31B L17#1078   sim=0.817 (g=0.815, d=0.819)
+     label:  [A] code/struct_layout_pos_dup
+     E2B G: ' ' | '-' | ' **' | ' (' | '/'
+     31B G: 'ப்புற' | ' scriptures' | ' skateboard' | ' université' | 'ylen'
+     E2B D: ' timid' | 'inct' | ' stupid' | ' dumb' | ' darn'
+     31B D: ' kiệm' | '人で' | ' 과학' | ' reproduc' | '하도록'
+
+   L26#12083  →  31B L41#16198  sim=0.800 (g=0.811, d=0.788)
+     label:  [A] code/gemini_only_pos
+     E2B G: ' ConcurrentTask' | ' Undoubtedly' | ' Lebanese' | ' superbly' | ' brilliantly'
+     31B G: 'ization' | ' de' | ' cult' | ' Cult' | ' own'
+     E2B D: ' ولوبیږئ' | ' автоматлары' | '感謝石頭' | 'ാരോഗ്യകേന്ദ്രം' | ' وړاندوین'
+     31B D: 'S' | 'T' | 'P' | 'Gand' | 'C'
+
+   L25#11331  →  31B L50#2865   sim=0.795 (g=0.803, d=0.786)
+     label:  [A] code/mid_layer_pos
+     E2B G: '!”,' | '’:' | '!’' | '!“' | ' “‘'
+     31B G: '’' | ' own' | 'ness' | 'borist' | "'"
+     E2B D: '<unused883>' | '<unused615>' | '<unused1020>' | '<unused1009>' | '<unused1041>'
+     31B D: 'B' | '物に' | 'แดง' | '칡' | ' reddit'
+
+    L17#4784  →  31B L16#12919  sim=0.793 (g=0.794, d=0.792)
+     label:  [A] code/L17_pair_neg(sign-flips in thought)
+     E2B G: ' ' | '-' | ' (' | ' **' | ' con'
+     31B G: '-' | ' la' | ' l' | 'МО' | 'H'
+     E2B D: ' according' | 'matchCondition' | 'աշ' | 'opolis' | '這'
+     31B D: 'B' | '本書' | ' brz' | 'CLM' | '本当に'
+
+    L15#8289  →  31B L15#13303  sim=0.765 (g=0.798, d=0.733)
+     label:  [A] code/gemma_open_neg
+     E2B G: ' ' | ' con' | ' *' | ' (' | ' **'
+     31B G: '✗' | ' частично' | '败' | '至于' | '阆'
+     E2B D: ' waitFor' | ' até' | ' ROBERT' | ' enfrent' | ' pv'
+     31B D: 'S' | ' own' | 'odzi' | 'mvn' | '털'
+
+    L17#5551  →  31B L30#13092  sim=0.760 (g=0.733, d=0.787)
+     label:  [A] code/L17_pair_pos
+     E2B G: '$，' | ' 这是' | '可选' | ' 基于' | '这是'
+     31B G: ' either' | 'knak' | ' لمع' | 'Buen' | 'فن'
+     E2B D: ' })(' | " '(" | ' 財布' | ' cacti' | '답니다'
+     31B D: '-' | 'ento' | '종' | '」（' | 'ilí'
